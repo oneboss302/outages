@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:15:18Z",
+ "updated": "2026-11-28T17:30:18Z",
  "counts": {
   "internet": 0,
   "services": 4,
@@ -45,6 +45,15 @@
    "indicator": "minor",
    "desc": "Partially Degraded Service",
    "incidents": [
+    {
+     "title": "MMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
+     "impact": "minor",
+     "status": "investigating",
+     "start": "2026-11-28T17:15:19Z",
+     "updated": "2026-11-28T17:19:23Z",
+     "detail": "Due to sustained high traffic on the US carrier networks, we are currently experiencing MMS delivery issues from Twilio Short-Codes. Messages are queued due to capacity shortage, and customers may see delays when sending to certain US carriers. Please find\u2026",
+     "url": "https://stspg.io/t7ccw4n8px5w"
+    },
     {
      "title": "SMS Delivery Delays from Twilio to MTN Yemen",
      "impact": "minor",
@@ -103,11 +112,12 @@
    "components": [
     "PSTN US1",
     "Mailsend: Comms API",
+    "MMS Short Code, North America",
     "Voice, APAC",
     "SMS, Middle East & Africa",
     "SendGrid API"
    ],
-   "n_components": 5,
+   "n_components": 6,
    "news": []
   },
   {
@@ -373,8 +383,18 @@
  "hazards": [
   {
    "kind": "Earthquake",
+   "title": "M5.5 earthquake, 189 km N of Hicks Bay, New Zealand",
+   "when": "2026-11-28T17:10:04Z",
+   "level": "green",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w",
+   "place": "New Zealand",
+   "detail": "",
+   "news": []
+  },
+  {
+   "kind": "Earthquake",
    "title": "M6.7 earthquake, 62 km NNW of Yelizovo, Russia",
-   "when": "2026-11-28T13:15:06Z",
+   "when": "2026-11-28T13:15:07Z",
    "level": "green",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
    "place": "Russia",
@@ -404,9 +424,18 @@
  ],
  "news_reported": [
   {
-   "pubs": 26,
+   "pubs": 27,
    "cat": "power",
    "headlines": [
+    {
+     "src": "Modern Ghana",
+     "title": "US Thanksgiving storms bring floods, flight delays and power outages",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ld1I5bm8yUG9zMDNvNngtSkdqNkg3Qll4bHNCMmNNQ082VmxTSVA0LUlvQzlrU1BBUE50Q1FxUnNYSjhjQWJERTRMaEpuNGkteHhES1RnUllGSHBfRUxLRUpYQXIydTQ?oc=5",
+     "date": "2026-11-28T15:10:00Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
     {
      "src": "The Morning Call",
      "title": "Hundreds of power outages remain in Lehigh Valley, 2 days after Thanksgiving storm",
@@ -426,6 +455,15 @@
      "outage": true
     },
     {
+     "src": "Yahoo News Canada",
+     "title": "Parts of the US clean up, power outages being restored after Thanksgiving storm soaks East Coast",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QOVNBc1MwSUY4Q2tKRFJQcnVFaWlfZ0VOMEE1NDdLVGFncjRFdC1hcGw5R1dJcXFTWkJWWnNScDFuaHVGOHFIeHh5dE9OaFlKYW5yV2tVX3pqMlA4RkptMmRhUDNWQjFNdkctTFRlTkJ6Z0U0MkFCOQ?oc=5",
+     "date": "2026-11-27T22:25:04Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
      "src": "WFMZ.com",
      "title": "Thousands in Lehigh Valley, Berks remain without power after Thanksgiving storm",
      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZ1ZMSmFLTWJsbm42Nllxd2xJbmY4YjZNMnFrZXVYWXlwRkxwMGg4aUNaQzhaempPOVNCR1hQSkltd25JZmxTaHlXY0RIWTNBVU9GOWJwY0NvMnVuRnFHTEg4X1ctV3A2UG5jT0ZwNGhJU29YTkg4VEkxYjZBS29YWkh2U3VWaU1mWEg5dnBNc2lXWHdvcUpxVnhxUkZvb2VUREdBSzBPWllKN0hrcnJ1X1RiSVJwRXZlVzlJalQ3aFEwdXR5Wk9yZWtkNE1pYkx3Sk9ReVNZZWtiM29UcThqZFZxTDhQRDJYekxLaHhyWXd2cGs?oc=5",
@@ -439,24 +477,6 @@
      "title": "Thousands of power outages remain in Lehigh Valley after Thanksgiving storm, could take days to restore [Updated]",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLXZQWEd2Z1c5TVpESGM5LWhHd1VNdjlnWkpoNllZNUl3cHFydEhzeHFPRGItUTJyUjBnbDc0d3hnSjlBbTVfUXc5ZkxuREZrUVRvaEVHOFplclZDSWp1d3NGSVZZaEQwSkZfbDN2N2xUc0E0YXl1Z2kxbU1sOGdNYXF0cG1Yblp6Y3N6YUU0WjJEU1F6alFVX0JUX3RIbVVacUQzaDdTa1RLdGpWOHM1TWV6MA?oc=5",
      "date": "2026-11-27T21:10:34Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "US Muslims",
-     "title": "UPDATE - Hundreds of thousands remain without power in US as recovery continues after severe storm",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2RyRUpxMnVLZVlqQTM1ZDduZnotWWkyRlhPbXBWT01CcDF1ZkNOclF0RlBiamFFNWtqS3dXSEJuZG5DclQxczNFUjlEWS03Yi1EUkJGdG5TWDgyTWt6UGI2Qno4T2lVZ283RnpFRWU2WWVlV2dFamdINDcyNzJ4enNGUVlCV2E1ckFzQXlnb2ZKU2t1T0FXWVFKbl9pTDhwZURNaFpsZHQtWHQ2YU5MTGdEVmozVkdDVjdoTkwxUWRodE05MFHSAcYBQVVfeXFMTnNkckVKcTJ1S2VZakEzNWQ3bmZ6LVlpMkZYT21wVk9NQnAxdWZDTnJRdEZQYmphRTVrakt3V0hCbmRuQ3JUMXMzRVI5RFktN2ItRFJCRnRuU1g4Mk1relBiNkJ6OE9pVWdvN0Z6RUVlNlllZVdnRWpnSDQ3MjcyeHpzRlFZQldhNXJBc0F5Z29mSlNrdU9BV1lRSm5faUw4cGVETWhabGR0LVh0NmFOTExnRFZqM1ZHQ1Y3aE5MMVFkaHRNOTBR?oc=5",
-     "date": "2026-11-27T19:28:31Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "KSDK",
-     "title": "More than 36,000 Ameren Missouri customers still without power Saturday morning after Thanksgiving winter storm",
-     "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNQmUtaHhickJSZExCRjZTUEZHSmZHVlF3Qmgxemd0OGFvSEs1YVNEOUFGZHlaNGw5MmwzbGJxYUluLUI4eTJUWm5YLWI2bVJ2Zm01WTdZMEQyempuNzJ0M005UTNXSzF3OHFaOEo5WTYtLVlKcFN5RFJrUGtRV05GM0JndnJ1WDVOY1ZlUlZvTnhacEMxZzl1eTZMSlZRajBEaElZUnZUZEhhQ2JZT0FGV3dQelR1MEx1Sk5HSEdhVjFoNko5NVlmcGlid0tCdGhmaXpMWTlSWjZSblQyN28tRXlWa01IZU0wUXNvTHc2X0F5eFk3Tl9KZ1RlM2lFQU9WcFhwY0t3el8zWkZBVll4Y1JCVHgyQ19MenZEZHZ4WEVyVUIyamJ4aGZn?oc=5",
-     "date": "2026-11-28T14:20:18Z",
      "desc": "",
      "cat": "power",
      "outage": true
@@ -585,6 +605,48 @@
   },
   {
    "pubs": 4,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Yahoo News UK",
+     "title": "UK pensions department says cyberattack hit services, payments unaffected",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNnNKOHRzSERkNHBIcGVKaFVSeVAzMjd4UU4ycmtvcjJDNUVDd01wWE80MWNJeUpIanFrNDJrWVJmWkpRa0doN1NXN2VNRkRvSXlicF9remlhOTl1MkNDRWdEb0dDbGM0QzB2N3lIOVdjRmdIcXdMNHd0NjhJSkstT1pfOA?oc=5",
+     "date": "2026-11-28T17:22:10Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "The Canberra Times",
+     "title": "UK pensions department says it was hit by cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEpNRFRhNXdqQ2h2UFVHaURVVjlmVDFzTGdiLTlMV08xSnZGOXBBMFRYUnFJZFJCcEpKdEtRYVZ4RFVJeUFyeXlYalNJeEpoQndQazdiUTg5Ym1CSVJiZXZZNy15NHBvc2k0V0MtdVpkNmNPYzUzUG5TUmFpVjRLaE5NYnYzQ2dBcldQWEltbmxxMXg2VkpvbWwtaFc4d1oyejJJ?oc=5",
+     "date": "2026-11-28T17:03:48Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Dubai Eye 103.8",
+     "title": "UK pensions department says it was targeted in cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSG9VOUN3Um9kOHp2TXl2R2hNUWlBbDg5WmpFZVZ5UUhWc3lLZHUxRVBfdWlWOVpKQ1NuajI1LVREMjFQM0VyNThZYmFialBoeVB1YTRWMDhDSFdfLU1LSmg3MEh2TWxNUU9YczkxUG95QkRyWUNtZHJnQlVrTkxaYW9LM0RXNi1Hb1BWNzJ1b0IzQWJmSVlkWXRGTlNjc2ZyQWxYbl9xSUFMZ0E?oc=5",
+     "date": "2026-11-28T16:54:09Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Guardian",
+     "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+     "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+     "date": "2026-11-28T16:46:36Z",
+     "desc": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits\u2026",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 4,
    "cat": "power",
    "headlines": [
     {
@@ -630,43 +692,10 @@
    "cat": "cyber",
    "headlines": [
     {
-     "src": "The Canberra Times",
-     "title": "UK pensions department says it was hit by cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEpNRFRhNXdqQ2h2UFVHaURVVjlmVDFzTGdiLTlMV08xSnZGOXBBMFRYUnFJZFJCcEpKdEtRYVZ4RFVJeUFyeXlYalNJeEpoQndQazdiUTg5Ym1CSVJiZXZZNy15NHBvc2k0V0MtdVpkNmNPYzUzUG5TUmFpVjRLaE5NYnYzQ2dBcldQWEltbmxxMXg2VkpvbWwtaFc4d1oyejJJ?oc=5",
-     "date": "2026-11-28T17:03:48Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Guardian",
-     "title": "Department for Work and Pensions confirms cyber-attack on its systems",
-     "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
-     "date": "2026-11-28T16:46:36Z",
-     "desc": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits\u2026",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Yahoo News UK",
-     "title": "UK pensions department says it was targeted in cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNnNKOHRzSERkNHBIcGVKaFVSeVAzMjd4UU4ycmtvcjJDNUVDd01wWE80MWNJeUpIanFrNDJrWVJmWkpRa0doN1NXN2VNRkRvSXlicF9remlhOTl1MkNDRWdEb0dDbGM0QzB2N3lIOVdjRmdIcXdMNHd0NjhJSkstT1pfOA?oc=5",
-     "date": "2026-11-28T16:36:32Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 3,
-   "cat": "cyber",
-   "headlines": [
-    {
      "src": "GBHackers News",
-     "title": "Hong Kong\u2019s Octopus Payment System Hit by Cyberattack, Exposing Data of Nearly 30,000 Customers and Merch...",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nN0ZNb2RZSDVLNXp0WFJkdGM4QTdTVXdXWXhpVkhXRll0UW1jRXJEWGxleWJVSzY5UmR6Y1lDRUlGLW1Dc3dBMzhiZkk1V0otVVh5VmUtZFVSc1QwNmZXckREdTVibF9yVDBidmZvRm9KS0hqeVc00gF8QVVfeXFMUG9lQmwtZTc0cFhLZ0RaUndYalhpeUpxOVY5VnVYOWdKbnB5QlFNMTdzYzZWaVZCVktkNVlPQlRfQnFvWW16SVctaVk2MXVmSElsNVhjdkNvb2FkMnVnWld6U095bVFseV9jTFlNM1dPeHp4RWhYMkk3S2VDVQ?oc=5",
-     "date": "2026-11-28T14:15:28Z",
+     "title": "Hong Kong\u2019s Octopus Payment System Hit by Cyberattack, Exposing Data of Nearly 30,000 Customers and Merchants",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nN0ZNb2RZSDVLNXp0WFJkdGM4QTdTVXdXWXhpVkhXRll0UW1jRXJEWGxleWJVSzY5UmR6Y1lDRUlGLW1Dc3dBMzhiZkk1V0otVVh5VmUtZFVSc1QwNmZXckREdTVibF9yVDBidmZvRm9KS0hqeVc0?oc=5",
+     "date": "2026-11-28T17:07:42Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -725,6 +754,39 @@
    ]
   },
   {
+   "pubs": 3,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "NewsBytes",
+     "title": "Allstate outage: Insurance giant's website, app down for days",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTVRWZy11aTlQa2QwTks5MVVibklhblhTZ0x0UHhxUjVfd2tIRnZsZDNvZnEzVU9lbUxtaXpGcXFNN09EZWRyWC1uQnZvS1dYd3lRQlEzSnA4LWI3YXhfMWZ5UmQxZ2JzY2Q5WGNFb0VKa0tHOHFFTWkzcWxjYXFvNDdIbHNaTVBjbUFXY3BEWUVZWXA5YVVUWEI5UURjaG5ybjBhaGp2STl2TzRMaXVGOW51M05nQQ?oc=5",
+     "date": "2026-11-28T09:16:26Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "The Times of India",
+     "title": "As website and app outages continue for days, one of America\u2019s biggest insurance companies tells customer",
+     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNQ3k1c25DNUw4anFGYWxNUk9wYVRISjJrdUx4VFVFdXdsX3dwNm1seS1HMko4TG9KTnNZTFJoLVZNQ2FENjBPNE05cU10VndCOTRvektYaW15ejlha2RpdUNBdFl0UWlRdUdodG02NUd4MXZmYXNPSHlRTjYwZC1GREZyRzA0ZHJjWXVpTkJNMzFUVzNBUFB1N0F6ZnpwOWZJRlN3Y3FybjZfZFFOakNWMTVSRjIwa2FjZ050bE1WVXhTTmdxNmNqc3B4MWFPVDVVbzctV2NvT3lDakhsR1YtdnkzWWhkckdoN1hFVUR2LWRNYi1Xa1VMVGJvLVp4QjZsaEdUMFF4LWpNMDZrVDRieDU5dTRCMzRnS1pB0gGgAkFVX3lxTE0xNkw2SlRjdTJFZm84dGxuZERHT3p2Nm9ISVhsYnRLcThwSmQtTFhVeXFKcFR1azYyblUzYW1ZaWV3UDlJcHd6b1JFbmR2Q3lWNW5ZU01IcFBJTl9DSmRXUGoxY3hlSzJtU3R0THN6SjVhUi0xUUZMU1JyNDZ1QkpSakNTOGs1TkN5ZGFOeUtQZDB0WHozME51RUUyd19zZGFhdmVlZm5VYkRSTlQxYUp0Q3JaeHZZRWNoS0RnQVh4S3pGTjdOTm5vcDRTdm11UEw3ekNQSGtvYW02RDM5T0FndExidEc4Y3h0TEE4Z05yUjNNaTJidUh5UTZYUEpPbjhhQlRMZWliUHg5RlFGNDF6Nk1EcFFXSUZDRlVQLW1zUA?oc=5",
+     "date": "2026-11-28T08:19:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "The Sunday Guardian",
+     "title": "Allstate Outage Today: Is Allstate Down in the US? Users Report Insurance Website, App Login, Claims and Account Access Issues | Check Latest Downdetector Status",
+     "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNOTFReGVod1hiUE9xeEpldllNZnc1ZGNqUFVaeG41N0Y1VDBwY0ZMZ25keUpudUh4Z2RLVTRnaXZHVDdMZ0Q4cGRtRGs5NFJaX09jbHhfVy1feDdtcFBIY2pwdU9mTjdHTUxGUnpqVU9RRUkwWDdtbUJyTDRZSzR6aW5pYnhoOFVVSmpEdUJUeW1Qbkc4YUkyMWdNMEJ2Nl9UcC1RU3JYM0lsaEJWbHFCajNvc20xUFBoQWFZR0k0UjFQZEVHRXlHWUE4VXRFRGRpdnZ2bDYtMGJGelVjM3Y2LXNScE1sSjJFQVh3SnM2YkhnemlsRnRlWFVBMWp3SWZvOHpjUm1IVGpVWmJwaWNfTmZ3TVBtRVJ1ZXVvOWNtOHZ3dkNGandweXAtMNIBsAJBVV95cUxOVVQxZlloX29yWTlMZmdSaGE3Zk05UmFGdG84U0lFV0xVelJQcFd5WG1BVGExSnVRSHBjOFN2LWFoYWJOQ2FUNUNZTDVhQ0U0TmhEanIyUi1adnhuYlJfd2xRaVZTYk1yb3lJdUFoN2hCY01ScmxtWXBQT0p1RXJ1SlByS05CV3RoZXl4TDI0aWN3ekNVcE9JTVVESmVIUFp0ZTk3TjV5MmZHaVBROXNrR2RlTEZUR1E0OVVEdHFnejJhQ2FmRzY5dzNVV2Q1U0pwbzBxYUxuRnlaUk9mNU1YX0dCWlFCQjJINnlMRkU1NzhFTXloSnZpbGJ4QmktWHNCb09ibEZwZnhrdmRrQm5xaUp4cVM4b2VkMlpxaUdJV3ljOVZtQ2hWdUVObEluMkln?oc=5",
+     "date": "2026-11-27T18:07:47Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
    "pubs": 2,
    "cat": "service",
    "headlines": [
@@ -768,30 +830,6 @@
      "date": "2026-11-28T01:08:55Z",
      "desc": "",
      "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "WAVY.com",
-     "title": "Outages continue into Saturday; Dominion crews working to restore power",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ0NNdXBMMVUxSXFQYjhjZThnNTE4VzdZemltUndBNFpmMzZpcDN4YlRJcmtMZklfb3N2UTdYLWtfNS1xSDcycFBITDJRS1lGVGp2NGprbk55TEtkMF9YNzYxd3FReTdNOXlRQVl3WkxtRVkxSF8xZDZwOFk0VWQ3bWJEM2hnVjFvYzM3ZWJLOENfUFA0VzUxU2FoOV9ja184dnfSAacBQVVfeXFMTTFJd0tqRlF0Wl9PTDBSUC13M3ByZmVBTDFQUFJsLUVpU3RtRzZpeTdRT25wTlpqM1F4QVpISG5CV3hfMGVrWVNqSVctUG1xa1diLTRFSTBrZ2MydUQ3dmpUZkZYQXBob09yemFIZWJFRW9VMlRlZmEteDEzaEp5VTRDQURERDl1cFdsbUdnaGFDNXp0SVlYY0I2RmJlcDlOVGNub2dtVWM?oc=5",
-     "date": "2026-11-28T12:26:36Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "New Hope Free Press",
-     "title": "PECO Working To Restore Outages After Thanksgiving Storm",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNzZBelBXTUJtQlJDbW1aa0k0c2U0cGdyRjhPYl93a09XMVNIemU0RjdhZ0c1VFFFd2VET2Ridmc5OUNhWWU3R3dzZTNBTUNzOWVmWUpPV0Z3MGFpT3pTSEtkY2FzbzBZV2lxTkRZNHp3andqSFZxY005U2ZiWE93RDVaOUhJMDItbEwtTGh6TGJqRUZZb0ZEZ3dsV1R6a0VHWFBz?oc=5",
-     "date": "2026-11-27T20:44:47Z",
-     "desc": "",
-     "cat": "service",
      "outage": true
     }
    ]
@@ -873,19 +911,43 @@
    "cat": "service",
    "headlines": [
     {
-     "src": "NewsBytes",
-     "title": "Allstate outage: Insurance giant's website, app down for days",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTVRWZy11aTlQa2QwTks5MVVibklhblhTZ0x0UHhxUjVfd2tIRnZsZDNvZnEzVU9lbUxtaXpGcXFNN09EZWRyWC1uQnZvS1dYd3lRQlEzSnA4LWI3YXhfMWZ5UmQxZ2JzY2Q5WGNFb0VKa0tHOHFFTWkzcWxjYXFvNDdIbHNaTVBjbUFXY3BEWUVZWXA5YVVUWEI5UURjaG5ybjBhaGp2STl2TzRMaXVGOW51M05nQQ?oc=5",
-     "date": "2026-11-28T09:16:26Z",
+     "src": "CTech",
+     "title": "The recent tech outages were just a teaser of what\u2019s ahead for enterprise AI",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qZzNyeTdKcldDLVJMVmlVTXFtWVdzbGR6SENRWFRhX0J5VXRzYjYtR2hxMms1anlYekNCNWRteVpDYnJObDFwZTJUNnRQZ1d3a2NEakhOa0JZd0ZXclozcVpuNEhMMGs?oc=5",
+     "date": "2026-11-28T09:08:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "The Sunday Guardian",
-     "title": "Allstate Outage Today: Is Allstate Down in the US? Users Report Insurance Website, App Login, Claims and Account Access Issues | Check Latest Downdetector Status",
-     "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNOTFReGVod1hiUE9xeEpldllNZnc1ZGNqUFVaeG41N0Y1VDBwY0ZMZ25keUpudUh4Z2RLVTRnaXZHVDdMZ0Q4cGRtRGs5NFJaX09jbHhfVy1feDdtcFBIY2pwdU9mTjdHTUxGUnpqVU9RRUkwWDdtbUJyTDRZSzR6aW5pYnhoOFVVSmpEdUJUeW1Qbkc4YUkyMWdNMEJ2Nl9UcC1RU3JYM0lsaEJWbHFCajNvc20xUFBoQWFZR0k0UjFQZEVHRXlHWUE4VXRFRGRpdnZ2bDYtMGJGelVjM3Y2LXNScE1sSjJFQVh3SnM2YkhnemlsRnRlWFVBMWp3SWZvOHpjUm1IVGpVWmJwaWNfTmZ3TVBtRVJ1ZXVvOWNtOHZ3dkNGandweXAtMNIBsAJBVV95cUxOVVQxZlloX29yWTlMZmdSaGE3Zk05UmFGdG84U0lFV0xVelJQcFd5WG1BVGExSnVRSHBjOFN2LWFoYWJOQ2FUNUNZTDVhQ0U0TmhEanIyUi1adnhuYlJfd2xRaVZTYk1yb3lJdUFoN2hCY01ScmxtWXBQT0p1RXJ1SlByS05CV3RoZXl4TDI0aWN3ekNVcE9JTVVESmVIUFp0ZTk3TjV5MmZHaVBROXNrR2RlTEZUR1E0OVVEdHFnejJhQ2FmRzY5dzNVV2Q1U0pwbzBxYUxuRnlaUk9mNU1YX0dCWlFCQjJINnlMRkU1NzhFTXloSnZpbGJ4QmktWHNCb09ibEZwZnhrdmRrQm5xaUp4cVM4b2VkMlpxaUdJV3ljOVZtQ2hWdUVObEluMkln?oc=5",
-     "date": "2026-11-27T18:07:47Z",
+     "src": "Magzter",
+     "title": "RECENT TECH OUTAGES MAY BE JUST THE BEGINNING AS AGING DIGITAL SYSTEMS FACE ACCELERATING UPGRADES | Techlife News - technology",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYUZ1N1Z5dlVsZzVOZ2FnOFZ5M1VkT2hfY0Nwczc1MHJyRUpuV01VaGJiUHFxYmJ6S1pEcEs1WHlZUllqWDlEOGEydFBxOVJ5Vms3Ukx6V0hFWkkta0NmbXdJUkxDd2JETjU2WElaMmF3MlZsdjVVaEZuVTVuank3cWd0eFFnYUg5OUNSTWI5Z0U0YmFPUURLTzZ5U3JuUFdoSlVWOWI2bVB1c2FjajhWRDhZak9HUWlRWEdxanZvNEJMOEFETGtYSXJIZ3RhUXNSR18yY1dJZkRWNEFGNXZiYlpMUzVmVVRNekE?oc=5",
+     "date": "2026-11-28T08:26:55Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "Startup Fortune",
+     "title": "DWP keeps Universal Credit services offline after serious cyber incident",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdndOLXAtajNmU0ZiYlFUM3M1cVdqYnRESzkzczhHMmptLV9mRktpb1c3dG1jOE9iUWZSc0otTnctOWNNSE5TOF9zRll1SGpHNU9NYVk5M1pCVXd4d1gzSGRoS1ZpUjdCbTlNZGJiZ2ZaOUZGOE44Rlo3NUxQbkdhaDFaVFJnbVNTR2hhdEFnb2F6ZXNyU0FDNjBqbnpxdzNycnc?oc=5",
+     "date": "2026-11-28T08:12:48Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "NewsCord",
+     "title": "Major DWP outage in 'cyber incident' shuts down pension and Universal Credit services | Daily Star coverage analysed",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XWDJ6VGpKUnZnTmZvbUtFNHdhakw0MnJGSjJXYnc5MFZVVUhoelVDaFYtUWZMb1REREhGVWJTMmY3YlZiczlwcmw1UzM1OVFRRzBCWXJ6R212ZDF1eUVxWEJkdmNoQzd3ZnhNUVpEdzRMYjQ5QTJ5OW04ZVJBVTA?oc=5",
+     "date": "2026-11-28T04:16:34Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -970,19 +1032,19 @@
    "headlines": [
     {
      "src": "Yahoo News Canada",
-     "title": "Parts of the US clean up, power outages being restored after Thanksgiving storm soaks East Coast",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QOVNBc1MwSUY4Q2tKRFJQcnVFaWlfZ0VOMEE1NDdLVGFncjRFdC1hcGw5R1dJcXFTWkJWWnNScDFuaHVGOHFIeHh5dE9OaFlKYW5yV2tVX3pqMlA4RkptMmRhUDNWQjFNdkctTFRlTkJ6Z0U0MkFCOQ?oc=5",
-     "date": "2026-11-27T22:25:04Z",
+     "title": "Severe storms trigger flash flooding, power outages across US",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTm5TMjM2bjEtYnh4RmVfQVN0YWhLUDJoeldLSEprMUV2eDBNb2VBWEgySUxtOTJSQ01XdWRDNWhTRzBwc0VpWVN3YnM0Njdydnc3Y2ZkN05saUhzeHk5d2FFTkxIMFlGUTlsdzNPMGFZX0FULVNCZW5NNGhXbUpHa3Fpaw?oc=5",
+     "date": "2026-11-27T22:05:19Z",
      "desc": "",
      "cat": "power",
      "outage": true
     },
     {
-     "src": "The Jerusalem Post",
-     "title": "Some 600,000 without power on US East Coast after Thanksgiving storm",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HS2Fkck1seTRnd2NkZHg4MGFwWlZZemtBTWdacXY2MEh5V1paTUxmSFdDbDJ1R1dXZDRZSllZZXNxcGRVamJkS3hkc3NnLWdnYmVOSzJkUkNTLXhyM00wWWsxNUtzcmtIMFBWLUN6US1pNFZ2OEE?oc=5",
-     "date": "2026-11-27T18:04:32Z",
-     "desc": "",
+     "src": "BBC",
+     "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
+     "link": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-27T16:46:47Z",
+     "desc": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.",
      "cat": "power",
      "outage": true
     }
@@ -1013,36 +1075,12 @@
    ]
   },
   {
-   "pubs": 2,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "Courier-Post",
-     "title": "NJ storm aftermath sees roads flooded, thousands without power Friday - Courier-Post",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd0dKaWdSQXJGb1BDQkpsTW5NQnVMRDVHb1VkTTQ2bXgtbVJkcWZ0UWs4RTA5c0pzXzZkVWJMWURQX0N3M0FtNFBEVzZLRTAwcUw3NERieDJkRU80RG40dEhuOXZ3a0JxRE5fV3QxS1ZWRU5aQmY5Q2Nhd21BOVFLNWp2RzNPVXRrdURia0lGbll2c0llQ2RZUXVPc09nbGlDX215SmtBVXVNa3FMYTUySE5nYjQ0b1dGMGJjUzJ4ZXpHVFdZU2ZaOUdB?oc=5",
-     "date": "2026-11-27T19:36:00Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "TheDailyJournal.com",
-     "title": "NJ storm aftermath sees roads flooded, thousands without power Friday",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSTFHdG0yX240MnNPU25OeXJjbmlnSm1VZU9KOFlCaHlNcURUaGJqYzdnZjFPRnhOZzFLNGhJME1wbXlEcF9qekpBdHJvZ1JyRXllRW1qWW9JdU1DbFZPLWVuZEJhN3dndXNmWWRFUVNTdGQ2YnFoa2lUeXJLeEtZcGdNR3BYWjByRmtBR0UyVDY5c3RiYUdXb2dMRHkyMnZmc1lfOVAwZi1DOEcwbzVjSWwtVzFxUEtobjFoNkVkVHZBbldiNHNr?oc=5",
-     "date": "2026-11-27T18:01:00Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
    "pubs": 1,
    "cat": "service",
    "headlines": [
     {
      "src": "Guardian",
-     "title": "Watchdog to investigate police after woman dies in Staffordshire car crash following pursuit",
+     "title": "Watchdog to investigate police after woman dies in Staffordshire car crash after pursuit",
      "link": "https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit",
      "date": "2026-11-28T16:58:03Z",
      "desc": "Police force reported itself to IOPC after Seat Ibiza involved in collision with Vauxhall Astra in Hednesford Two police forces are being investigated after a 21-year-old woman was killed when the car she was travelling\u2026",
@@ -1071,10 +1109,10 @@
    "cat": "cyber",
    "headlines": [
     {
-     "src": "BBC",
-     "title": "DWP confirms cyber attack on pensions and benefits services",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EdnVWME9LU1hIZVBqdUs5NHUtLUc2VUU4ckl2UkhnZUJVRHdVbEZSOFpLRlhGb1pXalNCcHg0MjI0OVZ5c2sySWZSc2tXUDNBUElTSU9yYXk2QjFSRlE?oc=5",
-     "date": "2026-11-28T16:25:44Z",
+     "src": "The Independent",
+     "title": "DWP latest to be hit in string of cyber attacks raising alarm across US and Europe",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGY1dnZjd0drM3NwTTlsQ3l0bG56VlVIVUY3NHl3NFlmZmY0NVA3Y1VjZUhmMWNKc1ItbjNwVFd3ZVA4czhUUml4bkJyeU9ReDdFa1J0OEgyZFVBaGNuYTh5UGFadENRVHZsaHI1NWNLWkRnUENkdXJkVEdaLVY4dEptbnNBSjhaY0JUWFNJTEVtX2ZUa09tbVVoRDhxREdzTUxsdy13?oc=5",
+     "date": "2026-11-28T16:37:00Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -1105,21 +1143,6 @@
      "title": "Zomato down for some users, app shows errors, login issues",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR0dXbGtRRWJpMHJFdlZUa1lxckUySGU5RVRRS0dqc0VUdVhhaFFMVDhsSGY5M0dEU0g1ME1vQ3VWTkdubWNKWjROXzJjNjlnVVVZS1ZUWW82aGs2d0VGdGcyTW1aY3pMb3g2ODY4VVpuQVVib1N3UmlmMGV4SW9WRms1dlg0S3VmcDYtZ2V5bXVIVk1ONl9iTVlLcmJKUU9zLXZZ?oc=5",
      "date": "2026-11-28T16:17:16Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "Yeni Safak English",
-     "title": "Amazon outage forces websites offline",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1RFVUdBamx3bXVDVzhLWEs4OHkzQ0owQ2ludWszVkV4NDRKc3plTE03a0JJRTdFWWgxS1AzT005bktpT2JJa2ZHREc5Wmp5OEhFSkJoMjBtZTFsSFBsV2o3S3RQeTMtbW9XYm1uR0RtaUF2VFBPWWhBb3BsYVQxLVROZXYxdjEx?oc=5",
-     "date": "2026-11-28T16:14:21Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -1185,10 +1208,25 @@
      "outage": true
     }
    ]
+  },
+  {
+   "pubs": 1,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "North Wales Chronicle",
+     "title": "Bangor power cuts leave dozens of postcodes with wait for electricity",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUFJjdVNmd1FsejJnYTdmVjhseWZNRENRZ2MyLW9zc3p6dUY0YXBQOXZuekh6MUZ5ZnFpTWJxUExYckUzZE1zODJsWGtDX2VKOU1JWFNFaXhNVWJfZWY0UmRSR1R3NEItUHNqQmdRZlNSWGJ0Y0s2S2FhOUVYUVhSWjU0SXpJZVpkNGdvMGFUa1k0WFRNbDQ0b3JqUW9EQQ?oc=5",
+     "date": "2026-11-28T15:25:54Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
   }
  ],
  "failed_sources": [
-  "ioda_region",
-  "ioda_country"
+  "ioda_country",
+  "ioda_region"
  ]
 }
