@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T01:15:20Z",
+ "updated": "2026-11-29T03:00:19Z",
  "counts": {
   "internet": 0,
   "services": 5,
   "hazards": 0,
-  "news": 26,
+  "news": 18,
   "correlated": 0
  },
  "internet": [],
@@ -109,8 +109,8 @@
      "impact": "minor",
      "status": "investigating",
      "start": "2026-11-29T00:52:35Z",
-     "updated": "2026-11-29T00:52:36Z",
-     "detail": "Our team is investigating an issue affecting the Object Storage service located in our EU-Central region. During this time, users may experience connection timeouts and errors with this service.",
+     "updated": "2026-11-29T02:32:13Z",
+     "detail": "The SMEs are continuing to investigate the issue. We will provide an update as we make progress.",
      "url": "https://stspg.io/5lv9x1tn9t2b"
     },
     {
@@ -127,6 +127,42 @@
     "EU-Central (Frankfurt) Object Storage"
    ],
    "n_components": 1,
+   "news": []
+  },
+  {
+   "name": "Cloudflare",
+   "url": "https://www.cloudflarestatus.com",
+   "indicator": "minor",
+   "desc": "Partially Degraded Service",
+   "incidents": [
+    {
+     "title": "Availability issues affecting Workers AI Deepgram models",
+     "impact": "minor",
+     "status": "identified",
+     "start": "2026-11-29T02:54:01Z",
+     "updated": "2026-11-29T02:56:24Z",
+     "detail": "The issue has been identified and a fix is being implemented.",
+     "url": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb"
+    },
+    {
+     "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
+     "impact": "minor",
+     "status": "identified",
+     "start": "2026-11-10T01:53:58Z",
+     "updated": "2026-11-11T05:05:06Z",
+     "detail": "The issue has been identified and a fix is being implemented.",
+     "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
+    }
+   ],
+   "components": [
+    "Ahmedabad, India - (AMD)",
+    "Albuquerque, United States - (ABQ)",
+    "Arica, Chile - (ARI)",
+    "Baghdad, Iraq - (BGW)",
+    "Annaba, Algeria - (AAE)",
+    "Canberra, Australia - (CBR)"
+   ],
+   "n_components": 68,
    "news": []
   },
   {
@@ -149,33 +185,6 @@
     "claude.ai"
    ],
    "n_components": 1,
-   "news": []
-  },
-  {
-   "name": "Cloudflare",
-   "url": "https://www.cloudflarestatus.com",
-   "indicator": "minor",
-   "desc": "Partially Degraded Service",
-   "incidents": [
-    {
-     "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
-     "impact": "minor",
-     "status": "identified",
-     "start": "2026-11-10T01:53:58Z",
-     "updated": "2026-11-11T05:05:06Z",
-     "detail": "The issue has been identified and a fix is being implemented.",
-     "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
-    }
-   ],
-   "components": [
-    "Ahmedabad, India - (AMD)",
-    "Albuquerque, United States - (ABQ)",
-    "Arica, Chile - (ARI)",
-    "Baghdad, Iraq - (BGW)",
-    "Annaba, Algeria - (AAE)",
-    "Canberra, Australia - (CBR)"
-   ],
-   "n_components": 67,
    "news": []
   },
   {
@@ -372,6 +381,26 @@
  "hazards": [
   {
    "kind": "Earthquake",
+   "title": "M5.1 earthquake, 182 km N of Hicks Bay, New Zealand",
+   "when": "2026-11-29T02:27:59Z",
+   "level": "green",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8s",
+   "place": "New Zealand",
+   "detail": "",
+   "news": []
+  },
+  {
+   "kind": "Earthquake",
+   "title": "M5.4 earthquake, 170 km NW of Tobelo, Indonesia",
+   "when": "2026-11-29T01:30:50Z",
+   "level": "green",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i",
+   "place": "Indonesia",
+   "detail": "",
+   "news": []
+  },
+  {
+   "kind": "Earthquake",
    "title": "M5.1 earthquake, 191 km NW of Tobelo, Indonesia",
    "when": "2026-11-28T21:14:25Z",
    "level": "green",
@@ -449,37 +478,137 @@
    "place": "Russia",
    "detail": "Tsunami possible",
    "news": []
-  },
-  {
-   "kind": "Earthquake",
-   "title": "M5.2 earthquake, 93 km W of San Antonio de los Cobres, Argentina",
-   "when": "2026-11-28T02:25:05Z",
-   "level": "green",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h",
-   "place": "Argentina",
-   "detail": "",
-   "news": []
-  },
-  {
-   "kind": "Earthquake",
-   "title": "M5.1 earthquake, 73 km NNW of Ph\u00f4ngsali, Laos",
-   "when": "2026-11-28T01:17:42Z",
-   "level": "green",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b",
-   "place": "Laos",
-   "detail": "",
-   "news": []
   }
  ],
  "news_reported": [
   {
    "pubs": 12,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "CBS News",
+     "title": "Thousands still without power after Thanksgiving storms",
+     "link": "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/",
+     "date": "2026-11-29T02:09:43Z",
+     "desc": "The fallout in East Coast communities began easing Friday, and power was slowly restored to hundreds of thousands of customers.",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "NewsCord",
+     "title": "Hundreds of Thousands Still Without Power After Thanksgiving Storms Across U.S. Coasts: 11 outlets compared",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUkdEa2s1MmM4RU1mOWZGbXNBWmRPdUxsRjlqNm9hZ1N6Q1hveWU3bFBHbkNvNGE5RTBqWlUzbzlVQU80OEY2dzdXdWRkdjQtMktEZ0E0eWF5MFBGZ1NWdDRIMmpJek5GUU9VbjRzcGd4Y1BFZkZUM3FpbWlPVk9BTHBMa05CdnA5Y3pDczFaRkdZQ2dHb3pVcXo4VEtUWkJnNGpyekZCNWhLc0ZKS3JNbVBXY1pxd2FMQXo3Vm9KQkNFX1ZuZzY0S2Z6QkU0UG9TNDE0UEgwMXpJWTNOb2cyNWZqZTg0UzN2MGc?oc=5",
+     "date": "2026-11-29T00:39:23Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "AFRO News",
+     "title": "Thanksgiving storms leave East Coast communities cleaning up after flooding and power outages",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSE8yTWUtYzNud1lHX3FKcVk2MW1OQl9hZXpPRzdIdXJadEZsZlJqaWx4MWdtME0xQWVBUWE4bmRkcjRRTEQ5V0xTU3M3cUdQM3gtb1dfa0xkQk01MG1qX01OUERocnYza3VvQjVpV2hCUlVwRl9USnY5VTdSaTZIN0lDeEV4WnpqQnFDWWk3UTFHdlNNb20zYnM0a2g1RUdLajdiNU9NMHZuLUEyNGpZb2hrR2F3R1AzM3JSWXFRMTdnMUtucXR0UWthQlg1Y1Y1c2JN?oc=5",
+     "date": "2026-11-28T23:34:37Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "Stamford Advocate",
+     "title": "Hundreds still without power two days after Thanksgiving nor\u2019easter",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1czcncwempNSm5pV3lYRHM0dWNNaGItR2xEbllVX2NPMXBKeWY1TGRvVEROZXVnblROZXNrWk9fOUttYzg3UGVnMTBfckRFLXFDV0Q5UGRmWmtEeWoxQmFvQ3ZZc0RvS0RMYnNpU1pVZ1FfM25NTnRmejNFdVNOa3BvVTl0ek12cFRTa09POFF0cElraWpQcS1Kdi0zem1SRkFuYUhLU1dpLU13azNzb2h6amtjQQ?oc=5",
+     "date": "2026-11-28T16:21:51Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "Guardian",
+     "title": "Storms clear for first ever postponed Macy\u2019s Thanksgiving Day parade",
+     "link": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
+     "date": "2026-11-28T15:20:13Z",
+     "desc": "New York tradition kicked off two days late as east coast still recovering from power outages and travel disruptions The rescheduled Macy\u2019s Thanksgiving Day parade kicked off on Saturday in New York City after severe\u2026",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "KSDK",
+     "title": "More than 29,000 Ameren Missouri customers still without power Saturday morning after Thanksgiving winter storm",
+     "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNQmUtaHhickJSZExCRjZTUEZHSmZHVlF3Qmgxemd0OGFvSEs1YVNEOUFGZHlaNGw5MmwzbGJxYUluLUI4eTJUWm5YLWI2bVJ2Zm01WTdZMEQyempuNzJ0M005UTNXSzF3OHFaOEo5WTYtLVlKcFN5RFJrUGtRV05GM0JndnJ1WDVOY1ZlUlZvTnhacEMxZzl1eTZMSlZRajBEaElZUnZUZEhhQ2JZT0FGV3dQelR1MEx1Sk5HSEdhVjFoNko5NVlmcGlid0tCdGhmaXpMWTlSWjZSblQyN28tRXlWa01IZU0wUXNvTHc2X0F5eFk3Tl9KZ1RlM2lFQU9WcFhwY0t3el8zWkZBVll4Y1JCVHgyQ19MenZEZHZ4WEVyVUIyamJ4aGZn?oc=5",
+     "date": "2026-11-28T14:20:18Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 9,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Fox News",
+     "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZE9ST1FUaXdWeFptbk0wWG5SV1FrT0I3bWR4OGl5aE9GVjB6YWlxU3AxNzJwMDBGT1ZYSFBkR01OanRSRnVfS3lKMGt0T3BfMm9EbHNxOGc4VmdELWtSMjA1cFVDZ0VOT0xYWU1PX0FKWkxOMVQ1R01heWRzeEFJMkdwOVo0bkJKa0Z1S0gwanhQdWlWbjk3emhzbzJwQ2JHQjlkZ3NtbF93REhv0gGyAUFVX3lxTE5KQi1FVHNicTNVOHRUNFRKcWlsRzFEcmZ3Ynk5NzhxYVR5bzNXcERBZ2Q5LWFvd0JTWmc2VVJCd1hiaHNSMHE5cml4bDFKMWRqYjBudDFxZUEzcmZvdkNaZVd5TXI2M3IwUGhFemhzbnY2YXhpalNuRkt4TkxNc3hKQi1SSG5GM3F3VkJfQzZ4TDRHWENnd0FFV0h6ajEtekJfODU5SWZua0p2ekI5QnRGOFE?oc=5",
+     "date": "2026-11-29T02:15:54Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Investing.com",
+     "title": "College Board cyberattack exposes user data, disrupts account registration",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZFBaTFI0N1lCNXBIeGxkLU9pSXBzQmhVZEVkaVdIbEc3ZFVpR3pDdG9OZzdNVXZteER1di15ZEI2ZE5qVWJwa09OUjREV0pEZVcybnFSRVVKNVVSRTdZT2NVNjNqWEVzRFY5T1A1WWZnRjI4T0EwdkhKWXdXbDhxVGc1ZGxncTFWQ2JhbGk5WVpTcFNva3lMeEdOd0ZzTU5kaEZoN2drbVhMSmtLSDYyMzF4WVBwNTVsWi1GUm5fMjRKajA?oc=5",
+     "date": "2026-11-29T01:40:43Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "cwibc.co.id",
+     "title": "College Board Confirms Cyberattack Exposed Student Account Data",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XRVV5UjJBZGdvemxBRlZ4VnNDdlBHYnFnRXJYOVBOcE5aczlNakM4QXJsa1JYd3Y0dWl0cHNtaTFpd0dEdEs5WkhyNkEyVFFpYXNMekFaMk9mZnR6alB1SU1qRHhqZGMtNWtCN1JB?oc=5",
+     "date": "2026-11-28T23:52:00Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Mezha.net",
+     "title": "College Board says cyberattack exposed some users\u2019 basic data",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQemVMSERLb0dDWEdwWS1LV051NnFIU0JkOERfUEdyb3hieUozR3NQQjRRellTdmwza0tjRlFYdjFmSHhJV2xTOXdqdmtlRGhOY3pqblh1V2JyZ1Y1eFJXQ2xEUW55MDJ5Ul9tMlJrQWZURlBOcW5UZV9aNXhrQTd3dmEwMA?oc=5",
+     "date": "2026-11-28T23:14:09Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Reuters",
+     "title": "Cyberattack on SAT administrator College Board exposed user data, organization says",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd01wS0VHbmZVUGZNcE5YTHN5WTVYUVB0eWpvN0JxZGhwbmN6Yng2eENUMWlnTDdQOUQwZ05nNGd1RXlhUExUeHVIdmxhY1J5c2dDMVZpZE9zVUczXzZGUHVRaTJ4YlpZV1E1eDlCeks2eV9jNTdTaDBlcVlGcmhSSXI2TlUyVDlXVklaU1lsZU1ydVdvU2t3TnhtUGVFRF9CM3lZajhWOVdNbHkwNjBpZTJVMjh0aFFsUkxWY0xzMFNBUQ?oc=5",
+     "date": "2026-11-28T22:33:43Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Forth.News",
+     "title": "College Board Cyberattack Exposes Student Data, Uses AI Tool",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14R1Z2YUlZYWtpU0ZEU1VieU9Qa0lkWHpwSm94X1R0ZXpnNEF6dTVOMGNCa2xIa0NlQ1dGV1RnTkUyMktZVVJETk16Wm1xOVMzNzV3VG5TWHJZRU9fczUzNktB?oc=5",
+     "date": "2026-11-28T22:33:33Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 6,
    "cat": "cyber",
    "headlines": [
     {
      "src": "\u8054\u5408\u65e9\u62a5",
      "title": "UK Department for Work and Pensions suspends some online services after cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM0ZMZDVKVURSdHNsSWlmQnotdjFtRERoRXllLWJtaGdLV1cxYWYzLVVXTkwtM01kYUZacFJiTmRPRlBfcUFlSlZENHoyYnZkNTMyS2xtcUhfZmQwSTBQSTBUM01XRm5uSWNoZ2ZmTGRZWFJnaXVDUnBJNmhxWXB2cXZOMm5uRWF2RHJJcUNuQ2NTY3NFNENENWx4VmZjblV6REdLUzY3c01jdkxXUFVFcjJKc2xtZ0ZXNEZB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkFNV3YwY0VYckNSNlVWWF9HOEJVVjJuWUEwRDRvcHItY2hYWmRFZ01XS3pwYVpmQlZUNFVTWDJiYW1aRV9TOXJHYmdWNjJJU2hlblE1WTNaeUVGQjJQZlNmN1pjZHJieTNMLUlwdzlubkM3VEVidjZjY1F1STlQUWRtZVh2OURtd0VvaGFjSXNhclhXZEZkVzZSaUlZM1NQQkZpdFEzN0NIZE1hdUV4LTFma3lZcGV2enRiTV84STE3dlNteWxjZElmSTlndXBpcFdGODJxdw?oc=5",
      "date": "2026-11-29T00:23:20Z",
      "desc": "",
      "cat": "cyber",
@@ -504,15 +633,6 @@
      "outage": true
     },
     {
-     "src": "LinkedIn",
-     "title": "UK Confirms Cyberattack On Department for Work and Pensions As Services Remain Offline",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmVNOWtSMllqaWN2NE8zYmVvSXdLYTgxQXpMNTVsbTFkWXFlY0g0emcxTFNKQW9FUmdRRGNGUEdpMXpYeDc4cTdXeXc2eVZBb2F6Ui1GU1hSeWZyd1hxZk1tRmJ0bmlCM1c4NjZ3eXdmanROQkRhVHZWMVVsZDFzYmpXM1dRRDUtVGlsRG5n?oc=5",
-     "date": "2026-11-28T20:30:04Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
      "src": "CBS News",
      "title": "Cyberattack hits U.K. work and pensions department, some systems still offline",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNE1MNkM4bTktYjJzLVhpcEpzdGV2M29Sb2p3TWE2NW96aFV2ZTJKcjVRRm0xX09qejFLM2tUQnJkSnhPd3JBYlpSTTNvTUZ4TWF1YTB6MFZVSktfRkI4eWpOaUhLYVhHbXhVbHBmcFEtamJOVW9RX1pMVVkzSkl0Y2NuNTU?oc=5",
@@ -522,78 +642,147 @@
      "outage": true
     },
     {
-     "src": "CBS News",
-     "title": "Cyberattack hits U.K. work and pensions department, officials say",
-     "link": "https://www.cbsnews.com/news/cyberattack-hits-uk-work-and-pensions-department/",
-     "date": "2026-11-28T18:40:16Z",
-     "desc": "The Department for Work and Pensions, the biggest-spending government department, said in a statement it had experienced \"an attempt to gain unauthorized access to our systems.\"",
+     "src": "The Jerusalem Post",
+     "title": "UK gov't pensions department was targeted in cyberattack which took services offline",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94OXJlTHBxWHBBYVVwOUs5WWtBLXdjakZJTW1weFpRaml6Z1ZSOURCa210cldWNTh6by1Yb3lYVnpfaVJ3elZrekpqNWZMVVRZVXVLbXR2Skk5amNRSWhr?oc=5",
+     "date": "2026-11-28T16:58:41Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "The Guardian",
+     "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlFOMDgxd2lDNkc1aE1JTFEwbGNBOEVZdlVMV2NJSUl2Y0MxZHg0S3JlMmVEN3h2S1BaeTMyME0zSUpmM0JmcFg3SEx2dU9BUVhCNE90SU5GRUNpVDdkQXpqUkZOeVhVMnVIWU56MF82T1FQdnBIMUF1ZjJiWTAzSl8zcHBOT1kyYXlGWjBpQXZhMk1oX2VwNzVxRlJkMTZybVpDbHhSd2h2QUZvVm9oQjdZMldIblp5dEJZcms0bw?oc=5",
+     "date": "2026-11-28T16:46:00Z",
+     "desc": "",
      "cat": "cyber",
      "outage": true
     }
    ]
   },
   {
-   "pubs": 11,
-   "cat": "power",
+   "pubs": 5,
+   "cat": "cyber",
    "headlines": [
     {
-     "src": "Latin Times",
-     "title": "Historic Macy's Thanksgiving Day Parade postponed as nor'easter leaves nearly 1 million without power",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORDE5R3YtV1pOcEh5UHFOQ3VvZERZUTgxZlpRdUJOekFmNkJGeVM3ZGVkZVFUeXF5RkFTM21ON3Y2WXBxTXk4aG5pSFYzSThHZGVUUXA1TXlFZ0lVODdYbzUycGVCc1JYWXhjREpYX2NCRjdNWVhrQkV5X3o5ZzNpRHdveXEyM1FBMkVkeWRn?oc=5",
-     "date": "2026-11-28T17:58:30Z",
+     "src": "Yahoo",
+     "title": "UK's pensions and benefits services remain offline after cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVS1zTTR0d3FKTEYydzlpOE1hOV9NcVJhUFdKbG5DY0RBU05GVUdSdmE4cGgtT3daQ1dodkVTVXREUjRoV1pZUmZ5Mi1FQTVDb2tVeGY1YkpXUk5CelJkRFA3VU5nM0xFZXpJQ2Fkby1Ed2w0bTBDSXNjMm8zYUFNd3Q0QmVmZWVQa09yUzJfSERZZEJ4dXBkU1N3?oc=5",
+     "date": "2026-11-29T01:03:00Z",
      "desc": "",
-     "cat": "power",
+     "cat": "cyber",
      "outage": true
     },
     {
-     "src": "CBS News",
-     "title": "Thousands still without power after Thanksgiving storms",
-     "link": "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/",
-     "date": "2026-11-28T17:43:00Z",
-     "desc": "The fallout in East Coast communities began easing Friday, and power was slowly restored to hundreds of thousands of customers.",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "Stamford Advocate",
-     "title": "Hundreds still without power two days after Thanksgiving nor\u2019easter",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1czcncwempNSm5pV3lYRHM0dWNNaGItR2xEbllVX2NPMXBKeWY1TGRvVEROZXVnblROZXNrWk9fOUttYzg3UGVnMTBfckRFLXFDV0Q5UGRmWmtEeWoxQmFvQ3ZZc0RvS0RMYnNpU1pVZ1FfM25NTnRmejNFdVNOa3BvVTl0ek12cFRTa09POFF0cElraWpQcS1Kdi0zem1SRkFuYUhLU1dpLU13azNzb2h6amtjQQ?oc=5",
-     "date": "2026-11-28T16:21:51Z",
+     "src": "The Observer",
+     "title": "Pensions and benefits system still shut down three days after suspected cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcTd3LXVoZEhYRUxDVE40bHFEYzgwVTFxYUN2R3JIa2sxLUg3RzdOZkdtMzNRRWFpcHpCbThWYndRM2VMc2M2dUJsWDVtUzR2MUxVeXIzYXBiZ2Fac0tTLV9jb3AzVFI0eE1xZXNVUmVpRWh6bW9CcVpPMU5BZ1ZyNnpyT0RPZ1J0ZUlRYjVmeVVzX29xM0J5U3hHU1oxcHFsbU9BZk9LbmV5b0ZDbzNfUEVTSGY3bUlMM1ZBY1BtaUJTU3lzVjc4Xzlfa19QOWFPQ1IyNQ?oc=5",
+     "date": "2026-11-28T20:57:07Z",
      "desc": "",
-     "cat": "power",
+     "cat": "cyber",
      "outage": true
     },
     {
-     "src": "Guardian",
-     "title": "Storms clear for first ever postponed Macy\u2019s Thanksgiving Day parade",
-     "link": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
-     "date": "2026-11-28T15:20:13Z",
-     "desc": "New York tradition kicked off two days late as east coast still recovering from power outages and travel disruptions The rescheduled Macy\u2019s Thanksgiving Day parade kicked off on Saturday in New York City after severe\u2026",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "NJ.com",
-     "title": "N.J. live power outage tracker: 15K still without power as Thanksgiving storm leaves state",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOFk2aWZ3TWVpbmJHampWN3QyYkxlWWRpTVZkYTZCaWZCejByLWNsMTUyUkJ0T1JiZzFzb1l6UTYtY2hoaVZXU0tCV052dUhiMTJPLWpaTGNwX19RbnBRYndiN3kxZ1FLZXIyRGdveElfaWQ2ZG5oQUtWSmItdzN2eGxiSmhtT2Z6YmdHeXF3TlZWV0tPcDdIY0VjRXNHX3Axa2dtUmI3QjItaUU1WjhPa0hjNnRvNDlQVE9NWm1qa1l2ajEtNXc?oc=5",
-     "date": "2026-11-28T14:11:00Z",
+     "src": "LinkedIn",
+     "title": "UK Confirms Department for Work and Pensions (DWP) Cyberattack As Services Remain Offline",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmVNOWtSMllqaWN2NE8zYmVvSXdLYTgxQXpMNTVsbTFkWXFlY0g0emcxTFNKQW9FUmdRRGNGUEdpMXpYeDc4cTdXeXc2eVZBb2F6Ui1GU1hSeWZyd1hxZk1tRmJ0bmlCM1c4NjZ3eXdmanROQkRhVHZWMVVsZDFzYmpXM1dRRDUtVGlsRG5n?oc=5",
+     "date": "2026-11-28T20:30:04Z",
      "desc": "",
-     "cat": "power",
+     "cat": "cyber",
      "outage": true
     },
     {
-     "src": "Newsweek",
-     "title": "Map Shows Where Thousands Still Without Power After Thanksgiving Storms.",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnZsRVo5M3JIN1BwUHFXTUdpMUZXb21WTkktdUltUm9tTThsbkViby01QkxkSHNSLVdRc0FMcXVTOF9DUmVSOXhtd1JIWU4wejhZVVRIbTlKeW0wdThRMVZxd1Viam9MWW55YVZIa0FiY29yQkJPYmdvWk5VNHlfUGhPamRQWmhtSXl2S0ZSelYtaC1xb2tvQkMtS2MtM1hpYVFMNGNIY3M?oc=5",
-     "date": "2026-11-28T12:47:00Z",
+     "src": "Yahoo",
+     "title": "UK's Department for Work and Pensions says it was hit by cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc3NxY0xDTWRvekkyT00ycXNqQjZiNTllaERuU1Vta0RLUUV6VEV1LVBYWEhndXBEWXdkdXdSMldUVnRwVksxRlB6T19EUThUOGk1b3ZubXphcVFieFIzVEo3YU02R20tSEVJbU9xZ3FHYjZKM01vR2IybW9TZ0FHanNwUGxvRGlQeGFCMFlEV3JnMzg?oc=5",
+     "date": "2026-11-28T17:33:26Z",
      "desc": "",
-     "cat": "power",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Reuters",
+     "title": "UK pensions department says cyberattack hit services, payments unaffected",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
+     "date": "2026-11-28T17:22:34Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Digg",
+     "title": "DWP says cyberattack forced services offline, but payments will continue",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1RlpfSExDdGVNNjZPVThRc3VfWEdmZXV4blBEeEFSWndhNEZuRkFRZ1RfM0ZLVVFZaWtuN2tIc1hjUGdiM2l2VzUwX1VyUnVmMWc?oc=5",
+     "date": "2026-11-28T17:00:00Z",
+     "desc": "",
+     "cat": "cyber",
      "outage": true
     }
    ]
   },
   {
-   "pubs": 6,
+   "pubs": 5,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "MS NOW",
+     "title": "Cyberattack on Air Force cloud computing platform leads to new questions over what could be at risk",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVS1uVFpvaDd0NjBWOFlRcV9IQ2ZhUXVaRzRhazYxZm5sYkVtRWpXd29YZUd0ZEFLV1Nzazl4NkxsTVdMWnAxZG9CczRKVnh3U2daejZacXpVRWVnSXpLRFR2Q210REVTOEM3RVlNR3hqYkF0bHRKM0gzak5xRnU1dExLdklxRWNtZUk5bGt2aUFCMl9ZTGs1Nms4T2VVOXRVcEFzeE43RlBiTmJCdWxoT1pLR0FUUDBWeWppUVFGZ1cyQXZYdVdQSldocVM0SENidGFnRkMybDhpdGdMSUswcXpaWFhILW9I?oc=5",
+     "date": "2026-11-28T21:34:26Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "CBS News",
+     "title": "Hackers breach key Air Force cloud computing platform",
+     "link": "https://www.cbsnews.com/video/hackers-breach-key-air-force-computing-platform/",
+     "date": "2026-11-28T16:25:00Z",
+     "desc": "Cloud One, a U.S. Air Force computing platform, was breached in a cyberattack, potentially exposing sensitive information.",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "MARCA",
+     "title": "A cyberattack compromises the security of a key United States Air Force platform",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVmFBTzZybWpVd01SeTNJUTdvM1JqZk41dTdMaWREay1rTmRoTnlScUxvaHdBNW1sdko1bEpjcmpkSks3bVdoaFVLSmNKaEl5b01OWUdmODZzdVJWR3gzUmNmY0VuRDJjazF5bTZHSlpDS2hkeHYtTnBNYnhENHFtQjV6YlNrY3BQUi1fc0htQ3luMGlfQ0dBenkyUVVQakNVNzFKcHpJeGdURUttYWxTYnJxX0tuR25BUlRTMlBrZ0RJallKdDhRX05OUzdSS1lubnZPbVdn0gHWAUFVX3lxTE5UQU1uelVNZDkwQ2wzMFhIRVVuUEE4MVZLSHdKRlZfX2dwUlVFNko1bks0YjVIczFzeE00VFRraVl2bVZUUGltRVo2TE8zNUI1R2FmUnc0czZabnB2Z1JlRFg5V0ZfTEV3andJaTNVN29vNDJkeTNqOWZfOVpkemphaENrMlRoeUxOeElxUndnNzRqRHFhazFtcGF4a3Fob1BxaGJRQUg2QkQ4ZldUNmJMeGlvYThLRFdXVHphclNtdk5uVU5nNGxPMFhzVXhXbEsteE1ObHc?oc=5",
+     "date": "2026-11-28T11:42:12Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "KTVN",
+     "title": "Cyberattack on U.S. Air Force",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWxBNUR0OTRldzlhaF9nWW5oMVU1N1UyTUhabzBNWk5nRFRjbGJCX21Na2diV0tkTGg2Zmt4Qng4VzloYU8zUGNlSGNZNXU3bWZWWGMwclN6UkdMcU11V3o4aGx1bl9fc3BBaF9hQXgxc2padElHZVNveWxEelZ2cVR4QUk0c0NCVkhTd0FKWENHWmpPQ05oSmlEaHgybUFWQUswYlAwNjZ5WDlWQVVaeUlB?oc=5",
+     "date": "2026-11-28T07:13:00Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "CBS News",
+     "title": "U.S. Air Force cloud platform breached by hackers, report says",
+     "link": "https://www.cbsnews.com/news/u-s-air-force-cloud-platform-breached-by-hackers/",
+     "date": "2026-11-28T02:44:55Z",
+     "desc": "The alleged incident follows a series of breaches and outages that have been reported at federal agencies this month.",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "BleepingComputer",
+     "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+     "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+     "date": "2026-11-27T15:09:40Z",
+     "desc": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 5,
    "cat": "service",
    "headlines": [
     {
@@ -633,15 +822,6 @@
      "outage": true
     },
     {
-     "src": "\ub514\uc9c0\ud138\ud22c\ub370\uc774",
-     "title": "Allstate systems down for days during Thanksgiving week - WSJ",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTFJRVF2Vmxjcm5iWDVsbGhuSjczekNQVG4wVW5tUEtFSHNrVkRqQ3BaQXNleU5tN2tmdHZxYThvVk04VGNzVmFiYmFjMzlacUdxLVRwNV9LLVZLYkVYa3hHT2ZRbDhFWnF4NW4zRGM4cUczSGhYenJfWU5haGdiek10VUxtSTZ6ZW5TQjNBWC0wSFR2NjhBeWdYbVV6dm1IeUo2bTRlMFA?oc=5",
-     "date": "2026-11-28T01:58:46Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
      "src": "CBS News",
      "title": "Allstate roiled by tech outage over Thanksgiving week",
      "link": "https://www.cbsnews.com/news/allstate-roiled-tech-outage-thanksgiving-week/",
@@ -653,152 +833,50 @@
    ]
   },
   {
-   "pubs": 5,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "Demokratis.co.id",
-     "title": "College Board Suspends Account Registrations After Cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3V2M4M09qeFU4ZGh5M1NFUl84dU5VY1VVbnU5ak92WUE1TFdfUGpsb1dXMmZxaVh0MTIxeUdrYmdnaGRVOHBIb3RDZExwck9YQzlLaVVTWVRSYThqb0MwdW5qbWNVd2xLX3V2OFExbHBsb2RVWlRCNWxPekU?oc=5",
-     "date": "2026-11-28T23:55:00Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "cwibc.co.id",
-     "title": "College Board Confirms Cyberattack Exposed Student Account Data",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XRVV5UjJBZGdvemxBRlZ4VnNDdlBHYnFnRXJYOVBOcE5aczlNakM4QXJsa1JYd3Y0dWl0cHNtaTFpd0dEdEs5WkhyNkEyVFFpYXNMekFaMk9mZnR6alB1SU1qRHhqZGMtNWtCN1JB?oc=5",
-     "date": "2026-11-28T23:52:00Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Mezha.net",
-     "title": "College Board says cyberattack exposed some users\u2019 basic data",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQemVMSERLb0dDWEdwWS1LV051NnFIU0JkOERfUEdyb3hieUozR3NQQjRRellTdmwza0tjRlFYdjFmSHhJV2xTOXdqdmtlRGhOY3pqblh1V2JyZ1Y1eFJXQ2xEUW55MDJ5Ul9tMlJrQWZURlBOcW5UZV9aNXhrQTd3dmEwMA?oc=5",
-     "date": "2026-11-28T23:14:09Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Forth.News",
-     "title": "College Board Cyberattack Exposes Student Data, Uses AI Tool",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14R1Z2YUlZYWtpU0ZEU1VieU9Qa0lkWHpwSm94X1R0ZXpnNEF6dTVOMGNCa2xIa0NlQ1dGV1RnTkUyMktZVVJETk16Wm1xOVMzNzV3VG5TWHJZRU9fczUzNktB?oc=5",
-     "date": "2026-11-28T22:33:33Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "The Independent",
-     "title": "SAT College Board cyberattack leaves student financial aid info at risk",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHR5cnZjMldvR1ZHcUotaTEwOV83U1Zua0ZPTXJSXzRwcUxscFo1a1M3cEtkTGJBNC1nSXNUeUdlcmRfeTYydm1ITkxFZUZqdlpkV0hiSWo0eGY5UWdPcW5yeFRrUXoyTjltWERTTjdvNW1IMVprQmNySDNvYVJ6Q0NraGhnTXZ6YmZsakc0d0FkSjlBb3VWSWdqQko5WnB5am1rUkZYMUVBSnJDQi1PRGRrMA?oc=5",
-     "date": "2026-11-28T22:14:00Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 5,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "MS NOW",
-     "title": "Cyberattack on Air Force cloud computing platform leads to new questions over what could be at risk",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVS1uVFpvaDd0NjBWOFlRcV9IQ2ZhUXVaRzRhazYxZm5sYkVtRWpXd29YZUd0ZEFLV1Nzazl4NkxsTVdMWnAxZG9CczRKVnh3U2daejZacXpVRWVnSXpLRFR2Q210REVTOEM3RVlNR3hqYkF0bHRKM0gzak5xRnU1dExLdklxRWNtZUk5bGt2aUFCMl9ZTGs1Nms4T2VVOXRVcEFzeE43RlBiTmJCdWxoT1pLR0FUUDBWeWppUVFGZ1cyQXZYdVdQSldocVM0SENidGFnRkMybDhpdGdMSUswcXpaWFhILW9I?oc=5",
-     "date": "2026-11-28T21:34:26Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "CBS News",
-     "title": "Hackers breach key Air Force cloud computing platform",
-     "link": "https://www.cbsnews.com/video/hackers-breach-key-air-force-computing-platform/",
-     "date": "2026-11-28T16:25:00Z",
-     "desc": "Cloud One, a U.S. Air Force computing platform, was breached in a cyberattack, potentially exposing sensitive information.",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Wide Open Country",
-     "title": "Hackers Unleash Cyberattack, Breach US Air Force Computer System",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSGpJTG40OHdONnhxNEhQN00zZWo0NU4yaXhjaGdHVEFxS2Rzb3d3dUVGZmFmV1NXWVJfaUFHZ3JWOVNlWUR4YTNxU1RqMkxybXVud1lrRzdLRHRnT1dYZkNoWk0tYXBiU2FMMEg4bUVSUWQzVnpucnJTVUl3TGVxXzJtUEVEYjQ1cy1rb2hsRXBRbnl4ZkpXbWlDRmQ?oc=5",
-     "date": "2026-11-28T15:40:12Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "MARCA",
-     "title": "A cyberattack compromises the security of a key United States Air Force platform",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVmFBTzZybWpVd01SeTNJUTdvM1JqZk41dTdMaWREay1rTmRoTnlScUxvaHdBNW1sdko1bEpjcmpkSks3bVdoaFVLSmNKaEl5b01OWUdmODZzdVJWR3gzUmNmY0VuRDJjazF5bTZHSlpDS2hkeHYtTnBNYnhENHFtQjV6YlNrY3BQUi1fc0htQ3luMGlfQ0dBenkyUVVQakNVNzFKcHpJeGdURUttYWxTYnJxX0tuR25BUlRTMlBrZ0RJallKdDhRX05OUzdSS1lubnZPbVdn0gHWAUFVX3lxTE5UQU1uelVNZDkwQ2wzMFhIRVVuUEE4MVZLSHdKRlZfX2dwUlVFNko1bks0YjVIczFzeE00VFRraVl2bVZUUGltRVo2TE8zNUI1R2FmUnc0czZabnB2Z1JlRFg5V0ZfTEV3andJaTNVN29vNDJkeTNqOWZfOVpkemphaENrMlRoeUxOeElxUndnNzRqRHFhazFtcGF4a3Fob1BxaGJRQUg2QkQ4ZldUNmJMeGlvYThLRFdXVHphclNtdk5uVU5nNGxPMFhzVXhXbEsteE1ObHc?oc=5",
-     "date": "2026-11-28T11:42:12Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "CBS News",
-     "title": "U.S. Air Force cloud platform breached by hackers, report says",
-     "link": "https://www.cbsnews.com/news/u-s-air-force-cloud-platform-breached-by-hackers/",
-     "date": "2026-11-28T02:44:55Z",
-     "desc": "The alleged incident follows a series of breaches and outages that have been reported at federal agencies this month.",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "BleepingComputer",
-     "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-     "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-     "date": "2026-11-27T15:09:40Z",
-     "desc": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 4,
+   "pubs": 3,
    "cat": "power",
    "headlines": [
     {
-     "src": "Cyprus Inform",
-     "title": "Emergency power outages ordered in Kyiv and Kyiv region after enemy shelling, later cancelled",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZVlqYVZneGJHUVEyT1I1b0hLa0Rld1JXWHFZRjR3bkFFY2MwUXNVMDZUczBnSU4tX0Q0ekgxVkRtX21XTXBSOFVPc3d2d1RiYzhuZmgzN0E3VElmemhVME93XzNSVVlucjVQRHNKOV9hRlpyWUJiY1dCWXJmM1Q3eHpYSlN6RXNzNWFOZlc3ck9ZbnVlWjctd2Q0aVFRcS1CNG14TnlCc29pelFMOC1sQzJBVXpJbGdPVlRRMl9MRW9wbkpwVXE4?oc=5",
-     "date": "2026-11-28T14:28:05Z",
+     "src": "cedarnews.net",
+     "title": "Power Cut in Ranchi Today, November 29: Several Areas to Face Electricity Shutdown from 10 AM to 5 PM",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWk1YSG5Qb1J4TjN0SElLTDJ1dVhyTGxiZGVuQkQySGI4ZlNGMEZLOEV2cElUSm05RmdBLVlrRk1uYkdNbi1hRzdTdDVqbThFUzRlTnljMldBMlY1SkNobzJUYzBNN1JmM2YzZlRsU0IzT2hiV2VWSm5LMGdBN1FfQ3dselBhTHh1VnU4?oc=5",
+     "date": "2026-11-29T02:31:45Z",
      "desc": "",
      "cat": "power",
      "outage": true
     },
     {
-     "src": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-     "title": "Russian attacks caused power outages in Kyiv and Odesa",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQME9NeUNZUEp1RjRzOTBiT0JETjUtdDBFVE41ZXBSUHh5YUE4TlQzZE1Tb3dfYmhzR2hxNHR2Wnk0cmRUNUFpQ0dIQV9WWUV1MFUyNzdtdUU4ZkJTRHBDV2RheGNubkcyRFA3b185RGdSdjlFVHM3TnhGT1E4cDlEZ0RrNNIBggFBVV95cUxPeVR0VjdiRHBBRTRXR0UtYzJtcndpWGJWUUxSMUlJV0tDczgzUjFnV1BfR1pvNG9NQ3J5UGhoUEpCMFJlWnFXTWxqN182OUhuVDdnbF9aUVp1UWVsYjdKV256UzFNR20tQVJYVDJwQ1VQVVAweHFYclpVU1RCYlN3SjFB?oc=5",
-     "date": "2026-11-28T12:46:01Z",
+     "src": "Oneindia",
+     "title": "Delhi Power Cut Today",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XUnB4RTBIcnFMdS0tdFpIUHRvMGZEby1wZ2NXa1RJZnN1YWNxNnZFQmdSd0hxMFBjZi1KVDA3YUFKcllBUnQtNFZyZ3lqajU1TUtCZjRmTmdPTURoR0E?oc=5",
+     "date": "2026-11-29T00:15:04Z",
      "desc": "",
      "cat": "power",
      "outage": true
     },
     {
-     "src": "Yahoo",
-     "title": "Emergency power cuts introduced in Kyiv Oblast due to Russian attacks and overloaded equipment",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbzRDMGlsSG5id19QMy1uWW1BMTk5U0d0T2FVLWNlQzE1OXZlOXZaTWVPNVR5OGtRbExqUVh5MEpiOHI3c3FBT18ydGw2U1NTNVplbVdMTmU1ckdlNzM0WDcxSVBDd3g2WnF3cjdpMWN1cmxjOXRsbTBwczBzc1ZueElWS19FRWgySVB5akJGc2ctb2VGbDRQVg?oc=5",
-     "date": "2026-11-28T09:11:00Z",
+     "src": "Goodreturns",
+     "title": "Bengaluru Power Cut Today, November 29: Up To 8-Hours On Sunday By BESCOM; 75+ Affected Areas, Full List",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT3pzWW95WXh6UDJxMkxESnRoQ0tjTnMxLWtQTUtIRG96NUhxSDNFYnhuVURXWnRqa0JqMF9YbGx6MzN5YVlVNVVpSFp2ZU5GWnIwSlZUZzZoalNlYU1rdy15RUlueTJSYlVsZnpTWllYaUhaSTV3UmhlNl9sa0c5Q1ItMHZ5aHJGTWt4UkVFT1pQblZ2WmQ1WFY1M1Fibmo0ODhYb2JwSFFfYzhNNWVsNkdsUm91Y0hqdnhNdXhaYnhNSUcwN001OS1hRXZFc3IwdV90OXZYRzdwZDhZ?oc=5",
+     "date": "2026-11-28T22:22:05Z",
      "desc": "",
      "cat": "power",
      "outage": true
     },
     {
-     "src": "Operativ M\u0259lumat M\u0259rk\u0259zi",
-     "title": "Emergency power cuts introduced in Kyiv region",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR2M3Uml1TndvLXdYV1NTLWV3eUYzQ1BxOW1sc1NTd2RxS0E1T29ES2tQam9MdE1tamJ5cERNUGhzWG0yeFlXTGpVRkVyRmV0MXQ1X3dNbjlwN0xGRmFmOEd6cmVGRU1vVFlfT0hiai02UUt3QzhoZDJ1Q2szVzlyVVo3VHZtOGVFdFE?oc=5",
-     "date": "2026-11-28T08:03:59Z",
+     "src": "Oneindia",
+     "title": "Hyderabad Power Cut Today",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LdFNGaUJqdzhrbm4xY1pkUlA0WHhtVHozeFBQQ2lYVEI4XzJ3VTVUMFBEeU51Tkl6bjh0WWU1TWthVVdkdnIyNE9uZEplSGJfRDYzRVlJV2xxWUNtRjVlUlN4TQ?oc=5",
+     "date": "2026-11-28T19:22:07Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "Goodreturns",
+     "title": "Bengaluru Power Cut Tomorrow, November 29: 75+ Areas To Face Power Outages For 8-Hours; BESCOM Advisory",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdVZGbnlaeS1uWlpDemhGZzBjLWdoSVZXWUw5OXI5cC1uQ1NpMnBkd2lVZnFUMnZZMHExdml6a2UwUWdfNjhzR3VuM3VnVlgxVnhBZjF3NDdIOVdxeTlTcVNGX2dLMHg1NGcwbHpDV0Y5VloxcGVaaDI1S19zaGhmVGxpV3QxNS1IUVN1WGhPYTJaYmZnd0tVck5wNTRxOS1hVUQ0am54OWZObkNvQlc2SlBkSUdHMS1DNDAxT0tEbnlhUFhvYmdMejVIUlAzZnVJdUFKbUktVzhGdzFY?oc=5",
+     "date": "2026-11-28T04:11:37Z",
      "desc": "",
      "cat": "power",
      "outage": true
@@ -806,41 +884,32 @@
    ]
   },
   {
-   "pubs": 4,
+   "pubs": 3,
    "cat": "power",
    "headlines": [
     {
-     "src": "LIGA.net",
-     "title": "In the Dnipropetrovsk region, DTEK has introduced individual outage schedules for homes",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdTZUNTRIcFJkdVVxanJSaS1NbTVJeEhHUm5qWHdWX2ZvcnFpTHlGQS1oWXR4SEZQbmpxTWF4UUsyRmNBVUtVdmNXWE9pOGh4bnBpYnJ4ZjdtY2tHVEJXdUcwc1k1RDJIaVJINXVXellWenZSRXZVZXlaNVpSSlR4dHpRbzR1NkRrTkhkTXd0OGR4RGxDYkdWV2lWSGkwMnFUamZKXzZTRWdtTnpPVzVLTXdmbi1yck02SVdsV0xrc9IBxAFBVV95cUxNWlIxZUV0dU5iX2paNGxsOU41ckM0Ml9LYkNENnFpUHlxalJUWlctNWNhMWpiWEZiMG0tckRBNURJZURsX3JDWENlU0tJRWFqNUpyOTVEYThQbi1PdWlTNkVyd0ZmY0NzakktX3pWNkhqazdhMVc2U2YtMEoycG80cWhzaHJVb213YkdCaE54NHdNRlpVd1VGcGp3NW92UXg3WFN0SURFbjdERElrUkpxYldBRTdOS0pob21ya2VwMGxNdnJq?oc=5",
-     "date": "2026-11-28T11:39:57Z",
+     "src": "The Cool Down",
+     "title": "New survey reveals major financial toll of prolonged blackouts on Ukraine's workforce",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY2dhQXNmMy1wVU1SckJiYkpLNHdadlZvdnNDbVR4TlBNcE5sNWQyRGlHWk5lLTR4TG9PRk84THBKMHl6QmszVXRNeHc1eVFicWhFNW1YWUU0S3AtQmY0QVBmeXN2RG9CN1JSbzdmTHBITXdHWU1kcHJqbFNyUW9tTW8xRVQyN0kwVllmMnJsM1NnZw?oc=5",
+     "date": "2026-11-29T01:44:00Z",
      "desc": "",
-     "cat": "service",
+     "cat": "power",
      "outage": true
     },
     {
      "src": "UA.NEWS",
-     "title": "Emergency power outages have been implemented in the Kyiv region, while individual schedules are in effect in the Dnipropetrovsk region",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSUVhdlJoSXF1ajl0RndyYUdENlZsckpNOFhnT0tYUHJuQWtURUxSZFdBNzJMblVMaU5SNjJ4cldyRlVwdkduckNndHJRdDRaQzZlVE9tMlRqSjRjcy1SS3oyZXRENFViSnlZbHExRTE4YmJlVmphQkVqLW9MS2lfN0NPWUNmZXV2Q3pQRGtjQVdCUTZJdUxBS2Q2Qm9QTkwtT0dMaTBocHRZdEk0U1BZR0Jvb1JTQ3hCN0VJOFpLRS1QT2FrcXVKYnhrcnNNS2tsQm9r?oc=5",
-     "date": "2026-11-28T09:19:19Z",
+     "title": "On November 29, Ukraine will experience power outages in up to three phases",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHc4RzhudVYyYUxWQkt0ZDd4eEs4VFpQSlp5YTNZT1FXWVR6azVxamw2WWR3b1lJZEd4aURSb3dmNEktREVxdTZCSzZOd2VDWnB3cVdOTTZTMGExOUlLSGt0bG9nTi00dWxNbW4xVHJtUWNYLVdYa3RWVEtrX1ZkeEcydVduNEx5MDVGZHlwdjVLZlM4UjNNRWtCTWRJc3FRLUE?oc=5",
+     "date": "2026-11-28T19:02:16Z",
      "desc": "",
      "cat": "power",
      "outage": true
     },
     {
      "src": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-     "title": "Emergency power outages in the Kyiv region, Dnipropetrovsk region on individual schedules",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbC1FcHl2c1lxVEltUmhLVjFQcU00dlQwTV9nTVdZc1lWcmJGczVnbXM1c1QtUHM2S1VsdWRvQWV2T2xLeEpvalh6MEtwbnctTk8zMFlCZHJnenNPYnBtcGdjWTl5emdDWmJpTVhQRmZwdWJjeVpKU0NlR0w1T3ZlSnU1V1J0cWxoSzNLQlN2elM1Y3dCX2pudGZwUUlEdlREWVpvandPaHV2NGdnVnExUUFub0RhaDh5QnFFY3FBVkZYTzZRMVdfNmt6c9IBygFBVV95cUxQM2JMajBBbDk3VU16UHNzeHFKd1lBUjB1WlJ0R0Q1MHpaVUJkMHZPcElJYVF0V0piX1ZqNlNDZEc2eGdaeVlLdXo1R0FaTVMyVk9jT3hzc2Z3N21HR2xlQVFxMnFydXlnTDVFWFZoOTBfdDBoS3dNUTctSVl4U2NBTlVRZnhCa3BlM0Nnc3pjSnJOcjExMml4eXNKQkUzYlpfMkQ5ZFUxNDBsRXBXS2lXRHUzS2RwQmp2eF9GT2s5VThEandnazQtenJB?oc=5",
-     "date": "2026-11-28T07:46:15Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "Operativ M\u0259lumat M\u0259rk\u0259zi",
-     "title": "Dnipropetrovsk region introduces address-specific power cuts",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMjB0X0ZDVGI4YW5qV1l2SzJ0MmpHNU4tZ2NRSlNiYU1VQmFYdjlqWmRpVTlqbDBKS3hxVVo5cDUySEd1am1JN2d5dnR6TURWNFlYaGtvZ1pCYS1aNjRneXNOZThhN1F6MDZWX2p0MWU4VWZYZWN0SC1HUlhBU0pmQ2tid0pIRkl6eUdkY3Y5T18wM2NVdUVTdEFtemc?oc=5",
-     "date": "2026-11-28T08:03:32Z",
+     "title": "On November 29, scheduled power outages will be in effect in Ukraine \u2014 how long you will have to sit without electricity",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRHAxeE55QzhoNy1HTXN4RVctN1JUd2Qwc09VS1liTzFUVjNHUG5EM2NNUEdRQlV1MHJTOVdoM2dWQkdWdXgxazZ1ZkhndHhJY3B3clNVb0tETTlybDVPeWQxMFdTODRCSXB1S2xBR3gyTnVXeHJOcGtjTDZiOEw4RlJLRW9WMDM4UjBBYnQwaWN2Z2FRWVdiajZxeE1MQVhzZXM0eElVLVNiQUlKVExNNXBtelREMkd0eUpiTXJrQy1DTGFrUWNRMdIBxwFBVV95cUxQanpHeGJIbUhQamcxM0YyT0RZLUFxWmE5RkhQSTNRM1lTcDRNcFUzTG95TDFHbk02RXloU3NQa1dfeWFSUHpBNTNsTVZ5UnFFZG1aRWk2X1lMOE5TcGxGZnM3MHU3N0FvckN2NU8xZkQ5R2hfcC10Z1NqX2QxSWJ5Z0Y4RVkzdXR0SExNbHhuem5JaUs4NWVoZ0VDdTFFUTVXSG5oZHpRWU5wQ1N0cFBXUDUxaDh6Q2N3NjNBekFEd3hwTnY1WE1R?oc=5",
+     "date": "2026-11-28T17:59:15Z",
      "desc": "",
      "cat": "power",
      "outage": true
@@ -910,12 +979,36 @@
      "desc": "",
      "cat": "power",
      "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 3,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "Cyprus Inform",
+     "title": "Emergency power outages ordered in Kyiv and Kyiv region after enemy shelling, later cancelled",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZVlqYVZneGJHUVEyT1I1b0hLa0Rld1JXWHFZRjR3bkFFY2MwUXNVMDZUczBnSU4tX0Q0ekgxVkRtX21XTXBSOFVPc3d2d1RiYzhuZmgzN0E3VElmemhVME93XzNSVVlucjVQRHNKOV9hRlpyWUJiY1dCWXJmM1Q3eHpYSlN6RXNzNWFOZlc3ck9ZbnVlWjctd2Q0aVFRcS1CNG14TnlCc29pelFMOC1sQzJBVXpJbGdPVlRRMl9MRW9wbkpwVXE4?oc=5",
+     "date": "2026-11-28T14:28:05Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
     },
     {
-     "src": "Daily Express",
-     "title": "Met Office issues 12 hour power cuts warning for 12 areas - full list",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN0h4QU9ITW1hTm92R0NZQ0dnZTRsM2dGNDhGNlhMZEVCblZFaWZQSFp6WjV5bE1DWnpFNTdtX01ZRjN6SGF0XzFIclEtSzh4NTRCUFlzbE5ZSEhBZVMyYWJSam1OVnU5ZENQM1JNOVdibU9YMktzWGVIckd2RVhva080elVmTndYV2QxZFBQc1M5QdIBkgFBVV95cUxPN0h4QU9ITW1hTm92R0NZQ0dnZTRsM2dGNDhGNlhMZEVCblZFaWZQSFp6WjV5bE1DWnpFNTdtX01ZRjN6SGF0XzFIclEtSzh4NTRCUFlzbE5ZSEhBZVMyYWJSam1OVnU5ZENQM1JNOVdibU9YMktzWGVIckd2RVhva080elVmTndYV2QxZFBQc1M5QQ?oc=5",
-     "date": "2026-11-28T10:44:00Z",
+     "src": "Yahoo",
+     "title": "Emergency power cuts introduced in Kyiv Oblast due to Russian attacks and overloaded equipment",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbzRDMGlsSG5id19QMy1uWW1BMTk5U0d0T2FVLWNlQzE1OXZlOXZaTWVPNVR5OGtRbExqUVh5MEpiOHI3c3FBT18ydGw2U1NTNVplbVdMTmU1ckdlNzM0WDcxSVBDd3g2WnF3cjdpMWN1cmxjOXRsbTBwczBzc1ZueElWS19FRWgySVB5akJGc2ctb2VGbDRQVg?oc=5",
+     "date": "2026-11-28T09:11:00Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "Operativ M\u0259lumat M\u0259rk\u0259zi",
+     "title": "Emergency power cuts introduced in Kyiv region",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR2M3Uml1TndvLXdYV1NTLWV3eUYzQ1BxOW1sc1NTd2RxS0E1T29ES2tQam9MdE1tamJ5cERNUGhzWG0yeFlXTGpVRkVyRmV0MXQ1X3dNbjlwN0xGRmFmOEd6cmVGRU1vVFlfT0hiai02UUt3QzhoZDJ1Q2szVzlyVVo3VHZtOGVFdFE?oc=5",
+     "date": "2026-11-28T08:03:59Z",
      "desc": "",
      "cat": "power",
      "outage": true
@@ -923,34 +1016,25 @@
    ]
   },
   {
-   "pubs": 3,
-   "cat": "cyber",
+   "pubs": 2,
+   "cat": "service",
    "headlines": [
     {
-     "src": "The420",
-     "title": "pCloud Pass Confirms Cyberattack, User Emails Exposed as Suspicious Logins Reported",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NSU5QUmVuMUZsWHA2eEVxeGZsdHR0MWV0b2RvNElFb1FpYlRiNTJZel9hYVRZbnRtcVdWNHQzV201dm5IOTVCUWE4MHozZ2M4bWNwUkJ6c1RVY2Q5VHgwRE5JMU54TFNNemJHQnNHTndPZ1FTa2E1dlA1eEg?oc=5",
-     "date": "2026-11-28T14:36:48Z",
+     "src": "eKathimerini.com",
+     "title": "Tech outages are only the beginning. AI will bring more disruptions",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTVwemdRbXZKWXBsOThrc18yNE1LLUgweXBwY01jMUZldmpnWWdVT2I1X1N3TXlsT2g2eDlJcndXNHhub1kwU2tLRFFFRzJzT1pEU3p1QmJsRE96RzZ6WEswaWhYVkNYMjdIWGUtODF3alBXbFcwNXNaTFVwaHNIcW5zamV0bHpFRXpNTkF0X1FvTUJaUlZQNWNscmRjX0FiS1lhSl9TRUs2TXYtZklCQTdR?oc=5",
+     "date": "2026-11-29T01:43:32Z",
      "desc": "",
-     "cat": "cyber",
+     "cat": "service",
      "outage": true
     },
     {
-     "src": "GBHackers News",
-     "title": "pCloud Pass Hit by Cyberattack, Exposing User Emails and Triggering Suspicious Login Alerts",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rNElFQk5nd21YVTU5RzI3TVNXQmZfWngxVWVDRVc3ZDV4aldsa3VzMjF3eU85eFdsM0RjNXdPejlsQ09TcjlWR0hxaWVHQUVWN1JYUXFUTFVFMk9kZWVIb19nSdIBaEFVX3lxTFBYbEl2YzQ1eGcyRUt4WWJoZDdfVlRtWmxlZWhBSnFPOExaTHhQTE9kbU9taUM1dXozUXZkb2JMT2N4Y2JLVDc3UU1OVnlRMndua2lQU3ZZb1V3VWJWY2ppR3l4ZzJZN3pa?oc=5",
-     "date": "2026-11-28T09:55:52Z",
+     "src": "Tribune Chronicle",
+     "title": "Tech outages are piling up, and AI is raising the stakes. Could this be the new normal?",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU19QWC1mQ1ZPX3lHN1VudEFfZ0lSdThGckktb1BBU2VWNG1aaVRvVkRtTjZRZkxjRWlKbWhTN0t4bnhOek9GdzZnRDZ3Z2VMNTRCUGtLRmdCVUwxWGttX3RaNEU4Rm5EWmVrYTN6MVdzVDdOZG1YbjBSaW1KYU96MWV5QWpheHlEQzk0dWpkT3ZrTjB5M25uYXBTLW1QRHZMYmIyVTh3RF93dWhmUkotSVl0OXlURV9JcjhTRE5Xa0xnZUMxamFqTy1FUmRrUQ?oc=5",
+     "date": "2026-11-28T05:03:27Z",
      "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "BleepingComputer",
-     "title": "pCloud confirms password manager hack after suspicious login alerts",
-     "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-     "date": "2026-11-27T19:26:04Z",
-     "desc": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-     "cat": "cyber",
+     "cat": "service",
      "outage": true
     }
    ]
@@ -984,19 +1068,19 @@
    "cat": "cyber",
    "headlines": [
     {
-     "src": "Times Now",
-     "title": "Major Cyberattack Hits US SAT Administrator, User Data Exposed",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYjFuMmREN1Q5TE9zRUk3TTEzTFdnb2t6LXZfcDdTMDlHemNaUmFEOUx5LW1Cc1phQkdZNThTMGJKS2FPZWhxWGdNVHE5TEZWSFRvYVNyeDFYWEJHOE9ELW1nd2lNOXc2UVhDb2V2aHBhRk44Vnp4Q2RxNG9IaEJLX0VlNEtnUUVfV280SU5YdjVMTi12T1p1REt2YWh0YU13Rl9pWldKQ2lkNkNQcXpuakxsaXdSbF82ZnVvXzVjZUV3cUHSAcgBQVVfeXFMT2dzYnlaQkJOM0cyZjI3UUQ5RFZ3M0hlVlZtVTgwcmR0aGktSjcxWlRPWEV6cmhsVHdUX0Y2WXBma19MWTBHU1A0M29sX1ZWWnBxUUxfVGdvU1R6ckVwZlN1S0s4OFYyUDUxbEUza2lZaTJpeTladWY4ckNOWHR4RTFnc2xKQ0VxZDR5RlRLTmpoNkxiVnAtQXVsRDlYS3hGbmxtT1ZEY3BvempnVjZKd2VrWm9fVndQeWI3T0g1UVBvazk5clozOXo?oc=5",
-     "date": "2026-11-28T23:11:49Z",
+     "src": "GBHackers News",
+     "title": "Hong Kong\u2019s Octopus Payment System Hit by Cyberattack, Exposing Data of Nearly 30,000 Customers and Merchants",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nN0ZNb2RZSDVLNXp0WFJkdGM4QTdTVXdXWXhpVkhXRll0UW1jRXJEWGxleWJVSzY5UmR6Y1lDRUlGLW1Dc3dBMzhiZkk1V0otVVh5VmUtZFVSc1QwNmZXckREdTVibF9yVDBidmZvRm9KS0hqeVc0?oc=5",
+     "date": "2026-11-28T17:07:42Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
     },
     {
-     "src": "Bradenton Herald",
-     "title": "Cyberattack on SAT administrator College Board exposed user data, organization says",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ea0c3eV9KUFpObWlCbEgtZnZib3lZQVdWY2J4N2c4ck9LbDJFWUhvRnpnRW1WRDJRQ2hnSEY5VUJkcEZxYnhzSnlWcHl1d3ZPSWZlWE9Mand3OG83WFhFRGpuMEV5SkRCU29zdFE5MVZ4WjNpa2h6N3h5ckFOTDQ?oc=5",
-     "date": "2026-11-28T22:32:59Z",
+     "src": "Beinsure",
+     "title": "Hong Kong\u2019s Octopus cyberattack exposes data of nearly 30K customers and merchants",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FZU92dkhOTzZHdGhNT01SSkNNSWJsei11UnBDQkltRExZMkZFZHZiT0dOc2R2MXByQnFRRlBNNFBvTDk2WWRreldNMTFhUFJ5Y1dqSTNGUnZDNDRRQjdJQUtKZlI3b0VYTzY2dkRJa3p4ZnNiOFdOUDNn?oc=5",
+     "date": "2026-11-28T12:39:35Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -1008,163 +1092,10 @@
    "cat": "cyber",
    "headlines": [
     {
-     "src": "CBS News",
-     "title": "College Board hit by cyberattack during college application season",
-     "link": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/",
-     "date": "2026-11-28T21:19:00Z",
-     "desc": "The College Board said they believe the breach involved sophisticated AI tools.",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Wisevoter",
-     "title": "College Board Hit by Cyberattack Mid-Application Season",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSThlRWhZRGZNcWg4NF81QlBOaXZQYkItc29NNVZvWTkyT3BiNmwtSFpXZHNMOEE4YnlMd25kV2F3YUIxUFhYSEFNeGxBZG9rUGhPNkMzNTZ3THJ1LUVBUkxHY2lxdFkySUxUcGFvWnNWNmoyZ09SWEloc2c3cktYbkdsaDBwQlJoM3RNR2hkbzB3ZFhWVzQ1MGtzU2g4UQ?oc=5",
-     "date": "2026-11-28T21:03:53Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "CBS News",
-     "title": "College Board financial aid profiles, student registration hit by cyberattack during college application season, company says",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUzBwdXpkMWtkQWQtd3dHWVQwOFktNnpoaFhIU3h4QWFQenMyZlNGWTlJdVplS2tiVFZEdXY1Nk95WEs5bjJtVmFrT29Yc25WSml1YjhPQUtIb0JtUGtsaVVXZVI2UEtZTWhoWERhNld6VzhCdHZxTjBxampEVk9UcnBvdTA?oc=5",
-     "date": "2026-11-28T20:23:00Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "Washington Examiner",
-     "title": "Cyberattack forces UK pension department offline for days",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQmRRRTNELWhody1FZjNweVkwa1dpLXNOR3dGOVIzX3pLakZQRW8xQ3locmZNY0N5dHJDSmxkTHRiZ0pVa0tfcUt2OGgxakM4LXdUVFg5M3djUlZaVW5vMUFPbUxPbXNvMkQ3LTA5SFZzaVRQYVR5YnhiWThWVHRlRjA4aVUwZHVHakgtRU9FNEoxYlREMUxzSG9uUlY?oc=5",
-     "date": "2026-11-28T20:56:41Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-     "title": "UK\u2019s pension department suffers cyberattack days after hack of US Air Force cloud system",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KRFN2a2trbS14clZhcmpYb3AwVEtVVmszMlJfUE5VUUJuRzItWFM0R3dMeDlGQXdwV0d0QTF5cE9ENFV4M1NRVldPWGMzcUV3cFpZ?oc=5",
-     "date": "2026-11-28T19:45:59Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "The Morning Call",
-     "title": "Hundreds of power outages remain in Lehigh Valley, 2 days after Thanksgiving storm",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2kzNGxGVktxc0kwTTduWmJMNzRVUEd5ZlNjR1hlc0txSHpxZXhOajBKTjVndE5Hd2swNXllX3RFUkViTG9yMjdOZUdqQUZGLTNVNlpzT244b1pCOWdoZE9DS3MyZG9nQ2dZcjBSLWVINUdmMmZoWU5xc001dmxTaUY5TUVPa0JVSmtnaUNXUmFDV09kWlBLa1B3Wmw?oc=5",
-     "date": "2026-11-28T20:18:42Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "The Washington Post",
-     "title": "Hundreds of thousands on East Coast remain without power after Thanksgiving storm",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYVBLOXF6Tmg5N3puOTNjbGxvdF9fbTY1Um43bi1CVmYwVG90XzFKY21aSHlSdlExQ2pGc2k4bzRQOGJOTGRJUXZXTFNXZWZ6a2lQNVFBYnpuaEw2VUhyUGpmNGlfUnE5cGxVYW9XT25CbVFnWkp1SVRkYlEtVG0tejNzeHBldkVaOW1Sb3ZCQW9UR2ZhdHBiaVdfU3FoTzBFclFzb1UyWVRQYlFzWUFPN01PX1FqcnQtQnFld3VQRG0?oc=5",
-     "date": "2026-11-28T01:51:29Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "INDIA New England News",
-     "title": "Microsoft Blames Software Flaw, Traffic Surge and Reduced Capacity for Global Microsoft 365 Outage",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcS1sNFBXcmFTZ0dmYWNSMkxScnJqOTZjWUNoejRLVV92YnFnX245ZWJ6RmJ4eU9SR3dVTlkxajRMUmU0LTRHeFIwVjJkTDN3b2I3YmRmMWNrSlh4Y0drN205di1JQVBTTHlabkUxbzFHN0RxYXV2M0lSRW9ndXhjWVNzMVE5MzFTcThuZmhtUEQydE5RazhaQWhySVpJZWl4VFA1X3hCZXBzTTVpRkY1SkMyNjdTTERkVDRmdC1YRGNWbkRU?oc=5",
-     "date": "2026-11-28T19:58:11Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "NeoTeo",
-     "title": "Microsoft 365 outage report: cause and recovery",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VVzVjdnBJa1ZWZXlDWmYtTzVIVm02V00yVWJ2ak80bDZVRUNuNkIzWFRmeFg4YTJ5bmpCWF91VTM4NGJqRlVWUWJuOFpaNnJubFV5VFJkdHpfSEIyMHpRZ041V2FEcHB3dmhPNzlKaER2VjBhVFU2cHZYbFRFb2s?oc=5",
-     "date": "2026-11-28T11:32:38Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "UA.NEWS",
-     "title": "On November 29, Ukraine will experience power outages in up to three phases",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHc4RzhudVYyYUxWQkt0ZDd4eEs4VFpQSlp5YTNZT1FXWVR6azVxamw2WWR3b1lJZEd4aURSb3dmNEktREVxdTZCSzZOd2VDWnB3cVdOTTZTMGExOUlLSGt0bG9nTi00dWxNbW4xVHJtUWNYLVdYa3RWVEtrX1ZkeEcydVduNEx5MDVGZHlwdjVLZlM4UjNNRWtCTWRJc3FRLUE?oc=5",
-     "date": "2026-11-28T19:02:16Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-     "title": "On November 29, scheduled power outages will be in effect in Ukraine \u2014 how long you will have to sit without electricity",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRHAxeE55QzhoNy1HTXN4RVctN1JUd2Qwc09VS1liTzFUVjNHUG5EM2NNUEdRQlV1MHJTOVdoM2dWQkdWdXgxazZ1ZkhndHhJY3B3clNVb0tETTlybDVPeWQxMFdTODRCSXB1S2xBR3gyTnVXeHJOcGtjTDZiOEw4RlJLRW9WMDM4UjBBYnQwaWN2Z2FRWVdiajZxeE1MQVhzZXM0eElVLVNiQUlKVExNNXBtelREMkd0eUpiTXJrQy1DTGFrUWNRMdIBxwFBVV95cUxQanpHeGJIbUhQamcxM0YyT0RZLUFxWmE5RkhQSTNRM1lTcDRNcFUzTG95TDFHbk02RXloU3NQa1dfeWFSUHpBNTNsTVZ5UnFFZG1aRWk2X1lMOE5TcGxGZnM3MHU3N0FvckN2NU8xZkQ5R2hfcC10Z1NqX2QxSWJ5Z0Y4RVkzdXR0SExNbHhuem5JaUs4NWVoZ0VDdTFFUTVXSG5oZHpRWU5wQ1N0cFBXUDUxaDh6Q2N3NjNBekFEd3hwTnY1WE1R?oc=5",
-     "date": "2026-11-28T17:59:15Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "AP News",
-     "title": "UK\u2019s biggest-spending government department confirms it was hit by a cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWZPWlNDT2h1SE1wbWZNMFZmbEgzUGQySTBFYkE2T3M0QkUwWjkyX1pESDd6c0RQVkhLWHI5VWZhZXRHbGU3ZEgtWXU2WVJ5Q0dQYjhuVW5ZTjBsMzZPc0xUTjJLTlZsRmlaZHlHRzh6MEJrck0xckN2N1hLNkRfa2dYeDF6TF9vSDNOd2lLbkJzdDl5MzBzQ2dGWG5WVGpKcHNpN1luY3QzZlJjaDE4cg?oc=5",
-     "date": "2026-11-28T18:47:00Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Eagle-Tribune",
-     "title": "UK's biggest-spending government department confirms it was hit by a cyberattack - Eagle-Tribune",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYWIxQWFNWFBFbi12VW4tcl8tNGp1ekVqVzNjanR5XzJzUE1uYndEdlF1dm0yV0doN1NpZzFSaDZDbThoU3h1TFZjaHNWMDlGVkpYRTNkMGFlTmp0aUx5c0lfZHFka0pMUHRBNFEwVzVJbWN0Z3BiWjN5Q0lqeFUzSlJOSjVxdGQ3Z0ZhMEVqNXF4ZXBhMFlETHNZSWctZmtKTFJnNXgzX2ZPSTNUaTE3WEQtVWNnb01RVW5QNWlhSWdIT243ZGdJd1EtYmhLMjdsTXRhT0pHTkRHOWo4S19pLTh0TFVVUThSM25NYnRjSDBPUjhLUEtTMw?oc=5",
-     "date": "2026-11-28T18:09:33Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "The Times",
-     "title": "DWP confirms targeted cyberattack forced benefits system offline",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQUVCOW1uVkc2OHF2SWRZRjdXY2FBUFZvVnNxQXNDYUJBYk91bFc2WmRkTVd6MzZsWHBLWmQyMllRcGJjRGpad1dQMmgzUTUwc3lxTGVIdFRkd1hqUldrbTdYb1hHUE5nSWRmN1cyc2xxNFBvSXhBbFdROWJ4RU1vUVBuUmszZjBtM2J6anEtTFJDZnZGTjJFSVJuNHlJa09iS3VCcXBOdzNSRlhl?oc=5",
-     "date": "2026-11-28T18:30:00Z",
+     "src": "Daily Express",
+     "title": "DWP state pension payments update after cyber attack outage",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeFc3REl2V1dsWEhKQm5uQ2FrZERoaFdlVnBlcFNWTGZaWkswYThhZVVqMldPQ3ZTQ2pFa205Mi03QmZvTmpSTFdxS3RIY0NCTS10WmhIOWNMWF95MmFMeUx3MnN0eGJ0WVY2QTZqRnBjWnZiNUUzeVBiT3JZc0tHWUdFVmo0ck1RdTlaMFJ0UXBtNkQ4czJN0gGcAUFVX3lxTE9MZ0g1Sk01UUlyeVlEUUlfbWFrS1o1VHk5QzZjZ3pFcGJLQ2hVM2M3VUVqU0Zic1RvZ25DV0FJWV9ucnRhbnNRdS1kY2g5THlXSGdxMHd1SF9jQklGdjFLOU9pSUcwRnM1QTJxTDRVTUFOb1ItUVh6WWYwaFh0TkZmeE84djBhcVBtWjBlN0NJVk5ScWJVMHQ5LWZnWQ?oc=5",
+     "date": "2026-11-28T16:36:00Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -1182,96 +1113,48 @@
   },
   {
    "pubs": 2,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "Sambad English",
-     "title": "US coastal storm leaves homes flooded, thousands without power",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc2V6TGRaX0x0WGgxTzJRanM0eXBCQTFmeFBfeXhIZ1dZRW1ZcHNRdFpVZ0FsNThHYjZwd2l0UmJvMGpUU1RRc2Y0Ny1Oc1hSWXJDVTJwN19vZGVsUHpIcGY0c3U0SlFTTUczakF2UFZqVFpkYVBPWThfZ1c5NmI2eHJfcTI1OEdvaEFSbTJ4ZVJwcl81MG55b1VFSy1ZNzZIZ2J4czdGNEthLTVjYzFlbnRneS1OdHhSOE5SU1VhYUYwZ1lVZHlaRTEyUXFycFXSAc8BQVVfeXFMTXNlekxkWl9MdFhoMU8yUWpzNHlwQkExZnhQX3l4SGdXWUVtWXBzUXRaVWdBbDU4R2I2cHdpdFJibzBqVFNUUXNmNDctTnNYUllyQ1UycDdfb2RlbFB6SHBmNHN1NEpRU01HM2pBdlBWalRaZGFQT1k4X2dXOTZiNnhyX3EyNThHb2hBUm0yeGVScHJfNTBueW9VRUstWTc2SGdieHM3RjRLYS01Y2MxZW50Z3ktTnR4UjhOUlNVYWFGMGdZVWR5WkUxMlFxcnBV?oc=5",
-     "date": "2026-11-28T17:35:29Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "Lancashire Telegraph",
-     "title": "Power cut leaves more than 1,700 Lancashire homes without electricity",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdmxwZ1gtX0FBLXlVempMR181Mnk5aTQ3dWpKUXRiRXVpRWtCWlJLX0RIX0U2eUNqMnUtVWlCaFBpalRMOTJtUk1MaWNYVGxvSUlPVVlKQnZHSUNYbUJtZkFhcDNCSWdYcmc5X2tvam5kcm0wUUhoTDV6MGhxY1NCS2lXdUlrMC1kQ3ZmTllON29rTEpyV3loVVdVM3pHTEp3SDU4UngybHYzSndselVj?oc=5",
-     "date": "2026-11-28T15:32:00Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "The New Voice of Ukraine",
-     "title": "Kyiv faces possible power and water outages after Russian drone attack",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY1dQeUlfamU0dEJVa1lWcVY2dXZLS2JoRmh4bTRNeTI4VkxHMk8tOWg4Y3dxYTZndzRzZXpZaWN4QnIyaV9TZGZxdmZGdEJueXRULWVWaWd1REkxTjBxdzAzYTJwVk9kdFlhbnFvWVUwS1VSakliRE9RZzhiblViSTNVaGNRWk1sY0lHNF94MjVXQWRldURSX1AyOE9mQzM5Z19jQlFYZTBIcHp3R1B0TkhMQlhYMkVzUWRr0gGwAUFVX3lxTE5NR3VhOGItVjZQRXhlZ003WHVkazIydm1GUm9QUng2aW1vRGNFT1hKcXBSVTRCSUJGejJYdmF2dFh0Y1FFcGlDb1lNV1NoSnVHVllYbW03QVlJWW1SNUJfX0xjNTAxSXI4WG5DVWdLNDJCUXhnbnVpZm5IZE9NVVIwWDRURV9wN0VXbEI4VUdQdk16MFdHWURNNTg1NmJUM0dxV3VLMXZYNUxMQ2cxajFl?oc=5",
-     "date": "2026-11-28T17:00:00Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "Interfax-Ukraine",
-     "title": "Russian strike hits critical infrastructure in Kyiv, power, water outages possible \u2013 mayor - Interfax-Ukraine",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPSy1fU3dGN1J0d3E5MmwtczZYYi1wSGphRFNCcVc0U2NjVTF4UjNBbkxBeHZlVWN6MkFwaGY0MldCN3VZejVNb1RNSUVjdktydjFJRnlRdzk3dS1KbW9SbDBB0gFnQVVfeXFMUGtVNHk4VURJbURrQkNsRkhNcTBoRUlDNUl1TzVBSzg0eG05b2w3eEJla0UyQjlkVU9jRVV1WnZldWV4THh1elIwaF9IN2cwb05XYzhxOVg3TWNpY2N4S0l6X01KRmlvMA?oc=5",
-     "date": "2026-11-28T13:24:54Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "Wisevoter",
-     "title": "CYGNVS Launches Outage Communications Hub",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2RRdVlxbEw2YVBaaW1SaGJ1eVUtcGVUQUNkUy1IOVdLQVRianRDcnBmbFc4TE1RTFAxY1hveFZyTHRPRFNuMUFfbWkzRVZaTlR0ZEF6akJLRmZ1TmJaRTRIQzdDUm8tYmFIbEFXazFGeFc2c0pLaHdoV3pWcm1UWWpjNTFIUXJH?oc=5",
-     "date": "2026-11-28T13:43:50Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "Cybersecurity Insiders",
-     "title": "CYGNVS Introduces Outage Communications Hub as Major Disruptions Expose Business Continuity Gaps",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1NaekVIQ0Y1Qzc4RlRfbXdaMmUxY1JUZjNBaWNxOGQwQ2h0SndzQ1ZZMG1HLUVEc0FsWXk4M253ZU1uSzd1cTNJMkpJRFVwb0VITlNhMTZnUkh3OVpTQ2xmVWE4RUZlZzRhWXhGWUt1SnZtc1ZvU3F4dUNKbE41QkVfb3dxZmd1MXFIZHgwaVVHZWlUME91TC03V1ZaNlRFWUxWcWRkQkRhRHBNR1NmdFNNTWRySXBuMno5b2VLSXA2VWV4ajNsZFJLOTJnSC1RZVE?oc=5",
-     "date": "2026-11-28T12:40:38Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
    "cat": "cyber",
    "headlines": [
     {
-     "src": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-     "title": "South Korea postal service hit by cyberattack, personal data of 1.13 lakh customers exposed",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90RVhBV3VpNm95ckNIODNLdHphaTNVcE5ncjVqalhQMm05OUhOZWxMLWkwMF8tM3FTSXBtbGhuQ1NVdjVmTjBMWC05VVF2cXJZVE1r?oc=5",
-     "date": "2026-11-28T10:39:54Z",
+     "src": "Beinsure",
+     "title": "pCloud confirms password manager cyberattack, exposing user email addresses",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcUN0SWtrT3p4aWNIZ1hTbUhEWThXLWNpYm1FeGxEaG44MEc2UklBUTloRmdmOVZmX0kySlRWXzIwTVNGXy1VdEV3dW5IejEtV25FVmJ3UGZDclN0d0hoemNUWmtIZlFMOWtReHZzelRrZTJVUE1wOEtqRHRsSTdxZGFSQWZ0MjlDWEZPU2xwTzRROXEzbERpam5TbGV4b3d0Mk9N?oc=5",
+     "date": "2026-11-28T12:59:53Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
     },
     {
-     "src": "Free Press Journal",
-     "title": "Korea Post Hit By Major Cyberattack, Personal Data Of Over 1.13 Lakh Customers Exposed",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ1J3X3h0Q01GTWpIMUQ5djFtcU1VTWlLcVlCRGZ6NXFkc3JZNWdZQ0pjcXJkY0NTR1Z1LWRUTWFvOGlGeFcwZUwyTUhad2ZkOEFmaElNQTB1S2dRcGk1QTZOaThabGtCbGtrck5faEY1RTBFSG1qNGtXREUtNVFiYm9VOVdSUFZ1cHJUdVcwMDNydjBSRDA1alVLVnZkRG5ZWk5MbVpib3pURWhlYXpkVkc3U3p1aEVFTTBoV0lpWEh6clJJRGJBb9IByAFBVV95cUxQQ1J3X3h0Q01GTWpIMUQ5djFtcU1VTWlLcVlCRGZ6NXFkc3JZNWdZQ0pjcXJkY0NTR1Z1LWRUTWFvOGlGeFcwZUwyTUhad2ZkOEFmaElNQTB1S2dRcGk1QTZOaThabGtCbGtrck5faEY1RTBFSG1qNGtXREUtNVFiYm9VOVdSUFZ1cHJUdVcwMDNydjBSRDA1alVLVnZkRG5ZWk5MbVpib3pURWhlYXpkVkc3U3p1aEVFTTBoV0lpWEh6clJJRGJBbw?oc=5",
-     "date": "2026-11-28T04:11:59Z",
-     "desc": "",
+     "src": "BleepingComputer",
+     "title": "pCloud confirms password manager hack after suspicious login alerts",
+     "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+     "date": "2026-11-27T19:26:04Z",
+     "desc": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
      "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "UA.NEWS",
+     "title": "Emergency power outages have been implemented in the Kyiv region, while individual schedules are in effect in the Dnipropetrovsk region",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSUVhdlJoSXF1ajl0RndyYUdENlZsckpNOFhnT0tYUHJuQWtURUxSZFdBNzJMblVMaU5SNjJ4cldyRlVwdkduckNndHJRdDRaQzZlVE9tMlRqSjRjcy1SS3oyZXRENFViSnlZbHExRTE4YmJlVmphQkVqLW9MS2lfN0NPWUNmZXV2Q3pQRGtjQVdCUTZJdUxBS2Q2Qm9QTkwtT0dMaTBocHRZdEk0U1BZR0Jvb1JTQ3hCN0VJOFpLRS1QT2FrcXVKYnhrcnNNS2tsQm9r?oc=5",
+     "date": "2026-11-28T09:19:19Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "Operativ M\u0259lumat M\u0259rk\u0259zi",
+     "title": "Dnipropetrovsk region introduces address-specific power cuts",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMjB0X0ZDVGI4YW5qV1l2SzJ0MmpHNU4tZ2NRSlNiYU1VQmFYdjlqWmRpVTlqbDBKS3hxVVo5cDUySEd1am1JN2d5dnR6TURWNFlYaGtvZ1pCYS1aNjRneXNOZThhN1F6MDZWX2p0MWU4VWZYZWN0SC1HUlhBU0pmQ2tid0pIRkl6eUdkY3Y5T18wM2NVdUVTdEFtemc?oc=5",
+     "date": "2026-11-28T08:03:32Z",
+     "desc": "",
+     "cat": "power",
      "outage": true
     }
    ]
@@ -1301,23 +1184,23 @@
    ]
   },
   {
-   "pubs": 2,
+   "pubs": 1,
    "cat": "service",
    "headlines": [
     {
-     "src": "CTech",
-     "title": "The recent tech outages were just a teaser of what\u2019s ahead for enterprise AI",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qZzNyeTdKcldDLVJMVmlVTXFtWVdzbGR6SENRWFRhX0J5VXRzYjYtR2hxMms1anlYekNCNWRteVpDYnJObDFwZTJUNnRQZ1d3a2NEakhOa0JZd0ZXclozcVpuNEhMMGs?oc=5",
-     "date": "2026-11-28T09:08:00Z",
+     "src": "NeoTeo",
+     "title": "Microsoft 365 outage cause: how the failure spread",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdVhBcG1vM0NkLUtHdHQtcTFwUVZ0eGYyODIycFpCRWJOMEtZdzlQZ0xaOFpxaGprT2xtX0lGMU93eEVIM3h5dERSQkFmWFgzOUlfS2E2RC1RRmNsdmk4WkdlSHl5YkgtemdxQTJHN2xsTVF0cEdHOFAtTkI2STRwOWZiczRDLWJRYUI5YQ?oc=5",
+     "date": "2026-11-29T02:31:19Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "Magzter",
-     "title": "RECENT TECH OUTAGES MAY BE JUST THE BEGINNING AS AGING DIGITAL SYSTEMS FACE ACCELERATING UPGRADES | Techlife News - technology",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYUZ1N1Z5dlVsZzVOZ2FnOFZ5M1VkT2hfY0Nwczc1MHJyRUpuV01VaGJiUHFxYmJ6S1pEcEs1WHlZUllqWDlEOGEydFBxOVJ5Vms3Ukx6V0hFWkkta0NmbXdJUkxDd2JETjU2WElaMmF3MlZsdjVVaEZuVTVuank3cWd0eFFnYUg5OUNSTWI5Z0U0YmFPUURLTzZ5U3JuUFdoSlVWOWI2bVB1c2FjajhWRDhZak9HUWlRWEdxanZvNEJMOEFETGtYSXJIZ3RhUXNSR18yY1dJZkRWNEFGNXZiYlpMUzVmVVRNekE?oc=5",
-     "date": "2026-11-28T08:26:55Z",
+     "src": "NeoTeo",
+     "title": "Microsoft 365 outage report: cause and recovery",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VVzVjdnBJa1ZWZXlDWmYtTzVIVm02V00yVWJ2ak80bDZVRUNuNkIzWFRmeFg4YTJ5bmpCWF91VTM4NGJqRlVWUWJuOFpaNnJubFV5VFJkdHpfSEIyMHpRZ041V2FEcHB3dmhPNzlKaER2VjBhVFU2cHZYbFRFb2s?oc=5",
+     "date": "2026-11-28T11:32:38Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -1325,25 +1208,91 @@
    ]
   },
   {
-   "pubs": 2,
-   "cat": "service",
+   "pubs": 1,
+   "cat": "power",
    "headlines": [
     {
-     "src": "Startup Fortune",
-     "title": "DWP keeps Universal Credit services offline after serious cyber incident",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdndOLXAtajNmU0ZiYlFUM3M1cVdqYnRESzkzczhHMmptLV9mRktpb1c3dG1jOE9iUWZSc0otTnctOWNNSE5TOF9zRll1SGpHNU9NYVk5M1pCVXd4d1gzSGRoS1ZpUjdCbTlNZGJiZ2ZaOUZGOE44Rlo3NUxQbkdhaDFaVFJnbVNTR2hhdEFnb2F6ZXNyU0FDNjBqbnpxdzNycnc?oc=5",
-     "date": "2026-11-28T08:12:48Z",
+     "src": "The Straits Times",
+     "title": "Power cuts, water rationing: Sabah\u2019s east coast grinds to a halt as outage drags on",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUGc1YVFlaHVsMU1BYzR6aW93S0hPQUlZcmNkcGxnZkQ3WTQ2WmZLd0lPNFozMW5rQllBeW9fY1k1RDVJamJTbTBtanhkbFltS1B1T243Z01VTThuRkg5azdwNm1HU3I1cmljVkZMQjF5QTgtMklydTB6VTNuMUZNLWFRMFUwSFVvdWpsUVJXSWpZS3ZzUG5VN1hKZjIzcTRGNjlZb0c2MzlEVE9XdVU3cE9Hbm4tR1N1OUxZU3Ytaw?oc=5",
+     "date": "2026-11-29T02:30:00Z",
      "desc": "",
-     "cat": "service",
+     "cat": "power",
      "outage": true
-    },
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "power",
+   "headlines": [
     {
-     "src": "NewsCord",
-     "title": "Major DWP outage in 'cyber incident' shuts down pension and Universal Credit services | Daily Star coverage analysed",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XWDJ6VGpKUnZnTmZvbUtFNHdhakw0MnJGSjJXYnc5MFZVVUhoelVDaFYtUWZMb1REREhGVWJTMmY3YlZiczlwcmw1UzM1OVFRRzBCWXJ6R212ZDF1eUVxWEJkdmNoQzd3ZnhNUVpEdzRMYjQ5QTJ5OW04ZVJBVTA?oc=5",
-     "date": "2026-11-28T04:16:34Z",
+     "src": "Daily Express",
+     "title": "BT and EE warn of five-day broadband blackout as customers must act",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcFhkemotejR1SDI0RkZucEJUdnp2ejRsdU5ENFRtXzVrZnBJbHVMSDZ3US1NclN5WXZ2NnZlb2NuVlZUeFUydDBrc3pzNjhwdkZPS0R1UnNxYmlNV1ZlaWNCdDdYdk1vM0tEZGtBb1FKV1hURlBDU0RqQUVPMHVoRXdLMDVvYTNzMDVfMVRpaWNYZVJQTDJyNnR0Qk9JQWpf0gGmAUFVX3lxTE1xSkdwSnNFaWFIa2o2NExpc1dqSUl3d0d3MHJnQ1V4MV9OejRoTm1NdmZqVE1RUmtUb3ZpRVgzTTBETFJGbldaaE85YWROTGlWZmJPNWpVLW5HZXdFdEhGU21pUXgyaGRrLUFMTHdELXZsWmxCbWg1S3otSUdmZEQ1MFJ3UUVkSklxQXU0eU1BeVhuSUg4OUVHS2g4bnNJanJpRjN4UWc?oc=5",
+     "date": "2026-11-29T02:13:00Z",
      "desc": "",
-     "cat": "service",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "varindia",
+     "title": "CIA Cyberattack Exposes America\u2019s Intelligence Security Gaps",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWN4QkdSVW1XYngwU3V3YVE5R0FGTDFTRF8zd2Z1T01iS1ZZYk9HTTZNR3VUUm1PTjZ2ZlB4WGRxVnF6MUVyUVVGT0FiMllJR3hJLTd1UlQ3eW5adHNqTHBuZFVsQXctQm5nQUo5ZWxJN1pVa2Rwb1RNMmFTOW5oeGFxMWxkNzNtU3pMbVNiMnJVUXlPdFJkc3kyMVV3Y00?oc=5",
+     "date": "2026-11-29T02:10:55Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "varindia",
+     "title": "FinCEN Cyberattack Disrupts America\u2019s Financial Crime Monitoring",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdU42OVJkVmxLU2UzZmM2RE9xT21lLS1yX2kycjRrWmpWUl9oY2M2XzNCV3dNSG9UNWRrdlkySXRLWHR3cmlfaVozb25KWlZwTGQ0OFIyVEFoemZTeHM2VVRobE1DeVQ5dVpVajRkaDJBeUN3cldPSFFCRWVhT2R2c1o1ZzIwckx3Y0JOQklsOEFiRGR3d244aVk4M3hLbDZGN2xPQg?oc=5",
+     "date": "2026-11-29T02:10:53Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Fox News",
+     "title": "SAT administrator hit by suspected cyberattack involving 'sophisticated AI tools'",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lenVlOFRiaVdHZnZiQmFwQ0ZWc29PQXFseE01Xy1DTWtjRmk2TkZLMi1TSFhERXNxeFg5MTlDVnZHajNNWDVPTk4xYlA1c19Wb2FOc2h3?oc=5",
+     "date": "2026-11-29T01:19:24Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "WEEK | 25 News Now",
+     "title": "UK\u2019s biggest-spending government department confirms it was hit by a cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbUUwLTlZOXIzZDh6WFQtNnRBRzR5dzZ5Y3ZKMURIN3BUNGJ4dmpncV8wanNtR3JRVk5STmRsaldlaHJBU3M3aHNxdkZUNWFUMF9uTHVOaXRvMDNfeUdyOWhtdE5IMmxiZ3ZOY0hLOWRrbjlkSjlJTldjSUZpS0t2cVEzc3FOcGdCVVpubVZKSnk1MC0zNlNQTFVFZ05aSllFS0hsSW8yN2g5dmtxWmFrQ0x4eVhLdw?oc=5",
+     "date": "2026-11-29T01:05:00Z",
+     "desc": "",
+     "cat": "cyber",
      "outage": true
     }
    ]
@@ -1407,10 +1356,25 @@
      "outage": true
     }
    ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Vicksburg Daily News",
+     "title": "City to conduct forensic audit to determine financial loss due to cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd3dQOXNIcThvWjlHTUd3Nm45WFJhc2t1T3JRMkxVR0RKeUIxZ1RMVW1qdFNHa2pNam00MXBJeHVPUGNuVUJRTW1kcTVKQ2NSdEZSb2FzS19wQzBvZktESXNfRi14RjFXd2lDQkR4cnBwRUtOQnhzeV9VVEhkVzl0TGVtTDNrWTZhLS0yMmJ4UnYzWDJ6SEp3NWlhMjVSX096NEh6bndpbw?oc=5",
+     "date": "2026-11-28T23:02:52Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
   }
  ],
  "failed_sources": [
-  "ioda_country",
-  "ioda_region"
+  "ioda_region",
+  "ioda_country"
  ]
 }
