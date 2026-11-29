@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T03:30:20Z",
+ "updated": "2026-11-29T03:45:20Z",
  "counts": {
   "internet": 0,
-  "services": 6,
+  "services": 5,
   "hazards": 0,
-  "news": 19,
+  "news": 20,
   "correlated": 0
  },
  "internet": [],
@@ -181,23 +181,21 @@
   {
    "name": "GitHub",
    "url": "https://www.githubstatus.com",
-   "indicator": "minor",
-   "desc": "Partially Degraded Service",
+   "indicator": "none",
+   "desc": "All Systems Operational",
    "incidents": [
     {
      "title": "Incident with Actions",
      "impact": "minor",
-     "status": "investigating",
+     "status": "monitoring",
      "start": "2026-11-29T03:22:08Z",
-     "updated": "2026-11-29T03:24:36Z",
-     "detail": "We are currently investigating issues with Actions. Users may see delayed jobs or job failures. We will provide further updates as we investigate.",
+     "updated": "2026-11-29T03:42:13Z",
+     "detail": "The degradation affecting Actions has been mitigated. We are monitoring to ensure stability.",
      "url": "https://stspg.io/16fzv2z31r0q"
     }
    ],
-   "components": [
-    "Actions"
-   ],
-   "n_components": 1,
+   "components": [],
+   "n_components": 0,
    "news": []
   },
   {
@@ -605,7 +603,7 @@
    ]
   },
   {
-   "pubs": 10,
+   "pubs": 9,
    "cat": "cyber",
    "headlines": [
     {
@@ -665,7 +663,7 @@
    ]
   },
   {
-   "pubs": 5,
+   "pubs": 8,
    "cat": "cyber",
    "headlines": [
     {
@@ -696,19 +694,28 @@
      "outage": true
     },
     {
-     "src": "The Jerusalem Post",
-     "title": "UK gov't pensions department was targeted in cyberattack which took services offline",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94OXJlTHBxWHBBYVVwOUs5WWtBLXdjakZJTW1weFpRaml6Z1ZSOURCa210cldWNTh6by1Yb3lYVnpfaVJ3elZrekpqNWZMVVRZVXVLbXR2Skk5amNRSWhr?oc=5",
-     "date": "2026-11-28T16:58:41Z",
+     "src": "Financial Times",
+     "title": "UK Department for Work and Pensions hit by cyber attack",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd2tmUkUwZlpmeFlNdGFsWDVhRzR0MkEzOUwxSzlpRDVBYzNlTm94UUk5R0JtcGc4emJJMzZxVGEzU05HcDBuOHJsSG53SHBWNDhnWnhnemM3TTVIMER5ZFJsc2lpbDZkT0xXTEtOYTJ4ZGQ1UlFlUGNjRUtFbldqclA3dGY?oc=5",
+     "date": "2026-11-28T17:33:49Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
     },
     {
-     "src": "The Guardian",
-     "title": "Department for Work and Pensions confirms cyber-attack on its systems",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlFOMDgxd2lDNkc1aE1JTFEwbGNBOEVZdlVMV2NJSUl2Y0MxZHg0S3JlMmVEN3h2S1BaeTMyME0zSUpmM0JmcFg3SEx2dU9BUVhCNE90SU5GRUNpVDdkQXpqUkZOeVhVMnVIWU56MF82T1FQdnBIMUF1ZjJiWTAzSl8zcHBOT1kyYXlGWjBpQXZhMk1oX2VwNzVxRlJkMTZybVpDbHhSd2h2QUZvVm9oQjdZMldIblp5dEJZcms0bw?oc=5",
-     "date": "2026-11-28T16:46:00Z",
+     "src": "Yahoo",
+     "title": "UK's Department for Work and Pensions says it was hit by cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc3NxY0xDTWRvekkyT00ycXNqQjZiNTllaERuU1Vta0RLUUV6VEV1LVBYWEhndXBEWXdkdXdSMldUVnRwVksxRlB6T19EUThUOGk1b3ZubXphcVFieFIzVEo3YU02R20tSEVJbU9xZ3FHYjZKM01vR2IybW9TZ0FHanNwUGxvRGlQeGFCMFlEV3JnMzg?oc=5",
+     "date": "2026-11-28T17:33:26Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Reuters",
+     "title": "UK pensions department says cyberattack hit services, payments unaffected",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
+     "date": "2026-11-28T17:22:34Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -1148,6 +1155,30 @@
    ]
   },
   {
+   "pubs": 2,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "Startup Fortune",
+     "title": "DWP keeps Universal Credit services offline after serious cyber incident",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdndOLXAtajNmU0ZiYlFUM3M1cVdqYnRESzkzczhHMmptLV9mRktpb1c3dG1jOE9iUWZSc0otTnctOWNNSE5TOF9zRll1SGpHNU9NYVk5M1pCVXd4d1gzSGRoS1ZpUjdCbTlNZGJiZ2ZaOUZGOE44Rlo3NUxQbkdhaDFaVFJnbVNTR2hhdEFnb2F6ZXNyU0FDNjBqbnpxdzNycnc?oc=5",
+     "date": "2026-11-28T08:12:48Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "NewsCord",
+     "title": "Major DWP outage in 'cyber incident' shuts down pension and Universal Credit services | Daily Star coverage analysed",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XWDJ6VGpKUnZnTmZvbUtFNHdhakw0MnJGSjJXYnc5MFZVVUhoelVDaFYtUWZMb1REREhGVWJTMmY3YlZiczlwcmw1UzM1OVFRRzBCWXJ6R212ZDF1eUVxWEJkdmNoQzd3ZnhNUVpEdzRMYjQ5QTJ5OW04ZVJBVTA?oc=5",
+     "date": "2026-11-28T04:16:34Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
    "pubs": 1,
    "cat": "power",
    "headlines": [
@@ -1186,6 +1217,36 @@
      "title": "Single battery saves 100 Tennessee customers from two six-hour blackouts during ice storm",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQenBlcDhKaDYtSmtlbzBOUHliMTRkY09SV3QyMUdkT25uRk04YkZQYVEtb19DMmxvNHl0dDdvNmkySTVuVlZzNm5UYzY2T244V3hIcjBwMDdURXFtaGIzRTNMaGZxLW9nZlhYR1k2SW16WnBpR09jTzdHek0xREU0d2FhU2tELTV6WDVoMFJCNXdXQQ?oc=5",
      "date": "2026-11-29T03:04:00Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "KFDA | NewsChannel 10",
+     "title": "Almost 1,300 outages reported across Potter County, Randall County",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdEl0WDBNTXdzMFZ0anlJUkQ4NTdJVlR1WHVNU0pOQWR4VjZYWkxQdlRYd3dhUXNrdEhQcWFPWVlnT1RzWDBLMm93UkV6N3dhQWhvUTV1aHFUUklVNVpWQVFta2l1Z1hTTzB1QngtTnpHZ29mMmk3NVo5WURCdGY2V3A1dFdvd0l0QnZzanY5MjZLZ0dYWmdUUnhjT2Jxa3BSQk04SS1pdUhod9IBvgFBVV95cUxOR20wUndPRlUzMU1YQlJCcGI5bFAzOVkzU2p3enNfMUNVa0FHanc3NlEzNG9CbEFRZG54czRsS1l4YVRBcXpNNWNCeDRXRWNzUENvOHo3RzBSVFg1dTE5Zk5YdHFrVXhLMEhnM0pPblZQVlBHM2xTQXhhTHhnVzhOSTY3bVhZQ1JyS3FwQTAtbVBsRlVrV1lOdDVxNS1UbUllbWxnWVZUQXNnckl0Nk9xRUxCY2M3SWI5SVhQcHFn?oc=5",
+     "date": "2026-11-29T03:03:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "Breitbart",
+     "title": "WATCH: Demonstrators Swarm Puerto Rico\u2019s Capital to Protest Power Outages and Electricity Rates",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQV9fLW5WTE1fUHFGRFJqZUlGWHpfaFJrUWFtQzhxNDZHUXZ3UlczdVc5M1JvNWZGUzNEeTBKeVdjVVllUFBXdGN4M0JnQmlqdjVRV0k0ZWVmOW5SdjZPNHZDTnFvVU1HN1NLSl9DSUs1T0F4WUJjUzlaaWlnUmZLbzdxQlZnRXlRUTVKOXR6cVhtY1p2czJYeFN0Zl9WLVJnYjhhNnpkc2UwZVE4WlVTQjdtRlhiNE9TQmQ1YjJnUi1UTGJEcExkdjMyUmo?oc=5",
+     "date": "2026-11-29T02:45:26Z",
      "desc": "",
      "cat": "power",
      "outage": true
@@ -1270,51 +1331,6 @@
      "title": "FinCEN Cyberattack Disrupts America\u2019s Financial Crime Monitoring",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdU42OVJkVmxLU2UzZmM2RE9xT21lLS1yX2kycjRrWmpWUl9oY2M2XzNCV3dNSG9UNWRrdlkySXRLWHR3cmlfaVozb25KWlZwTGQ0OFIyVEFoemZTeHM2VVRobE1DeVQ5dVpVajRkaDJBeUN3cldPSFFCRWVhT2R2c1o1ZzIwckx3Y0JOQklsOEFiRGR3d244aVk4M3hLbDZGN2xPQg?oc=5",
      "date": "2026-11-29T02:10:53Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "eKathimerini.com",
-     "title": "Tech outages are only the beginning. AI will bring more disruptions",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTVwemdRbXZKWXBsOThrc18yNE1LLUgweXBwY01jMUZldmpnWWdVT2I1X1N3TXlsT2g2eDlJcndXNHhub1kwU2tLRFFFRzJzT1pEU3p1QmJsRE96RzZ6WEswaWhYVkNYMjdIWGUtODF3alBXbFcwNXNaTFVwaHNIcW5zamV0bHpFRXpNTkF0X1FvTUJaUlZQNWNscmRjX0FiS1lhSl9TRUs2TXYtZklCQTdR?oc=5",
-     "date": "2026-11-29T01:43:32Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "KATU",
-     "title": "Driver arrested after crash that knocked out power in south Woodburn",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUzB2ZWtNMUk2N2lxaFpwNE1iZXNoZ2o2VXBUbnY3bS1Sa1hoQmJCc3RseGI0SUtnNkVnNENlMnFfV0NhMThXNk1DSWNGUFNzNHFBdzllZGNwdFU0aldkd1J6QUUyS3JvQU9JSEpDRzFuelNiQTZ2aHZna2FzT0NlcGlsVUJKUl95TWxTMnMyVVJsYUV5ajRCWkxjZTY?oc=5",
-     "date": "2026-11-29T01:30:00Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "Fox News",
-     "title": "SAT administrator hit by suspected cyberattack involving 'sophisticated AI tools'",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lenVlOFRiaVdHZnZiQmFwQ0ZWc29PQXFseE01Xy1DTWtjRmk2TkZLMi1TSFhERXNxeFg5MTlDVnZHajNNWDVPTk4xYlA1c19Wb2FOc2h3?oc=5",
-     "date": "2026-11-29T01:19:24Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
