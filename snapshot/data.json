@@ -1,13 +1,616 @@
 {
- "updated": "2026-12-12T23:45:17Z",
+ "updated": "2026-12-13T00:00:20Z",
  "counts": {
-  "internet": 0,
+  "internet": 40,
   "services": 5,
   "hazards": 0,
-  "news": 20,
+  "news": 23,
   "correlated": 0
  },
- "internet": [],
+ "internet": [
+  {
+   "loc": "country/EG",
+   "name": "Egypt",
+   "score": 441617.4673539519,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "EG",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/EG",
+   "news": []
+  },
+  {
+   "loc": "country/PF",
+   "name": "French Polynesia",
+   "score": 338157.2072072072,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-12-03T20:30:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "PF",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/PF",
+   "news": []
+  },
+  {
+   "loc": "country/TN",
+   "name": "Tunisia",
+   "score": 187655.02286879372,
+   "sources": [
+    "Active probing",
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-08T23:20:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "TN",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/TN",
+   "news": []
+  },
+  {
+   "loc": "country/IL",
+   "name": "Israel",
+   "score": 83908.0459770115,
+   "sources": [
+    "Network telescope"
+   ],
+   "start": "2026-12-11T20:10:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "IL",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/IL",
+   "news": []
+  },
+  {
+   "loc": "country/KP",
+   "name": "North Korea",
+   "score": 54959.090909090904,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "KP",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/KP",
+   "news": []
+  },
+  {
+   "loc": "country/ER",
+   "name": "Eritrea",
+   "score": 51295.15151515151,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "ER",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/ER",
+   "news": []
+  },
+  {
+   "loc": "country/PW",
+   "name": "Palau",
+   "score": 47020.555555555555,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "PW",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/PW",
+   "news": []
+  },
+  {
+   "loc": "country/KM",
+   "name": "Comoros",
+   "score": 45503.76344086021,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "KM",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/KM",
+   "news": []
+  },
+  {
+   "loc": "country/GW",
+   "name": "Guinea-Bissau",
+   "score": 45503.76344086021,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "GW",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/GW",
+   "news": []
+  },
+  {
+   "loc": "country/KI",
+   "name": "Kiribati",
+   "score": 43967.27272727273,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "KI",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/KI",
+   "news": []
+  },
+  {
+   "loc": "country/GE",
+   "name": "Georgia",
+   "score": 41876,
+   "sources": [
+    "Network telescope"
+   ],
+   "start": "2026-12-11T23:00:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "GE",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/GE",
+   "news": []
+  },
+  {
+   "loc": "country/NR",
+   "name": "Nauru",
+   "score": 39183.7962962963,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "NR",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/NR",
+   "news": []
+  },
+  {
+   "loc": "country/TO",
+   "name": "Tonga",
+   "score": 34830.04115226337,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "TO",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/TO",
+   "news": []
+  },
+  {
+   "loc": "country/TV",
+   "name": "Tuvalu",
+   "score": 33990.76305220884,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "TV",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/TV",
+   "news": []
+  },
+  {
+   "loc": "country/FM",
+   "name": "Federated States Of Micronesia",
+   "score": 33990.76305220884,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "FM",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/FM",
+   "news": []
+  },
+  {
+   "loc": "country/LC",
+   "name": "Saint Lucia",
+   "score": 33586.11111111111,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "LC",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/LC",
+   "news": []
+  },
+  {
+   "loc": "country/MH",
+   "name": "Marshall Islands",
+   "score": 33586.11111111111,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "MH",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/MH",
+   "news": []
+  },
+  {
+   "loc": "country/TZ",
+   "name": "Tanzania",
+   "score": 32957.42057847321,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-07T23:20:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "TZ",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/TZ",
+   "news": []
+  },
+  {
+   "loc": "country/ST",
+   "name": "Sao Tome And Principe",
+   "score": 31347.037037037036,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "ST",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/ST",
+   "news": []
+  },
+  {
+   "loc": "country/CF",
+   "name": "Central African Republic",
+   "score": 29854.32098765432,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "CF",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/CF",
+   "news": []
+  },
+  {
+   "loc": "country/VU",
+   "name": "Vanuatu",
+   "score": 27659.15032679739,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "VU",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/VU",
+   "news": []
+  },
+  {
+   "loc": "country/SB",
+   "name": "Solomon Islands",
+   "score": 27127.24358974359,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "SB",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/SB",
+   "news": []
+  },
+  {
+   "loc": "country/GD",
+   "name": "Grenada",
+   "score": 26366.666666666664,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "GD",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/GD",
+   "news": []
+  },
+  {
+   "loc": "country/SS",
+   "name": "South Sudan",
+   "score": 24532.463768115944,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "SS",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/SS",
+   "news": []
+  },
+  {
+   "loc": "country/TL",
+   "name": "Timor-Leste",
+   "score": 24532.463768115944,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "TL",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/TL",
+   "news": []
+  },
+  {
+   "loc": "country/WS",
+   "name": "Samoa",
+   "score": 23908.757062146895,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "WS",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/WS",
+   "news": []
+  },
+  {
+   "loc": "country/BW",
+   "name": "Botswana",
+   "score": 23363.42182890856,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-03T20:00:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "BW",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/BW",
+   "news": []
+  },
+  {
+   "loc": "country/GQ",
+   "name": "Equatorial Guinea",
+   "score": 23315.97796143251,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "GQ",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/GQ",
+   "news": []
+  },
+  {
+   "loc": "country/VA",
+   "name": "Holy See (Vatican City State)",
+   "score": 21701.794871794875,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "VA",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/VA",
+   "news": []
+  },
+  {
+   "loc": "country/DM",
+   "name": "Dominica",
+   "score": 21053.980099502485,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "DM",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/DM",
+   "news": []
+  },
+  {
+   "loc": "country/KN",
+   "name": "Saint Kitts And Nevis",
+   "score": 20296.64268585132,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "KN",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/KN",
+   "news": []
+  },
+  {
+   "loc": "country/TD",
+   "name": "Chad",
+   "score": 20175.362318840576,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-09T18:40:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "TD",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/TD",
+   "news": []
+  },
+  {
+   "loc": "country/BI",
+   "name": "Burundi",
+   "score": 18439.433551198257,
+   "sources": [
+    "Active probing",
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "BI",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/BI",
+   "news": []
+  },
+  {
+   "loc": "country/GN",
+   "name": "Guinea",
+   "score": 18201.505376344085,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "GN",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/GN",
+   "news": []
+  },
+  {
+   "loc": "country/VC",
+   "name": "Saint Vincent And The Grenadines",
+   "score": 17632.708333333336,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "VC",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/VC",
+   "news": []
+  },
+  {
+   "loc": "country/TM",
+   "name": "Turkmenistan",
+   "score": 17523.1884057971,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "TM",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/TM",
+   "news": []
+  },
+  {
+   "loc": "country/AG",
+   "name": "Antigua And Barbuda",
+   "score": 16995.38152610442,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "AG",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/AG",
+   "news": []
+  },
+  {
+   "loc": "country/SM",
+   "name": "San Marino",
+   "score": 16893.612774451096,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "SM",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/SM",
+   "news": []
+  },
+  {
+   "loc": "country/SZ",
+   "name": "Swaziland",
+   "score": 16359.28659286593,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "SZ",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/SZ",
+   "news": []
+  },
+  {
+   "loc": "country/LR",
+   "name": "Liberia",
+   "score": 15332.789855072466,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-13T00:00:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "LR",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/LR",
+   "news": []
+  }
+ ],
  "regions": [],
  "services": [
   {
@@ -392,42 +995,42 @@
  ],
  "news_reported": [
   {
-   "pubs": 11,
+   "pubs": 10,
    "cat": "service",
    "headlines": [
     {
-     "src": "Traders Union",
-     "title": "Principal outage disrupts 401(k) access",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObGhzV0l5My1rQ0tuSlJFUkdQRk42dDRoVU9mYndRQ1RCTjF3LXZJQmNSQnhGUXhRNHJEX2oybmdlRGltc01vRnhhYk5TN1VuQzdCOUcxVk9yV2ptS3p1MW9BWU9ZSXVMX2Z2WTZLa2xhcjdTMzhtVjJjZ1JCSEhvZEZfM3lKeFJOemc?oc=5",
-     "date": "2026-12-12T15:40:32Z",
+     "src": "Demokratis.co.id",
+     "title": "Principal Outage Blocks Millions From Retirement Accounts",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wQ2JuZmxIN3U4akw4ZUlMSG1yV01tRVdPSl9mSWd0WVVQTXlUX0NBMTBGSWhESG5yTjNiUFNVaTBQSC1wTFE0YVVNYjBtMEJEN2NSZ2hEUWZ0Vk5oaDZJRHlWMDFXMDZxMUFyMnRZYkM?oc=5",
+     "date": "2026-12-12T23:42:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "DataBreaches.Net",
-     "title": "Principal Financial Group\u2019s Attack-Related Outage Has Blocked Customer Access for Nine Days",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRWQ4M0FDUjF0YjJFdklXR1pWYjViUjRBem13eEZZbkRMek9DSVhXcUFLTzhVVDdyLXd3elQ5N1FhY3pWV2xiU0h6Um9hNzI2SDg0TzlaSXhUdThsTElPck5uVXkzZU0tZTZNVmowbzByT25xVXdDSkVfek5VbGJwS2RiZTY3MmhyMzU5cnpNTkJ0OUY1ODNBaTVaNjVoMG5Kd1N1aFN5dERIYm4wTnRFNmg1T2ZZM1NKZHBKYkR1WmZmR294X1E?oc=5",
-     "date": "2026-12-12T15:07:27Z",
+     "src": "KMTV 3 News Now Omaha",
+     "title": "Principal Financial outage leaves Americans locked out of retirement accounts as cybersecurity concerns grow",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM1Racy1wM29QZ25FV01RZ3RvTnJYRF9zWkNEbUkyRUl5WEN2WU01eGQ4T1gyM181VDI4SVpDTXYwNkM4dC1GdUNyM2V5R3JLWC1kbDZGRHVaT1Rzd3NBcWxuTTVqNThSMXVZeUVJOVBZcVRKd2RnVllKZ3Q4MVAzZzc0VGZEWGlKdXU1NVRRNmx2aGdNM1U0SFdsVmQ2TmZUeWpNYjl1dFc5UjBiTHdKcUZia0RITWxQdVlZN3BVQUFBVVI0TkhLQy1fM2FJYUxTT1B2cVQ1WDJUZzNLMzQxaTln?oc=5",
+     "date": "2026-12-12T08:11:51Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "ABC News - Breaking News, Latest News and Videos",
-     "title": "Employees at several large companies shut out from 401(k) access amid provider outage - ABC News",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbDhMakxqczUxS0V5RGNPTVNnb2JhckN3RXZHbWNTME5kSWd2NzJCMlZYeUNjRXBPME9nUlY2RmREaF84NEFtMENoWkEtdnphR1ZKWWdRR0JrcDFsTHl3U3ZESU1tUmpjVWIxc2lYNDJRbUZWQ2plUm1zMmVSLUhqeDR1TG1GSWtTMFdTOTVNVVV1cll4S3ZMWFpBWUhUYU3SAaQBQVVfeXFMTjZCdWkzZUs4cDVrTVlqREZZRUxBcGVrR2dtNEMzVjAyMmdwTmRYRGpGVVQ1dm9EcmloX2owbEpxQ0FZWkZfTy1wSWx6SXlPM1hiRGlZQ1EwWmxMMWhWN0swVllnWGZad2RDYVlKOWltY1h6YkJhY25UT1dmUEtjTTRxVkZfb2xGMjFCYzJsTXFHZ0ZaOTR0NnBEWGhqb3pRZWdMQ3U?oc=5",
-     "date": "2026-12-12T06:52:45Z",
+     "src": "The Financial Express",
+     "title": "Principal Financial outage: Millions locked out of 401(k) retirement accounts for over a week",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOLVhldUlQSldEY3hvYU9LX3dGWUc4Q2lqRTFFbC05aWZJeExMaWl3T0hfMmRSZkM0R1FRSmVhU0xWWXRDVWRjbENuVUxfcHFRY2Zqc1Z3VUlzYVlodEVsOXRmd05fcFh2TE9yTjAtMU1ObUNPMmNtbUNESGY0amdPUFd5cjFhb0pZdWxhSnE1TE0tQXVUOU8xR0JXR0hJQTZhM2o5VnB5MFR5RnpCX0gxRHVxbjZMX0UyU3J6TE81NE5jRF9DLU9Ick95bjhZWHY5Q09NUkR3czdxZDB3dWYzRkNBMzF3d9IB7AFBVV95cUxNaUUxQWpCMGwtdHJFQS1YRzQyODlkbVhxcEdzcW9kLWRDdzhFc2p5c216SmdyVEdTbHlHcTljOUNRblRVTklrdzZZUTBNbE00YlNlckJnRVNibVViaTVQMi1YY2lLNWppMlhyYWpOT1M3RFQ5TkdYclFJLTVXcWlYVHQtSFRrR1VpbDJ4eUZXUDlXa3VCVlQ3d09Ud3BWcDMtc0M4VEpCeW56ekFCUXVwRjhpenliUWJESUpmM0VITnNveExjdXE4RWJtS2RiR183SkZqOEtUZlZKdGp0bWE2RkJ0M0VRTG9HeHdBSA?oc=5",
+     "date": "2026-12-12T07:19:16Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "ABC News",
-     "title": "Employees at several large companies shut out from 401(k) access amid provider outage",
-     "link": "https://abcnews.com/US/employees-large-companies-shut-401k-access-amid-provider/story?id=138855185",
-     "date": "2026-12-12T01:38:54Z",
-     "desc": "Employees at several large companies have been shut out from 401(k) access amid an outage at Principal Financial Group.",
+     "src": "WFLX",
+     "title": "What to know about the Principal Financial Group outage barring customers from their 401(k) accounts",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOXA0SFhpNjVHQkhBT3NMZ2xXNHpjYWIxU3FmNEdxNlE3Q1dObWpMaVRVdDNWZFNJUDVHdDZiUl95RV9Fa1ZpbGFnS2k1MDI2V05qS2VRdklMdlA5WHJlS1F5ckZlT0FwYWlFZDR5TExUNHB0UjY4eG1OeU5ZTC1TdDRIa180RFpHLUlyVGF1OGlkeTZ1VmVtUlc3bTlnbk93alprWVJXekxoTUtFUGNtTk9MakVZM25TbXJN0gHPAUFVX3lxTE5zZUphS0JiSXZSOE8yREF0V3FLWHhHcmJkd2VEa0pYQktmSVZ0VUx2cEdpTnRFMFFvMXkzWDN6OWVsMS0taGhITTNReGRSQmx4emxjYlBUaFNQZWZpTHYwVG4wVUZqdm9ubnlyQWhGU1dDNkFfVE1fZGczV3BibktDazJiVW44U3FmS0o5OE96c1pNRFlicFowUkgtNFBzd005dU1FMmZSbXZLeWNzSkk3WnRXR3QzVXJOQThLRTUwckh3aWJfdkZPYlE5a3ZlUQ?oc=5",
+     "date": "2026-12-12T05:13:42Z",
+     "desc": "",
      "cat": "service",
      "outage": true
     },
@@ -441,25 +1044,34 @@
      "outage": true
     },
     {
-     "src": "CNBC",
-     "title": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
-     "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-     "date": "2026-12-11T21:42:31Z",
-     "desc": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
-     "cat": "service",
+     "src": "The Record",
+     "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+     "link": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+     "date": "2026-12-11T21:02:00Z",
+     "desc": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+     "cat": "cyber",
      "outage": true
     }
    ]
   },
   {
-   "pubs": 5,
+   "pubs": 7,
    "cat": "cyber",
    "headlines": [
     {
-     "src": "Magzter",
-     "title": "Maryland becomes first state to declare cyberattack emergency | Los Angeles Times - newspaper",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS2pOZVVEcDk5T3Jva3htVXFqMFF6MVNEMi1yZ1hSWExrRlI4RVJDWndIam1nRlhHeUZPeE5tQjUzTXpXYlo1RDhUaW1vVmk0MFdwX2prQ3h2T1JGQm1TZEt4YTlpeHUtUTAySTJDbVJJWHBQc2tPMVJHODc4b3h3ZEdEa3I1ZzQtcWp3Nm5GLVdwY0hoem4xM2lucThGZFVVSjJGVk5YaE9VMTRlanJwbHFmbjJiZGhXdmJrWEpn?oc=5",
-     "date": "2026-12-12T15:58:59Z",
+     "src": "Limapagi",
+     "title": "Maryland Declares Emergency After Cyberattack Disrupts Unemployment System",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04ZUtjdVB1NDU0cFBEVzFsbFVsNDNiSm8xLTEwdUJxODlOVWJnM2tqWVN3ejhFcmhJdnp1SHdwRTdtellLUVVFTTk1c0lodWVkaUR3aTUxb0Z3QzdXOTQ4bng1LWdmX196eTZwb2pUQjQ0c1djNVFGVE93?oc=5",
+     "date": "2026-12-12T22:30:00Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Startup Fortune",
+     "title": "BEACON unemployment system cyberattack Maryland emergency declaration",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXZFdThJMk54UHNTWVFDUkluUHdRMXc0eldHM2ZOa3dHdU5mMmlsclhnclh2cGxoQkF1OUhyUnBnaUdYdWVFUTl2TlNuV3ljRVVneUx2WXd2ajBsY3o4b2s4NWpuZi1UaUIycWg0RUxadkl3THJkak9xTk5vSmc2OTJCTzVnTFlKRkpLM0wyMEE3Nnl5Ulg0MXdjX2cwT0VOUjM4?oc=5",
+     "date": "2026-12-12T18:42:46Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -498,6 +1110,99 @@
      "date": "2026-12-12T00:54:59Z",
      "desc": "",
      "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 5,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "BW Businessworld",
+     "title": "Deloitte Confirms Cyberattack Exposing US Employees\u2019 Payroll, Personal Data",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcFB2TmhYY29qeGYwR0RRejRUTE5HbWZTYVV1Y0pBcVNPZ0VNejZ2dFg4bTNtTkpZQnpCWFl4OWE4cjlhRXZGeUotVVBFTUNFbVpyNXpZM2JwSlVoVFZTLTZLWktCMmh2YkN4M1hSWmplVGZac0xpTDVzc0tsZjdMblMzbkhkNUlHSlhDWnJkc2xXX2lwUGpNbGhNTG9hNk5Rd05tZHZUSkR1ckxJN3ZUWnp5c29EcnNU?oc=5",
+     "date": "2026-12-12T21:22:33Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "WION",
+     "title": "Deloitte confirms cyberattack: Hackers access US employees' payroll records, personal data",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQejE2MEZtYTlLbmMya3FOeHBBYnpCZ0F6bVhQU2dSVDdHaEFXRnlZUEF0cFJxeW9KbGl2ZW5oWkducXdCSVNPYTByb3BJM1FOakNGcEtQZlRpR0FtUHZ6XzJQQUtSbzl0NDVaRThsaWQ3T3dEaE82TkFmSkNMY0dqRWxpSVNkcWFoenJuU05xSm9vdU1YNF82eDkxNFA5Sy1oOERfYVkxV1pTcG41QWhHQ2NfTFUxN3dyT1U1dWFZazlGLTNWVjhya2t5SdIB0AFBVV95cUxPWEFYVkJjVlhOS01OX1d3ay1ZNFN0YXItMmdRUFFneUY2Y3RUTHRKOWVFTlFDYzg4aGdCdTllUWRRN05sTGQ3WFR0S0VfVVA2TFBVWnlGY2pGSy15Mm5HMDhEOGs1c1RndGg1NDdGN09HVHUwUjdTWEpUQ1gxNmljdEk5QXZxLWdGNEljbkdJazVnVFFKcmpJc1BkWWoxVFZMeEs3VlNKQ0xXMG02Z1NjZ3hqcGtUQ1ZHZ3RSSU5uZHpLbDNyUjZBZ0Riemc4bC1M?oc=5",
+     "date": "2026-12-12T10:13:00Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "The Statesman",
+     "title": "Deloitte cyberattack: Hackers access US employees\u2019 payroll records, personal data exposed",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMTVGNXFyZWZELUZyMkVFYlNzZ0d5WkxlZ3ktd2gzalhOOXR4SkJfeVVEeGFmeEhkOW11X010OU9PR3RpMVdCOFJlRGM4d0I3MGp5N2dPTTZYYUdtLW9YM0FhLUJkOVc3c2dXbWU2aGlzZGRoM0QxZmFmUmFSRGFXb2JGM1kyeHBoMXZYRk1BRUsyYjVVaHBLbERnSmV5bHFTNXRSNk5WdGpERjhPenJwTnBYVDU5MXhYb0xvTXhaclBXeDI1TkxKaVhXUW1QcFhEc0ZFQVgyb9IB3AFBVV95cUxNbVBJQ0RJcFRaejZCTmxMYTJ0ZmZxWmhlQ2FSY3lKN2JQVGh4WWc2VkdpY3NObnVpaTBxT1djdXY1TG1UNENFcUZuTnBEMXhQX1lWanVWZThRT0JCaVl1cXRqNXNqb1lGVldLWTNBbXpGYld4U09OQ2tiY2U4RW1wMElYamlhczIxTmg0VjZNNkFIZGxBT2NfeDZpelZRUmRrc3hKNm1GN01VS0d2MjdIZGdRNFhaQ3R3ci1qNGhOdi1Hb05jemFVNldvQnQzQWJUWkNqalRtcS16eHZO?oc=5",
+     "date": "2026-12-12T09:25:00Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "https://www.big4news.com/",
+     "title": "Deloitte Discloses Cyberattack on US Employee Payroll Records",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13cThvMFJubUl2dlN4MDg4bnV2NkZTczFYNElQajNpZVpwbGNQUFpIZFN3YmZTVHl6RU9MZEs2NWFUNEpkM2hlblNibFR5V2xFR3F5UHJXWFFTM05zcnliQkxoNHBXdzFQRy1BR2thQWo0aE1FQTVqS3F3?oc=5",
+     "date": "2026-12-12T08:23:44Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Storyboard18",
+     "title": "Deloitte US payroll records accessed in September cyberattack, employee data compromised",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaklJX0VraDBSam9VLW5va3BpVFctMlRuWVh5V1Z1UDZtQVlXNWVaTEZqeUl4aWxJOXZBcjZoYjBibEo3cWpyYkwwUDhyUG9Ybm9oUzhDMjZMeGl2N3p1cVVuU3ZwNDFxMUdVbzZEcmZRbFNmdjYtdFNoYXVaUVctM3JXT2dna2dhTjBiRG51T2NEbkJyU0dScHJoM2dzcmlLZXItVVV5bW1kOEZBeTVRdFVWU01FajZqcDJSZERvZi02WGszT0F1UXRJdUIwb2xIa0VkRHZTTHN2ak3SAeABQVVfeXFMTnhJT2pFdDJvNmZOZG9pLXhyZGpncmRxZm9lUlBlbUlYb0NwWmxIMWp4eEhjaW9qUlB0UFdMM2Nhd1RyV1QwVGtWMXZlRWxlQTdEV3JaaEFGd3dpUkl2b2dwZEZQNU9NYi1BZHVWRVFyTXlWaDBIRWJ6Nzg2Z1JWd1JheXFSb3ZHY0JETlc5SFcwUThIcjcyTE1tR05MbTdXR29zdUEwNmlIRVJ0S0FwM1R2YUFYd2ZDdHVSN193cnVvby1ZaU5FekZKZU1RNElkelB0QXhPWTRyaGhNZnhjYUY?oc=5",
+     "date": "2026-12-12T07:31:02Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 4,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Beinsure",
+     "title": "Suspected Vimo cyberattack disrupts health insurance marketplaces in 9 US states",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVBMVE5wV3JVOE1CWXZ2MXVreUNteFI1Q2IyMmVNbDZxcEljRlJjWVRyanlmbl9EQlBDTkd5d0NxZjA5a1lMWktkemdfMFlsOTBfMXZLOUd6UTJMQXNaNDN6UDNTNnM5UlYxWVpqLWFPVlVtZkp4NnprcV9Xa0ZEY0ZrNnV2VUphY3Bnd0VheHpCREdMTUpNa1RfaTk0UQ?oc=5",
+     "date": "2026-12-12T18:36:37Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Peradaban.id",
+     "title": "Cybersecurity Outage Disrupts Health Insurance Sign-Ups in Nine States",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RZkZLWlB5QVZsVnQ4NmlGYUc0OVkwSS1OZkg0VHljT2ZLa0tDU19sOGF1RHVCdkRzSktqTEZFc0VTcW5ScThHQnZZbC1NVklCejdyVkRCMzRSdVNrMVBZOEFobXlrSS1iM3RN?oc=5",
+     "date": "2026-12-12T04:28:36Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "\ub514\uc9c0\ud138\ud22c\ub370\uc774",
+     "title": "U.S. health insurance marketplaces in 9 states down in suspected cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRGNjbmtJNHZ2ZU9fWWhpSEFGM0UwUm0xbnFza1ZQNUVyODE5RzN4MnRQWjc3X0JtcDF3NXpkTnc4UzAySWxObmItRXdndlY4THpqOHNlWURralZCNnRYYk5zY0daTmpSWmRiVTEyOF84UWdURUhQYXpDMkZMUVNQNUhQTDV3WUpSWE5mMDViOTJONFhONFY2RFRqQ0NMajZHcW04OXprTWxMUmxaM1puZG91QzB2V3VJ?oc=5",
+     "date": "2026-12-12T00:12:29Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "WSJ",
+     "title": "Exclusive | Tech Outage Disrupts Affordable Care Act Sign-Ups in Nine States",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk9OTm4zWU43eHJlbTFWYkJTUlNueUFIaS1iRF9vOFBXamltNkUxMW1QXzdycmVmd29rZGlmMXp5QS12UFJKX2J3VHItSFhLTjl1RnRMbVBHejhCczVOcVAyR29ld29FWm1BYkEwblZ2MHh4R3lLcDNIS3JyLVlxWDh2ZFFqUDJ6WllGRTYtOXRoUHlkWTB1Zk10VTlScHhRbmtRbXBOUGJqMGw3THJiSQ?oc=5",
+     "date": "2026-12-12T00:08:00Z",
+     "desc": "",
+     "cat": "service",
      "outage": true
     }
    ]
@@ -696,39 +1401,6 @@
   },
   {
    "pubs": 3,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "Beinsure",
-     "title": "Suspected Vimo cyberattack disrupts health insurance marketplaces in 9 US states",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVBMVE5wV3JVOE1CWXZ2MXVreUNteFI1Q2IyMmVNbDZxcEljRlJjWVRyanlmbl9EQlBDTkd5d0NxZjA5a1lMWktkemdfMFlsOTBfMXZLOUd6UTJMQXNaNDN6UDNTNnM5UlYxWVpqLWFPVlVtZkp4NnprcV9Xa0ZEY0ZrNnV2VUphY3Bnd0VheHpCREdMTUpNa1RfaTk0UQ?oc=5",
-     "date": "2026-12-12T18:36:37Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Peradaban.id",
-     "title": "Cybersecurity Outage Disrupts Health Insurance Sign-Ups in Nine States",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RZkZLWlB5QVZsVnQ4NmlGYUc0OVkwSS1OZkg0VHljT2ZLa0tDU19sOGF1RHVCdkRzSktqTEZFc0VTcW5ScThHQnZZbC1NVklCejdyVkRCMzRSdVNrMVBZOEFobXlrSS1iM3RN?oc=5",
-     "date": "2026-12-12T04:28:36Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "WSJ",
-     "title": "Exclusive | Tech Outage Disrupts Affordable Care Act Sign-Ups in Nine States",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk9OTm4zWU43eHJlbTFWYkJTUlNueUFIaS1iRF9vOFBXamltNkUxMW1QXzdycmVmd29rZGlmMXp5QS12UFJKX2J3VHItSFhLTjl1RnRMbVBHejhCczVOcVAyR29ld29FWm1BYkEwblZ2MHh4R3lLcDNIS3JyLVlxWDh2ZFFqUDJ6WllGRTYtOXRoUHlkWTB1Zk10VTlScHhRbmtRbXBOUGJqMGw3THJiSQ?oc=5",
-     "date": "2026-12-12T00:08:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 3,
    "cat": "power",
    "headlines": [
     {
@@ -846,6 +1518,30 @@
      "date": "2026-12-12T16:37:00Z",
      "desc": "",
      "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Hoodline",
+     "title": "LADWP Payment Portal Down After Cyberattack Attempt",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXd1QjBPT2lMYXFHQnhyZmJwUGkyeE1MSEhHS2JKZHYybnN1c29uVFR3bGR3RlFNT2tORGM4TkNCekxMbEVJeFIwVUNTY0ZDN0poeldBbTlLVWpxZHRaWHpVb0Y5aDl3LUhnU2IwdVJJZWVtdEViLXhuUTByQ05idFpQMTg0WnY0MXJxWE9laTg2bGc?oc=5",
+     "date": "2026-12-12T21:47:15Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "NBC Los Angeles",
+     "title": "LADWP sets up temporary online portal after attempted cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQUxBTVJJVnBNWHdHbE1hcDVQWDZLVGxab1Rvd1VWV1EtWFFXVUloX0lNWVgwSjB2Qy1leUZMcXh6ZVlOS3BLTXN2Sld6Nncwc0duYjB4bUt1MHh5ZTdGTzBPZG5RLUVGNTBRc0hZU2R0cGxCcVNpc0pUQUkyUTg4MldQQ2ZOV09NOEsyZG1Gd21LOVdtU1pDV0ZsOTUzUEZTdmN6dHNQRE5BZF9JTUt3amVtLXJoQdIBvgFBVV95cUxPeEhDTzN3WVVMRkVMa3hSc3FTRWJpR09YNmJhX2dQbl9iM3pzSndLWC1sYlAzMGluZW5LMmFwUmVVM3hyN1FycGZLSWNyNXFXYlVSVTM3YTl3OW4wc0Q2R1FwRHU3bmpsOWRZcDZhMGhBV1BfTHBJZFUtYkdCekdQb1B6ckxURjRoTzAzclhRbWZUSmxEQ3JWSmNVT1lnRU84ZEdyU2JTOFlBOG0yU09vTzZNdlpOZHg1MUJEWFpn?oc=5",
+     "date": "2026-12-12T18:35:49Z",
+     "desc": "",
+     "cat": "cyber",
      "outage": true
     }
    ]
@@ -1008,6 +1704,30 @@
    "cat": "power",
    "headlines": [
     {
+     "src": "\u041f\u0440\u044f\u043c\u0438\u0439",
+     "title": "Emergency power outages have been introduced in parts of the Kyiv region",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVVaLVlDRGRuOHZ2djRBRFc4c0xHcnRQQ19ja1ZiRFJjUGJyN0NrNDFRLVAySHJ4SWFSQWQ1emZlZi1zNVpmT2FLWEIzUG1SQ013SlUzS1VEaWxmOGt1QW4xaW8ycVZGUHRDZ1k4cXVEZ01paWNJS3kwQXdib0xGV3pNVE9EYW1RM2tHSXNnRzJCbnB2R3c?oc=5",
+     "date": "2026-12-12T09:46:47Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "UA.NEWS",
+     "title": "On December 12, emergency power outages were implemented in some districts of the Kyiv region",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTmYyVTQxR3JjM0FuQ3hudVdlR2VmNHFiZnh1N1pWcVpmQmpHRkRiQ1B2eEt1SzVISUlRQ3hlYWtGOHRjYWc5cWM5UmZLaFRGaTJDelJTQmlfZERneTBhZmRRNTlYLVM2TkJwb2xWZFZiY2ZQcmRyYVRCbEdDZjVDY2kyT1lMejd0U0JXZnFlSWFTTTg1SVM3NnpyTXBvZkRXUkxYVHRadHMtcXBwdzJtWU5vaDQzZw?oc=5",
+     "date": "2026-12-12T09:37:01Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
      "src": "The Arkansas Democrat-Gazette",
      "title": "Kosovo faces power cuts as temps lower, demand rises - The Arkansas Democrat-Gazette",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbGRlLUJCOVQtMXBQS2Y5am5BaVpZQTgyNHgyS01qTkctZGxZMGxRd1RsSlNVZktFWXFIeVdTRmZ0cVJ4bGt2YnVuTm9oQTFQUkp4elVpYUo0dHFrQXhvN2wwTDJIRnAwZmVpNDlxSkREdUhwcmZuVDJCR21LNUZQNmJfdk1sUTZwT2NPNkpFenZmQ1VOV3FKdENR?oc=5",
@@ -1038,23 +1758,38 @@
   },
   {
    "pubs": 2,
-   "cat": "cyber",
+   "cat": "service",
    "headlines": [
     {
-     "src": "https://www.big4news.com/",
-     "title": "Deloitte Discloses Cyberattack on US Employee Payroll Records",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13cThvMFJubUl2dlN4MDg4bnV2NkZTczFYNElQajNpZVpwbGNQUFpIZFN3YmZTVHl6RU9MZEs2NWFUNEpkM2hlblNibFR5V2xFR3F5UHJXWFFTM05zcnliQkxoNHBXdzFQRy1BR2thQWo0aE1FQTVqS3F3?oc=5",
-     "date": "2026-12-12T08:23:44Z",
+     "src": "ABC News - Breaking News, Latest News and Videos",
+     "title": "Employees at several large companies shut out from 401(k) access amid provider outage - ABC News",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbDhMakxqczUxS0V5RGNPTVNnb2JhckN3RXZHbWNTME5kSWd2NzJCMlZYeUNjRXBPME9nUlY2RmREaF84NEFtMENoWkEtdnphR1ZKWWdRR0JrcDFsTHl3U3ZESU1tUmpjVWIxc2lYNDJRbUZWQ2plUm1zMmVSLUhqeDR1TG1GSWtTMFdTOTVNVVV1cll4S3ZMWFpBWUhUYU3SAaQBQVVfeXFMTjZCdWkzZUs4cDVrTVlqREZZRUxBcGVrR2dtNEMzVjAyMmdwTmRYRGpGVVQ1dm9EcmloX2owbEpxQ0FZWkZfTy1wSWx6SXlPM1hiRGlZQ1EwWmxMMWhWN0swVllnWGZad2RDYVlKOWltY1h6YkJhY25UT1dmUEtjTTRxVkZfb2xGMjFCYzJsTXFHZ0ZaOTR0NnBEWGhqb3pRZWdMQ3U?oc=5",
+     "date": "2026-12-12T06:52:45Z",
      "desc": "",
-     "cat": "cyber",
+     "cat": "service",
      "outage": true
     },
     {
-     "src": "Storyboard18",
-     "title": "Deloitte US payroll records accessed in September cyberattack, employee data compromised",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaklJX0VraDBSam9VLW5va3BpVFctMlRuWVh5V1Z1UDZtQVlXNWVaTEZqeUl4aWxJOXZBcjZoYjBibEo3cWpyYkwwUDhyUG9Ybm9oUzhDMjZMeGl2N3p1cVVuU3ZwNDFxMUdVbzZEcmZRbFNmdjYtdFNoYXVaUVctM3JXT2dna2dhTjBiRG51T2NEbkJyU0dScHJoM2dzcmlLZXItVVV5bW1kOEZBeTVRdFVWU01FajZqcDJSZERvZi02WGszT0F1UXRJdUIwb2xIa0VkRHZTTHN2ak3SAeABQVVfeXFMTnhJT2pFdDJvNmZOZG9pLXhyZGpncmRxZm9lUlBlbUlYb0NwWmxIMWp4eEhjaW9qUlB0UFdMM2Nhd1RyV1QwVGtWMXZlRWxlQTdEV3JaaEFGd3dpUkl2b2dwZEZQNU9NYi1BZHVWRVFyTXlWaDBIRWJ6Nzg2Z1JWd1JheXFSb3ZHY0JETlc5SFcwUThIcjcyTE1tR05MbTdXR29zdUEwNmlIRVJ0S0FwM1R2YUFYd2ZDdHVSN193cnVvby1ZaU5FekZKZU1RNElkelB0QXhPWTRyaGhNZnhjYUY?oc=5",
-     "date": "2026-12-12T07:31:02Z",
-     "desc": "",
+     "src": "ABC News",
+     "title": "Employees at several large companies shut out from 401(k) access amid provider outage",
+     "link": "https://abcnews.com/US/employees-large-companies-shut-401k-access-amid-provider/story?id=138855185",
+     "date": "2026-12-12T01:38:54Z",
+     "desc": "Employees at several large companies have been shut out from 401(k) access amid an outage at Principal Financial Group.",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Guardian",
+     "title": "Woolworths warns of pre-Christmas produce \u2018gaps\u2019 as fallout from cyber-attacks continues",
+     "link": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+     "date": "2026-12-12T23:41:31Z",
+     "desc": "Queensland supermarkets worst hit, with red meat supplies to NSW, Victoria and SA improving Get our breaking news email , free app or daily news podcast Shelves were empty at some Woolworths supermarkets across\u2026",
      "cat": "cyber",
      "outage": true
     }
@@ -1092,30 +1827,15 @@
   },
   {
    "pubs": 1,
-   "cat": "cyber",
+   "cat": "power",
    "headlines": [
     {
-     "src": "The Original PC Doctor",
-     "title": "When the Apps Go Dark: Your Household Backup Plan After the Woolworths and NAB Cyber Attacks",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS3BmejRnbHhfLWZ6Vzg0djRZS2dFdUM0RnVjRzdHd2x3QkM2LWU4WlJ3T3VjZFdnWm9pQXlURnFNWG85MlliZEFuT0Flc1NCaFBvbmg0Q0twRFk3NDJGZ2p2YmsyNVFiZThZODdBOGlvaktYN09kR1pIU3R5TVB1ZnNfb1dKN2ZYWlp5RQ?oc=5",
-     "date": "2026-12-12T23:23:13Z",
+     "src": "NTV News",
+     "title": "Power outages on Fogo Island and Change Islands after winter storm damages electrical infrastructure",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZDctc3RyMThjcngtSHJMb0tWYTFybnZJMDlTOTZ2bmR1cGdJaVJ2YUdhYXVfc293WVN1SnExNkJNb0MzckkzdXhTNHZEMHJCT05nR3MwM1lRNXRXZmt3cjFfQzdJcFgtSDVUVFE1N2s1cXNadTdydVRhMzhaWk5QTWdSTjdYNkhIQ01pNXppUklkQU5pUTRWcTBrVnlJNFc4bHRXcQ?oc=5",
+     "date": "2026-12-12T22:52:30Z",
      "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "Guardian",
-     "title": "Woolworths warns of pre-Christmas produce \u2018gaps\u2019 as fallout from cyber-attacks continues",
-     "link": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
-     "date": "2026-12-12T23:16:03Z",
-     "desc": "Queensland supermarkets worst hit, with red meat supplies to NSW, Victoria and SA improving Get our breaking news email , free app or daily news podcast Shelves were empty at some Woolworths supermarkets across\u2026",
-     "cat": "cyber",
+     "cat": "power",
      "outage": true
     }
    ]
@@ -1125,10 +1845,10 @@
    "cat": "power",
    "headlines": [
     {
-     "src": "NTV News",
-     "title": "Power outages on Fogo Island and Change Islands after winter storm damages electrical infrastructure",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZDctc3RyMThjcngtSHJMb0tWYTFybnZJMDlTOTZ2bmR1cGdJaVJ2YUdhYXVfc293WVN1SnExNkJNb0MzckkzdXhTNHZEMHJCT05nR3MwM1lRNXRXZmt3cjFfQzdJcFgtSDVUVFE1N2s1cXNadTdydVRhMzhaWk5QTWdSTjdYNkhIQ01pNXppUklkQU5pUTRWcTBrVnlJNFc4bHRXcQ?oc=5",
-     "date": "2026-12-12T22:52:30Z",
+     "src": "CK News Today",
+     "title": "UPDATE: Power restored after outage in Chatham and Blenheim",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZGtaM19iWVhtNkFMZExQNUlYN0hUTTlQU3AxVy1xRmVCTm41M1dBb3JfRUlUbC1feTlOd1FYMjM2SkRIenp6bnRXTzBxTDcwY1h3eWd6d2Z1WjZpRU9LRDJ5N0pjZ1U5ZjJFWnQwQ1RXQWpSY1Y5U0NTY2p1WXhFOTBPak1EVkpHczVxbTY0U3NvUjZFYlZlbU1SYm1WRGdvcktqaQ?oc=5",
+     "date": "2026-12-12T22:27:56Z",
      "desc": "",
      "cat": "power",
      "outage": true
@@ -1164,55 +1884,9 @@
      "outage": true
     }
    ]
-  },
-  {
-   "pubs": 1,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "DNE Africa",
-     "title": "Kenya Airways says cyberattack contained; group threatens leak",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LYmlfN2QzR1hhYVphNGN5R0QyV241M25kLWJTQl9zcU5vazJDb19FYkFPQnlXakN4U2VvZl9nWG03RkdsNnVuNm83SW1PMU16MzY5X0x1S1FwLXV0bUpwQUo5Q0NURWZ4WloyRg?oc=5",
-     "date": "2026-12-12T22:11:00Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "The Cool Down",
-     "title": "Homeowner waits 20 years to install a standby generator, then finds joy in a power outage",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXRqYlB4THZJcW5URDA0dHl3eEczSHpTVFRoY0NnTGpucjVKb3BSZ1N3V0xSN1UyemkyTzQ4ZUtuZkRfbExpNm9wNWg3THE4NUR6TjFzNTlzaEx5SUotaU5VV1RCQVJGd296TGY5YWJpNmFwdXJ6ckFvbWNoOTFxLWhtUlRlb3JsRUZTbw?oc=5",
-     "date": "2026-12-12T21:47:00Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "Around Prague",
-     "title": "Czech government websites after cyberattack: what works again",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3lHM0tOT3JUdkVzVWNWelMyaFFzUUNxcW4tWTZra2xzSVE2eFVTaEZDUGswc000Y2M3OUlHaVZUcEVZY3g5ZHNqWGNiQ0hOOUV4el9TaW1CYTZlenRKeVJlRi1FOU9VdjE3R0kzdjJ1ZzFFbFlkU2s0aHMzODJka0xlQ2R2WWJfMm1JWnpvMk5RUjR3cWx4dlI3aF9rRS16ejI2TjZB?oc=5",
-     "date": "2026-12-12T21:43:12Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
   }
  ],
  "failed_sources": [
-  "ioda_country",
   "ioda_region"
  ]
 }
