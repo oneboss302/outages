@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T19:00:21Z",
+ "updated": "2026-12-13T19:15:23Z",
  "counts": {
   "internet": 0,
-  "services": 6,
+  "services": 8,
   "hazards": 0,
-  "news": 19,
+  "news": 16,
   "correlated": 0
  },
  "internet": [],
@@ -45,7 +45,7 @@
    "incidents": [
     {
      "title": "Azure Storage experiencing issues across multiple regions",
-     "start": "2026-12-13T18:57:30Z",
+     "start": "2026-12-13T18:00:00Z",
      "updated": null,
      "detail": "We're aware of reports of customers experiencing issues accessing the Azure Storage that we're actively investigating. More information will be provided as it is known.",
      "impact": "major",
@@ -65,12 +65,21 @@
    "desc": "Partially Degraded Service",
    "incidents": [
     {
-     "title": "Inbound Voice Call Failures for a Subset of Israel Phone Numbers",
+     "title": "SMS Delivery Delays from Twilio to Cellcom Israel",
+     "impact": "minor",
+     "status": "investigating",
+     "start": "2026-12-13T19:10:51Z",
+     "updated": "2026-12-13T19:10:51Z",
+     "detail": "Twilio customers may be experiencing SMS delivery delays from Twilio to Cellcom network subscribers in Israel. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available.",
+     "url": "https://stspg.io/k1hmnkprbzl0"
+    },
+    {
+     "title": "Voice Call Failures from Network Subscribers to a Subset of Twilio Israel Phone Numbers",
      "impact": "minor",
      "status": "identified",
      "start": "2026-12-13T17:30:52Z",
-     "updated": "2026-12-13T17:58:01Z",
-     "detail": "We have identified the issue of inbound voice call failures for a subset of Israel phone numbers. We are working to restore normal service for affected calls. We will provide another update in 1 hour or as soon as more information becomes available.",
+     "updated": "2026-12-13T19:05:30Z",
+     "detail": "We have identified the issue of Voice Call Failures from Network Subscribers to a Subset of Twilio Israel Phone Numbers. This appears to be limited to calls from one local carrier, while calls from other origins may still complete successfully. We will\u2026",
      "url": "https://stspg.io/f04wm0qrtx3n"
     },
     {
@@ -93,9 +102,10 @@
     }
    ],
    "components": [
-    "PSTN"
+    "PSTN",
+    "SMS, Middle East & Africa"
    ],
-   "n_components": 1,
+   "n_components": 2,
    "news": []
   },
   {
@@ -148,6 +158,28 @@
    "news": []
   },
   {
+   "name": "GitHub",
+   "url": "https://www.githubstatus.com",
+   "indicator": "minor",
+   "desc": "Partially Degraded Service",
+   "incidents": [
+    {
+     "title": "Incident with Webhooks",
+     "impact": "minor",
+     "status": "investigating",
+     "start": "2026-12-13T19:13:26Z",
+     "updated": "2026-12-13T19:13:26Z",
+     "detail": "We are investigating reports of degraded performance for Webhooks",
+     "url": "https://stspg.io/33nzwkgs8tkx"
+    }
+   ],
+   "components": [
+    "Webhooks"
+   ],
+   "n_components": 1,
+   "news": []
+  },
+  {
    "name": "Slack",
    "url": "https://slack-status.com/",
    "incidents": [
@@ -164,6 +196,18 @@
    "desc": "1 active incident",
    "components": [],
    "n_components": 0,
+   "news": []
+  },
+  {
+   "name": "Netlify",
+   "url": "https://www.netlifystatus.com",
+   "indicator": "minor",
+   "desc": "Partially Degraded Service",
+   "incidents": [],
+   "components": [
+    "GitHub Webhooks"
+   ],
+   "n_components": 1,
    "news": []
   },
   {
@@ -267,16 +311,6 @@
    "news": []
   },
   {
-   "name": "GitHub",
-   "url": "https://www.githubstatus.com",
-   "indicator": "none",
-   "desc": "All Systems Operational",
-   "incidents": [],
-   "components": [],
-   "n_components": 0,
-   "news": []
-  },
-  {
    "name": "Google Cloud",
    "url": "https://status.cloud.google.com/",
    "incidents": [],
@@ -289,16 +323,6 @@
   {
    "name": "HubSpot",
    "url": "https://status.hubspot.com",
-   "indicator": "none",
-   "desc": "All Systems Operational",
-   "incidents": [],
-   "components": [],
-   "n_components": 0,
-   "news": []
-  },
-  {
-   "name": "Netlify",
-   "url": "https://www.netlifystatus.com",
    "indicator": "none",
    "desc": "All Systems Operational",
    "incidents": [],
@@ -602,6 +626,39 @@
    "cat": "cyber",
    "headlines": [
     {
+     "src": "Peoples Gazette Nigeria",
+     "title": "Hackers steal data of over 575,000 airline passengers in cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOTNvSkJVcldDak91bXkyUUFBOHZob1cxU1Y5a2ZsczZCVW40bElsLXZvemRHd29RWERzX0FFb3pWZjViUnItZU56a21nTmw3bUlKWXdyeDFpMU9EdV9pWTNEd3VCbFBLVDNkNVlpaTk5YWxjeThHbG42cmIzc01ZR1VvRzNaY0JTSUxmNnJrWUk2cXlMbEE?oc=5",
+     "date": "2026-12-13T16:32:15Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "LEADERSHIP Newspapers",
+     "title": "Over 575,000 Passengers\u2019 Data Stolen In Airline Cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR1lyYkR3aU9aVnVjSGpXbEVBX3RMdnFtUE9zUFBHR2tIMU0zb1lOOU1Ncjc4bERqVUtZSHRKZEl3TVgwU1VtTVlub3pESmlFeTZqSC1SN0cyd1BwSnNfakpoNlhoSW9TbGNVWklYSWt3Q3AzbU9PVVhDOXc2QkFkdENHcUNQb3M?oc=5",
+     "date": "2026-12-13T08:46:43Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "OnlineKhabar English News",
+     "title": "Cyberattack on 3 European airlines exposes data of 575,000 passengers",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcUx1X1BZSlFZMFl6ai0tUzMzVUpKM2ZEZW9CT09nRmtRMDFCc09SelFRQVQ3dnNzM25TWVozdmlYeHdqdkhzMGpEQmY5cm9zQkpzNU15VDhocjNQSXpuZmZkS2NkajV5TVVuTUxuemU0aGZ1M2ltRTlKYTZDenoxZ2JPSWRTQWlrMU0yZHE5ZzM1ODk4RGRCMnkwVVpPdUpDRlF6Q3JSU09fQQ?oc=5",
+     "date": "2026-12-13T07:56:16Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 3,
+   "cat": "cyber",
+   "headlines": [
+    {
      "src": "Kyiv Post",
      "title": "German Plant Producing Ukrainian \u2018Bars\u2019 Jet Drones Hit by Cyberattack and Surveillance",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xSUM0T3huZ0NIZTdBY3ctc0RRSTd4bGc5aUJPR1lvaEhGdTIybmpDbkl4ekVIMlUwYWZQb1A3dHRISmVzN3dHeXJfbw?oc=5",
@@ -779,102 +836,6 @@
   },
   {
    "pubs": 2,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "Around Prague",
-     "title": "Czech Interior Ministry Cyberattack: Services Restored, Babi\u0161 Targets N\u00daKIB",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmFJM2hyUHF6WHFvYnVIMkEwUVN2VUhvTEI4LXJiTW9CaElQVXEzeDRseEt1ZE41MnFyYTBtZ2phMEQ4Vl9FR3pFZVdZcDJxcGcxTXZtR21LbWtFemlRWlctMHFQdjN0QVBPcmJkMHloTXUyVTRnYnJqZ1NrTHhRQ0NSVlpkMm5HMkxIVmNNdWpwTjEyWS1aUUZRdGdvTHBIbkhwWWdEOGR0WmxqUjRQbVJxUzRQLUFzMllWSw?oc=5",
-     "date": "2026-12-13T17:08:35Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "IntelliNews",
-     "title": "Czech interior ministry websites unavailable after widespread cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZnA4QzREUVEwek1zNV9SbFBZclVkbk8tRHBGTldVTDg0UkUzdHVoclJDOFhxU2g2UERkeU5hSFdOd1NFc3QxN1hUWVNDTHk3WjVsM084cjY4ZV96R0lJUExURnI0eElYYlpOMFA3bG1PS0JnMFpMSHhPSmt3cmQ3SUJBRUQzOHJHN05QZ1RKU01xRFBmUTUtRUVPekpPalVTd3EyQw?oc=5",
-     "date": "2026-12-12T19:07:59Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "Peoples Gazette Nigeria",
-     "title": "Hackers steal data of over 575,000 airline passengers in cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOTNvSkJVcldDak91bXkyUUFBOHZob1cxU1Y5a2ZsczZCVW40bElsLXZvemRHd29RWERzX0FFb3pWZjViUnItZU56a21nTmw3bUlKWXdyeDFpMU9EdV9pWTNEd3VCbFBLVDNkNVlpaTk5YWxjeThHbG42cmIzc01ZR1VvRzNaY0JTSUxmNnJrWUk2cXlMbEE?oc=5",
-     "date": "2026-12-13T16:32:15Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "OnlineKhabar English News",
-     "title": "Cyberattack on 3 European airlines exposes data of 575,000 passengers",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcUx1X1BZSlFZMFl6ai0tUzMzVUpKM2ZEZW9CT09nRmtRMDFCc09SelFRQVQ3dnNzM25TWVozdmlYeHdqdkhzMGpEQmY5cm9zQkpzNU15VDhocjNQSXpuZmZkS2NkajV5TVVuTUxuemU0aGZ1M2ltRTlKYTZDenoxZ2JPSWRTQWlrMU0yZHE5ZzM1ODk4RGRCMnkwVVpPdUpDRlF6Q3JSU09fQQ?oc=5",
-     "date": "2026-12-13T07:56:16Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "NewsBreak: Local News & Alerts",
-     "title": "Woolworths Restores In-Store Everyday Rewards Redemptions After Cyberattack, but Online Services Remain Down",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeGg3UUJld1JfSHFwVFk5TlFFRmkzbW0yUmhjemdlQm5MT2Y5OF95ajVRMENHM3AwYnNrVExvcXdoRDVHMHU3VWYwSm9zREVTZmZya3hwbklUWnJGeWp4OXVNd2VfSHhGTjZtaHNvQWlRZlh5NGtCTUdxa0xEX21nMlZRRHg4dFIxby1vSm9LcDlReHBheXg1X0pWVG13MmlJS0dKQU9QcE4taGN6aU1PNW1lZDFDUXUwbm0tcVpPdHdWYzQwN1RISUo4bE92elFpSnhNRXk3V3RJc1FWU3p2UnE1bW8wbjVHSFpQRG83NzRjeGpmT0htYmc0Mm9kcFFLVW1n?oc=5",
-     "date": "2026-12-13T15:53:40Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "tandoorikitchen.com.au",
-     "title": "Woolworths Restores Everyday Rewards After Today\u2019s Online Outage",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSDZGeGVrTkZKaG4tai1fdUg2c1N6VGtrUV9TenE4R0NIRXJMNl9Qd01BUGdEOWRETmx4U0Q1dFVrYXBpclJjNEQ3VnN0cWJHZ2FFOUMybXFoZmlqTzVfUjFUSm1vNmxBNm5NbzRoTERBQUYxR21Na3NUSUJHdXlvWjRfRlU5Y1NQXy1wZGJvQ1Nhc2p0dmg0LVIwUQ?oc=5",
-     "date": "2026-12-12T19:05:11Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "\uc870\uc120\uc77c\ubcf4",
-     "title": "U.S. State Networks Hit by AI Cyber Attack; Maryland Declares Emergency",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjVZYTJCSi02Mk41SnEtRERhUmtBQ1BJZGlvT3dxbVdobUZLTGxRdlFLRXpjUFl4Sk1uYV9zWWZVMkhHNE5tWFZyU2h4eTNIZnhaZlJhb0FYZkFjd1Y5eXM4OGE3S25lTmd5bVBYNDBNc0NuWGVUc2JHTnJJa3JpZWtBRmxQLTNH?oc=5",
-     "date": "2026-12-13T15:38:11Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Limapagi",
-     "title": "Maryland Declares Emergency After Cyberattack Disrupts Unemployment System",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04ZUtjdVB1NDU0cFBEVzFsbFVsNDNiSm8xLTEwdUJxODlOVWJnM2tqWVN3ejhFcmhJdnp1SHdwRTdtellLUVVFTTk1c0lodWVkaUR3aTUxb0Z3QzdXOTQ4bng1LWdmX196eTZwb2pUQjQ0c1djNVFGVE93?oc=5",
-     "date": "2026-12-12T22:30:00Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
    "cat": "power",
    "headlines": [
     {
@@ -899,24 +860,24 @@
   },
   {
    "pubs": 2,
-   "cat": "service",
+   "cat": "cyber",
    "headlines": [
     {
-     "src": "Yahoo",
-     "title": "Can a $5,000 solar setup keep a well running through outages? Homeowner seeks budget advice",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVkNiNW5JZ2ZPd29fWkZHa2lKXzNJMHIwZ1pmWkFxT2FuVTdmek1ZeGJrbmNNMTl3enR5ZUdJY1QzeWhYVDYwYUJpQkJUeThIRzNxbG9qdmt5MXczUzZkVU5FbV9hSWF4ajBYT1BXbHJpMkJkNVJWTmFwSWlvcFlqMzdQNnFEM1RFU2FkOFlkdklrZFdUeXdrbmVMdVpiS0JaZlZjYg?oc=5",
-     "date": "2026-12-13T09:41:00Z",
+     "src": "The New Indian Express",
+     "title": "3 held in AI-enabled Rs 26-crore cyberattack on fintech company",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS3p0UTB5bWN1N0ZfdGwwc0NwUVFsR1pHdGdvQk5iNF9sRGRDX21veXpLY01kYTRwQUxZUEhIWS03ZjBDUnJwSl9nQTFhN05Ic3V3eFI4bzJzSVNSRWJlYjVFTUljSHNuY2c2SG5oa0xJVVRHUjBmd1hTU3JyOFVRSGdOdFdIbmp3UC0xVF9ITjd2V05FQmZmVGE5X2JXaVhYUE44a3Q1c0xodmFmNTYzdV91TTlHOFQ2Q0d1aUlYN2TSAc4BQVVfeXFMTUh5Q3FzTWo5RHpEYnlJTGx1OFF1X200eml2cWp4aVQ2WFA3YWtJa01tTTF0bVlJemNyNnRCdy1tVTh2TE5RNXBwcWdzdDVieC1VMkM1eWdtT3lTdXE5Z2N1UnZ5blNyYnkwOHpMMXpjaFdONDY2b19vVU5pZ2lEbUF5anRtUGZaSnJ1NDVFOF9YcnV6V1dINGd3MVBuZVRzRERMR3V0Skc0VXFqVEllaDBwbkJGUm5xaWZKcGQ2NzRvbU80Qmxpc1o2SEhEMVE?oc=5",
+     "date": "2026-12-13T04:26:58Z",
      "desc": "",
-     "cat": "service",
+     "cat": "cyber",
      "outage": true
     },
     {
-     "src": "The Cool Down",
-     "title": "'You won't have water pressure': Homeowner weighs battery backup for a well pump during outages",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONEFXYkVzeURUZWNWQ1lqRWphUzFLdUNYVGd2WmtlZ0NGUTFYcFU5d25iVVhNR3YtVlBTU1lBMU9BbFhkZUZTZGVEY1FpVTVCdVlNYkhkYk11X1Q1SDdjZ0wyQ1pTX3ZfdzVRdmxFdGlXY1dtQVZzSjk0OXBCcV9lYWtLa1ZfNXc?oc=5",
-     "date": "2026-12-12T21:13:00Z",
+     "src": "The Times of India",
+     "title": "TN man among three held by CBI for AI-enabled cyberattack on fintech firm",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT0RuSGM4SklrMU1QRDZqeTVfenJ2Z1pTTU90SktQcmJKRHI3eFRuV1VRbU8yTkVaOHhHeEs3NDNBOGluSFNtcm5mZ3N2b3YtYVVKSFpOdXdlVF8wS0wwa0EzUmpoUEdfSDlEaXU1Z3JKeV80NnhCZ1M5MHBSb01Xa2VFejlydFVPZGRBU3ZlSHVZcXdkR0s0Vlpta0lhRUJYd1YtX0JmQlRzWm5IVzJrSUF2UVlocHhwY056anczcHl2MFpGVzlpaVRTb3BOZzNtZEtQaUtRQy1Kc2otNlhQMUN30gHnAUFVX3lxTFAtY1NWX3QyeFp4azcxYXJrUlVJWnVKN1ppVlVZUG9rSTdYVnNDQVQwXzRucGowQk9NdmEtaDVnZV9nZVJhbjJVUV9acEJDUi1Na0pMZmlwZFNfV2VjYlB1dTFvTERCTXdHNTcxcVRObXo4RXBGNTZCclJoenhnSlZkYlhycFJ0bHJWdE00MFZFSVdLOEVMS3VwcS13VW5uVDdvSkczUnMzVFdKTU5xOGxVc3RHbkxJUUFSSkQ4MUJ1eVhTbmdMbGZFdktla1lpWTg3UFd5YlRrbGl2ZllHUHpYdWVZaWNObw?oc=5",
+     "date": "2026-12-13T00:15:00Z",
      "desc": "",
-     "cat": "service",
+     "cat": "cyber",
      "outage": true
     }
    ]
@@ -980,24 +941,54 @@
   },
   {
    "pubs": 2,
-   "cat": "service",
+   "cat": "cyber",
    "headlines": [
     {
-     "src": "Wisevoter",
-     "title": "Coast Guard Reports Roughly 20 Full Outages of Puget Sound Vessel Traffic Service",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTFpaaHhZS2lIVjNnVmtYWDFfZHgxc0FvdkFlSjFVZ0JsQTVLUklPWWVRaTBrYWRsSC05QkNXbHZyRUh4bWZ4ZEpiN2ZTY1paeVY2UVB4WWFhRHFuam9aOTN5aUxmUmxpZGpoMEpJODdSUzEtbHFIeHFqRDZDZ0l0ZFBFZndHYXhwcERLWnJCQWdlQjJid1JzeEZoUQ?oc=5",
-     "date": "2026-12-12T19:29:00Z",
+     "src": "KarloBag.eu",
+     "title": "Cyberattack hits UK Atomic Energy Authority as Microsoft services go offline, disrupting staff communications",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLXFZWnduSHg2UHYwS2lyN3I3Rll2Z2RnVVhseEsyc2FpRko2ejlCR0xrVm1qUlF5VzMyckVaNEl3dmlKTk5NVzRYTnlZdDE1VzZselhfVTVqVGR4dVI3bnJOZ3VOY3prOXJ4ZjY0V0E2LU5tWjdWSWQtbk9TVzhxYzA4NGNhX2VBZE5ZSGY3aWVhZ05BVWRrLS04UWY1OExxM3I4Q3BINWVnTWFzYTVZTXVBQ2dUWEVBRGw4clFR?oc=5",
+     "date": "2026-12-12T22:43:50Z",
      "desc": "",
-     "cat": "service",
+     "cat": "cyber",
      "outage": true
     },
     {
-     "src": "Hoodline",
-     "title": "Puget Sound Vessel Traffic Service Outages Spark Safety Fears",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM3VkV2dLRWxPSkxUS1BHV2gtbEM5emd0OVlHclg3SjBUSk9fQ0VQM0JDd21KanhuRXlhdjJpdzI2em1zOHk2Y0ZXaWpCOXlVN2ZxOExPbF9JWENucUlvTlgwOE1hUExHYzBNNHVNaDVzZWhCUUhUYmV1WWY3NHE5Z0VZT25IY0VTSGZaWmE1XzBOaE94ZkFjMFJCSXdaYjZQQUE?oc=5",
-     "date": "2026-12-12T19:11:34Z",
+     "src": "Egyptian Gazette",
+     "title": "UK atomic energy authority shuts down Microsoft services after cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkVnR21FWEtBbjl1VnRma2prYURvMUNPQVVFMWpqeTluTzJ0T19fQUpFU190MXl4VzlPU0FNbmtCRjdqU1lFZjdXaUdyVVpMZERPRGFSZ0ZPdlBRV0JSSDNNVEo3ZlRhWW9XMVlhTlA2alZwVTVhTF9xRmVfTGl4NVJYRDNBYVlUVG1nV2xSSzVRMV95di1vNVpJNlBqdnE0UFRROTdjRDBYUDJGVHdrNHhfTGdnZw?oc=5",
+     "date": "2026-12-12T21:10:58Z",
      "desc": "",
-     "cat": "service",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "Victoria News",
+     "title": "Bird strike causes power outages in Saanich and Esquimalt",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLXIyd1JSQkNpT0x3emRuRXAyUlNnQllSTTFGM0p0dXhhdExJcXZrMlpPblF4bjYyXzQ0cnJ4UE1MbnFBaFE4Slp0QXRSMHNmR1dlRGFKdm1sLWpkdkl5eEZzR1lia3Nybm9nUTRUSERzQ1lVaEpob3g0TTNaaWktSW1vaFB6RGxmeDcxUktYdzVFZnM?oc=5",
+     "date": "2026-12-13T19:03:40Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "guampdn.com",
+     "title": "OPINION Lotz: Questioning GPA after recent power outages",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNelVGeG4tVExHVjlhN3lIcDdrdkl1Vjh1UWktSHJrYTJkTzY1NFlwSU9PcW13MjZsM2MtOU43VTZqTUVPSzY3NS1TOVFISzRrUnVhLVkzZkR3NERDNmk0QzJ2ekt1dDJ2ekMyWnE0U0hsM2dDanBzalh2bTU2R1l2QTNMcEs4T1FjRnVfV0VWY2hkQlNTTjk2YnFhbGtCR09rSm5EQm52Y2RVWWdodW9xZVdrOUtpZWZyMlBtOERocWg4QmVQcVZWc2NHNkpqTHNZd2JaQUZSNEVONHpBT3l5aHBB?oc=5",
+     "date": "2026-12-13T19:00:00Z",
+     "desc": "",
+     "cat": "power",
      "outage": true
     }
    ]
@@ -1011,6 +1002,36 @@
      "title": "Ukrainian Arms Factory in Germany Hit by Cyberattack - Euronews",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPai0yU00tcVFVSm9lVmhRUzBPLUxiZERfNlg5QXc1ckhhSFlnMXF3UVltUHVuaEZjeGtJbEQxdFVvUlZZNkxVd0lOWGhMVHFkUjQyVWkwRUJLMWk1azhOdEtEYWRsU2J3R2RtRUdrZDUwVG44S1pyQmt2dTBRbXAzdk9GUFhJLTRNLUNiWFgxc2NycDJoYmZNbw?oc=5",
      "date": "2026-12-13T18:57:44Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "Yahoo News Canada",
+     "title": "Equipment failure at substation caused Yellowknife power outage: utility company",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNmhhSjUxbVJENk40dzBDMnBhMVFPX25nNU5SdXVDcGlGejNhaXFIaXd1N0FlOHEtb3VBT1czcFF6a2Z5TE9HYld1SV8xREhTMFNxWW5kVm16RDdWWXhXbXpqOHhuVTFrVkZTdTgyVWVUMzlWMnc0cm5mRlN6TnNGbHM2UVgzbnNFNmVNZ1h6aVhIZw?oc=5",
+     "date": "2026-12-13T18:57:38Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "MTV Lebanon",
+     "title": "Watch: MTV Breaks Silence After Cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPbmwyV1R3VHpjcXhSQjhmX2xYNkszd00xeTFtZlJmbW1xa3VZU0MzOHlKSG1hOTQtTFg3bWRWZVcxbXpJUmZ4Um94YXFZWlk?oc=5",
+     "date": "2026-12-13T18:56:16Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -1109,6 +1130,21 @@
   },
   {
    "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Around Prague",
+     "title": "Czech Interior Ministry Cyberattack: Services Restored, Babi\u0161 Targets N\u00daKIB",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmFJM2hyUHF6WHFvYnVIMkEwUVN2VUhvTEI4LXJiTW9CaElQVXEzeDRseEt1ZE41MnFyYTBtZ2phMEQ4Vl9FR3pFZVdZcDJxcGcxTXZtR21LbWtFemlRWlctMHFQdjN0QVBPcmJkMHloTXUyVTRnYnJqZ1NrTHhRQ0NSVlpkMm5HMkxIVmNNdWpwTjEyWS1aUUZRdGdvTHBIbkhwWWdEOGR0WmxqUjRQbVJxUzRQLUFzMllWSw?oc=5",
+     "date": "2026-12-13T17:08:35Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
    "cat": "power",
    "headlines": [
     {
@@ -1127,58 +1163,21 @@
    "cat": "cyber",
    "headlines": [
     {
-     "src": "RTE.ie",
-     "title": "TCD hit by cyberattack, incident largely contained",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVFzOVhuN1BvM0wyNVBSTGtPaDdJMlN0UTdhMDBTQmZkeUpMRndjT3h2T1Y2SUZ2eS1BZloyU1NWOVNxMU9oMEFBUEp5SFc0LUpmaWt2NXl1RVpoMTVuRDBMdzRPNmhxZTNVSUlfSHc2cXJuUHl3bWpXV2RoamZndWtCbTI?oc=5",
-     "date": "2026-12-13T15:45:49Z",
+     "src": "NewsBreak: Local News & Alerts",
+     "title": "Woolworths Restores In-Store Everyday Rewards Redemptions After Cyberattack, but Online Services Remain Down",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeGg3UUJld1JfSHFwVFk5TlFFRmkzbW0yUmhjemdlQm5MT2Y5OF95ajVRMENHM3AwYnNrVExvcXdoRDVHMHU3VWYwSm9zREVTZmZya3hwbklUWnJGeWp4OXVNd2VfSHhGTjZtaHNvQWlRZlh5NGtCTUdxa0xEX21nMlZRRHg4dFIxby1vSm9LcDlReHBheXg1X0pWVG13MmlJS0dKQU9QcE4taGN6aU1PNW1lZDFDUXUwbm0tcVpPdHdWYzQwN1RISUo4bE92elFpSnhNRXk3V3RJc1FWU3p2UnE1bW8wbjVHSFpQRG83NzRjeGpmT0htYmc0Mm9kcFFLVW1n?oc=5",
+     "date": "2026-12-13T15:53:40Z",
      "desc": "",
      "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "Hoodline",
-     "title": "Fabens, TX Power Outage Hits 1,800 Customers",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOemdwc0JkZEx6T2xPcUMxc2xGOUp3SHl1N2pJWmVPWE1lbjJCZ291Q3NHVTdqM3pJWVUyQ1NBc2Q3YmZJTXRwblFMa3EtbG54Z1dRQW5zalIycnd5RGN5N0ltaXJzeDZXVnJhZTZiVFh2OGJyNmY3cVZTRnowbHVWdjh5NWdseE05dzIyamdXeEdFMXFzSlZ1SlpTaHBueHdRVmNET2JzTG9famszTXc?oc=5",
-     "date": "2026-12-13T15:43:55Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "WPTZ",
-     "title": "Power outages possible with locally strong wind, steady rain later Monday",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWVJ2WHZydm5QT2NiVjRfOXZUQWJjRjhMR2tqYnNlU1VXRmp1VERqc0VibGRrN21pUk1NZFZ4LXJwSGd5TENpTGNWNXdkZ08tMDdtOTcwTjJNTmRsVEhhY1RVbnBPdnpSSmZsUzRnUjduWU9idFlfS1docXV1T3ZURlVNT1FqM3FCeS1EZS1oLUNDYVJEd1dvWnM0MHNqamY3MEdGOU1paVRHQ3I5aDQ2Ny1RODUxNlVzeXA0N093?oc=5",
-     "date": "2026-12-13T15:24:14Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "WPTZ",
-     "title": "Power outages possible with locally strong wind, steady rain Monday into Tuesday",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOGdaZjJfbFhVemQ0SnlzYjltclJvNDlBdmJhZG05OGJ3LVhMN1hxLWFxWEpZWEljbll1Vjd6QmRZTG5pYzhhTEZlUHkyZVVIQ21YTDFDbEo4MTFQbWtKOEJ4dGh3M3lNVlhabEk3ZGJFOXhaM3NheGY1NU9hT1pXNm4wZ3JiVWlDRzBHaG8zYWRHR2FzcFVNaUM1ZDFKdF9IOEZETjB6U0JOcl9qeEhKcXBlMllubkpOak5J?oc=5",
-     "date": "2026-12-13T03:58:00Z",
-     "desc": "",
-     "cat": "power",
      "outage": true
     }
    ]
   }
  ],
  "failed_sources": [
-  "ioda_region",
-  "ioda_country"
+  "news:14",
+  "gdacs",
+  "ioda_country",
+  "ioda_region"
  ]
 }
