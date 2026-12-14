@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T18:15:26Z",
+ "updated": "2026-12-14T18:45:21Z",
  "counts": {
   "internet": 0,
   "services": 5,
-  "hazards": 7,
-  "news": 26,
+  "hazards": 6,
+  "news": 23,
   "correlated": 1
  },
  "internet": [],
@@ -104,10 +104,11 @@
     "SMS, Europe",
     "Voice, Middle East & Africa",
     "PSTN",
+    "SMS, APAC",
     "SMS, Middle East & Africa",
     "Voice, Latin America"
    ],
-   "n_components": 5,
+   "n_components": 6,
    "news": []
   },
   {
@@ -134,7 +135,7 @@
     "Bangalore, India - (BLR)",
     "Bangkok, Thailand - (BKK)"
    ],
-   "n_components": 84,
+   "n_components": 87,
    "news": []
   },
   {
@@ -381,18 +382,8 @@
  ],
  "hazards": [
   {
-   "kind": "Tornado Warning",
-   "title": "Tornado Warning: Hernando, FL",
-   "when": "2026-12-14T18:08:00Z",
-   "level": "red",
-   "url": "https://alerts.weather.gov/",
-   "place": "United States",
-   "detail": "Tornado Warning issued December 14 at 1:08PM EST until December 14 at 1:45PM EST by NWS Tampa Bay Ruskin FL",
-   "news": []
-  },
-  {
    "kind": "Tornado Watch",
-   "title": "Tornado Watch: Citrus, FL; Hardee, FL; Hernando, FL; Hillsborough, FL; Manatee, FL; Pasco, FL; Pinellas, FL; Polk, FL; Sumter, FL",
+   "title": "Tornado Watch: Tampa Bay waters; Coastal waters from Tarpon Springs to Suwannee River FL out 20 NM; Coastal waters from Englewood to\u2026",
    "when": "2026-12-14T17:16:00Z",
    "level": "red",
    "url": "https://alerts.weather.gov/",
@@ -402,7 +393,7 @@
   },
   {
    "kind": "Tornado Watch",
-   "title": "Tornado Watch: Tampa Bay waters; Coastal waters from Tarpon Springs to Suwannee River FL out 20 NM; Coastal waters from Englewood to\u2026",
+   "title": "Tornado Watch: Citrus, FL; Hardee, FL; Hernando, FL; Hillsborough, FL; Manatee, FL; Pasco, FL; Pinellas, FL; Polk, FL; Sumter, FL",
    "when": "2026-12-14T17:16:00Z",
    "level": "red",
    "url": "https://alerts.weather.gov/",
@@ -547,21 +538,11 @@
    "place": "Alaska",
    "detail": "",
    "news": []
-  },
-  {
-   "kind": "Earthquake",
-   "title": "M5.1 earthquake, 144 km ESE of Kimbe, Papua New Guinea",
-   "when": "2026-12-13T18:15:12Z",
-   "level": "green",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616",
-   "place": "Papua New Guinea",
-   "detail": "",
-   "news": []
   }
  ],
  "news_reported": [
   {
-   "pubs": 57,
+   "pubs": 52,
    "cat": "service",
    "headlines": [
     {
@@ -625,24 +606,6 @@
    "cat": "service",
    "headlines": [
     {
-     "src": "TechCrunch",
-     "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWtRVWFGZ2pEM2xyelhVOGdYMlRRNER1ZmhpN0VRMzBYUFktX1lpMmJ6Rlh3dWNjVzFjS1NFQkpUTHhBblZTQ0Y1dzFaTGxmVHJSR1FyMmFHeklBVVRUYURiSkM5bzRkSjdrRUltajdURVAxMHBnTklkM24zYk5JYmM1TXhfaFpjMk5RRHJnQ0E3UVVwd1FkNUdzbS1rdVRVSnJMb3N3WmgyalNPVGlQU0hEMTZ5cHNIRTFHV0hvOTI?oc=5",
-     "date": "2026-12-14T17:49:03Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "The Times of India",
-     "title": "Hours after Azure outage, Microsoft 365 services disrupted: Company says it is investigating root cause",
-     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQ2FVT1hFVkhwNXpGeFdRbzJFczdleG1BSmRfeUpSeWRwSXNfQ1diQy1JVUdBbHNOd3ZzTFE3S3dKRUtDWUNNNk9LSXNIdy02LUZhTlloNE9RZkkyWE5VSnhybkk4aXdwV0Jha2QtaU9hdVd3eVJqZG1mOHpiRjh2NnJ2Uk9kNEIzenBwc1Y1WXlRSWY5dXpwVGZsS0hYM2Fyc09lelVtTTdONXlYX0w1eGtOekVXa01YU2gtWDAyR0VndWJXMDh0OWVrRmVUXzQzQ0x6cGp5MEVidWJ3VkdOMWt6M3hJcGstVnJFWllpaDJscDRlRFJPbG9YRWFTZHFVOTg5VEZ2LXpKd9IBjwJBVV95cUxPWWRXTjJ6OVNuRmNUTTdINXFESUdoa3JuLTlxTW5Ic25MRVBkS2w4b3lUQVNuT3FyMDYyZ3U1WFJ4aTl4eTUwRmx4ZG9nSnVZUGdHUGxhTVY1a1IwNko4YlRicTFBMzRKMmdqOTMwOEsyMTVHOVZ2WUl3dHpnV3FERHZRTGVHM2xtLUU3YXllNXRSbzNORXNuNzJiSC1lNGpPVzNHbzZxU0dZeHM4ZlRxZERLa0h2MDdfUFdQTmFjbGFrZktZWkxBbG4yUWJQaFBCSTlVMXVyVDJRdzE1UmlLbnNGWVBJOXAwdzM4OUxPdXRYRjJJcXpwTlBMeF81M1dZdWFMTjJSMnN5UjhDUFVj?oc=5",
-     "date": "2026-12-14T16:25:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
      "src": "The Washington Post",
      "title": "Microsoft outage sparks hundreds of flight cancellations",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUHBuYmRFVFpYcFoteWdVM21PWGI5ZENZTnNRRjY4QlJRRUtUSTlQUkU0aElrZzY4MUE3dUVSOTR0QkdyREhtdmswRzI5S1hZeU55dG5iemFkXzdlX0VfeFJYX0FBU1NYd0ZTYnhERjNvMFl6enFNMVl5MlROYzMyWlM5TmoxNS0yOUE3NmdnbzZENTZa?oc=5",
@@ -656,6 +619,24 @@
      "title": "Microsoft 365 Reports Fresh Outage Hours After Azure Disruption Hits Airline Check-In Systems",
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb3AtaHZxNDlIQ0pTYkxBM3BDRjI0dkJldlZIWldZdjUzc0lKWUxMSlQ0RDlvTElqWEYxMDFmY0tYeElzcEFWcDcwSTlZSi00WnhMMVBsUmtxOUlsT2FhaVhJQS1Ic2N0alcwc0pqcVp4eFpiQzB4WUhLbldqWXNLb2JqemFPc2I2dGVUOFFJSlJ3bndoRExQTWgtdzljX3VCUVdFa0FrLUwwOUlBZlNITlBFYVpBZjlJa2NKU0p5NGRRdXNzZDZfWjlpNDhYSmJJaVZuS2RuZ9IB3AFBVV95cUxOeHJDRDZZdzNVM19KZ2J0SDhxVVdfaC1yb25rYXRfbjRNdkhvTldBNXdSbGFoYTlfUDZQcDMzREZzajB3djFxcXdGZE91ODBtSjFncEotTzI1MDNGZGE2bWVwUDlCN3kwWHY0WWlISzJ2Y2JMbThpQWFaaXpmcmtNVnJKaVRpTzdtUi1iYTlCRnY3QnlaLXNTN1dFNHhWdTJMT3JRbkRybFB4a3RvSWk2bmZNRzcyaS1hMDZ5aHVCc3dRTHNnSXpJUWRhMnFvRXoyQ0xsM1pKQkdFcUZE?oc=5",
      "date": "2026-12-14T16:41:34Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Firstpost",
+     "title": "Microsoft reports fresh outage affecting 365 services hours after Azure disruption",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTTFXREh3a0t0Y19kZlgzUlVLUnF2MFQ2WVYtRmJUSk1kSGtPOVBSYUUyeXpya1FnYzlROXVWM09GQi1zMjVfaUZ6MmN3Zk1FWWQ4Q1BrbEczZXhlY0t0Qlh0YS1PY2YxeExTZXp1ektVQmJwYVJOY2EyNmlzbHZPZEFSbTBLUnZaNzRhZGRqYWNpSi1POGJza3VmN1PSAaIBQVVfeXFMTklUZV9FUFJQRm1lbGF2R25wVVFCaEhFMkJ3WnBoSzZpQUdYbjhSOXJWbXZFV2M0b0Y1MVdxUVQyNWZ6OWI1eVhBMVJCUm9md3JTbno1LWtCWUF5X1ZxaE45Rkw0NUFyRjQwanJjSlBGcjBhU213SUcxQzNrX3ExMXZjVERlWUlKTTFEenFRQWNrWHljS01ZcmhHSjN0cXhEekxB?oc=5",
+     "date": "2026-12-14T16:34:30Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "The Times of India",
+     "title": "Hours after Azure outage, Microsoft 365 services disrupted: Company says it is investigating root cause",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQ2FVT1hFVkhwNXpGeFdRbzJFczdleG1BSmRfeUpSeWRwSXNfQ1diQy1JVUdBbHNOd3ZzTFE3S3dKRUtDWUNNNk9LSXNIdy02LUZhTlloNE9RZkkyWE5VSnhybkk4aXdwV0Jha2QtaU9hdVd3eVJqZG1mOHpiRjh2NnJ2Uk9kNEIzenBwc1Y1WXlRSWY5dXpwVGZsS0hYM2Fyc09lelVtTTdONXlYX0w1eGtOekVXa01YU2gtWDAyR0VndWJXMDh0OWVrRmVUXzQzQ0x6cGp5MEVidWJ3VkdOMWt6M3hJcGstVnJFWllpaDJscDRlRFJPbG9YRWFTZHFVOTg5VEZ2LXpKd9IBjwJBVV95cUxPWWRXTjJ6OVNuRmNUTTdINXFESUdoa3JuLTlxTW5Ic25MRVBkS2w4b3lUQVNuT3FyMDYyZ3U1WFJ4aTl4eTUwRmx4ZG9nSnVZUGdHUGxhTVY1a1IwNko4YlRicTFBMzRKMmdqOTMwOEsyMTVHOVZ2WUl3dHpnV3FERHZRTGVHM2xtLUU3YXllNXRSbzNORXNuNzJiSC1lNGpPVzNHbzZxU0dZeHM4ZlRxZERLa0h2MDdfUFdQTmFjbGFrZktZWkxBbG4yUWJQaFBCSTlVMXVyVDJRdzE1UmlLbnNGWVBJOXAwdzM4OUxPdXRYRjJJcXpwTlBMeF81M1dZdWFMTjJSMnN5UjhDUFVj?oc=5",
+     "date": "2026-12-14T16:25:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -681,7 +662,7 @@
    ]
   },
   {
-   "pubs": 13,
+   "pubs": 11,
    "cat": "cyber",
    "headlines": [
     {
@@ -741,6 +722,66 @@
    ]
   },
   {
+   "pubs": 9,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "KVUE",
+     "title": "Meta products report widespread outages",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVXBfejFxODhhMHgxSmowVGdDczh3cE1FaDhZNzJMMmphc3BwUTRPMGc0dW9seWpxT0V3Wm53UzU5RTItUnBPRE9SOWxOamVCV3VkNkJTREtxb0tIV0szVUdjSmpDMFpMUzNPNkhMbTZhamZ4S0dZQVA0VkZidDdiUnltLWxWV0tPYy1SbUU5Ry1IaWJkUnZmUkZsTlo?oc=5",
+     "date": "2026-12-14T17:41:17Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "The Detroit News",
+     "title": "User outages reported for Meta products worldwide",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbGgzdTNNblFISWJJTUFqZ0Zwb3JHSFN2N2lxYkFMVFlmbjFSRTFtY3gwNTZNbEo2UlBnUnhMc1l2cTZWY1VJX0dsbzhJTG56NWdseEJaVFl2UWlOdWFCaXUxTlcxbU5JQThkeEpXOGhpUFN4SDczeHpqV0lnalowZkgzdEtGN2xCNENfVXI2TDVNdHExQzJxdUZMdWFVQnhBdjRPV1FmUmF4YW5CcmJaTkg0Nnh5czlfOElWVUVwNzhmbEZwU051eXlLRGdCSUJfUGY2QjB6MHdZVEJuNVRIYlJReFQ?oc=5",
+     "date": "2026-12-14T14:56:12Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Business Standard",
+     "title": "Meta fixes WhatsApp Cloud API, Ads Manager issues after widespread outage",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWFF2Q1dGb2Y4SkNZRFMxdUFGVUlQcEZFd0JvUXh2OEl0RV8xckFINmlKbHA4c3VIREtpdXdMMmdKY2tPZ3B6LU1ZUzdXa2pRMU9oOGZrYkxoWnhYVXdRMU9kWkpYU2VLNHZGa1BLdU5ubmZCX2VmcUZuek95a2tsTHpFSkxnZ2tQZ3YzMEFWaXhHX3JZeFRtRUE2aHlvZ0JtVFdUemtuMGZsQk43OVRfdDVwRnVTR1gtMlNFWGVpby1TdThtNGZGNE95ZVh5X2dxU3EyWlAydkI4WmQ1M1V3MNIB5gFBVV95cUxPQk1DaGcyWWVXcHpUMzFab000VzdWRU9pRzJoaDluU1lOSFVoVi1qdUQ4UV94RTFCNVZ5M0tYOU05enhGZzJyVzI0czZ0QUxJbjNLTWNMVVRKa3l3NWpGelFXN2NRTlJCSWtOeWJwa3FxSkkzd0luT1hWQWpiUzB4dTB6VDJuZmZ2c1pURTh2UlhqdnpmZ1RZSXU2MnVVcWhQbHpkdjdtYnBEaENKUDljMHNTS1Nza1ZnTjFaVXRKZUw5M2dpM0t6LWhKM3lVVWZpNTJadFRiRWVTTDlINVNqSjVGNVp0Zw?oc=5",
+     "date": "2026-12-14T05:13:40Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "qz.com",
+     "title": "Meta's Dec. 13 outage follows five big failures across its apps",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNW9tMEx3Q0cta1ViejdVbTdXYXExem1KWTR5bUYxNVVHM3VXNzdfbnJTRnlfcTF5RExVaXpRb1RMbzVCUjg4aXVHTnV6dVpsU2h0M2lyZkFUM0pFRTJVTXZTR1Z2aDd6VXdhVFZsaDJpSUxrRmpFSkU0NDMtdmgzSnRqbkFERE1qTlVfYUs0R21lZEpxZHRmQkg3U04?oc=5",
+     "date": "2026-12-14T16:00:25Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "finchannel",
+     "title": "Instagram Outage Hits U.S. Users as Reports Surge Across Meta Apps",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYkJycld6bWxoZEhJTFZNMFg1TWVIT2ZEc0pwT3NmSnpOWXg3NU9mRkxqSTkyMEFmVExia1hpZ2pEa1phak8xeVRPM1QzVnhjR19YMVBhVUtWajNzYzdyRkE1em8zNm1hM0ZNSHdGNkptN3JocFJvMTNGVnRKV3dONm1ydzJYRk5BUmJWUEpyTFVubGJqNm1peG1rZmpEMEZ2a2cteHd5SVg2TnFrNEdEV2tJSWJZbl9KTjlVN0NB?oc=5",
+     "date": "2026-12-14T09:59:06Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Global News",
+     "title": "Meta says mass outage mostly resolved but some \u2018disruptions\u2019 still reported - National",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81NEEtUWQ2YlgyaGJuRVVzTDc1amZQSjZtOFpOdnptRVc2Skg2ZVk4TFpNQUJPRkRnd2wzemRXcmZyd2l1Qnh5cEFpaHFPdTdDc2RhQlN3eHJNSEpxRmJybXQ1RQ?oc=5",
+     "date": "2026-12-14T14:14:49Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
    "pubs": 8,
    "cat": "cyber",
    "headlines": [
@@ -758,6 +799,15 @@
      "title": "International Operation Against Akira Ransomware Disrupts More Than 300 Servers and Domains",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMVRXMGRMdXpQd0RTU3ZfcFlqR3JaaHY1X052ck1hSWtST3R6OTlIajhvZThvajRsTWJmUmZxU0JkczFXaVhoMFE1SF9iZk41UVM2cUdRc091akNpREhjVHQwMzk0bGR6N1g4bVROSU5NeE5nMF9lYWtOTVJXLVdJWWd3Y2tqWXBuZHlwTTVDdHc2a0F6S1BNQ0k0aVR1RU55QkJDdFhnOTEyZGUxbmU3eUVVNGZlQVp6RWc?oc=5",
      "date": "2026-12-14T17:24:00Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "The Hacker News",
+     "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VZXdLbWJ6cEc1ZlM1QjdqVFREM0RXVmhnd3BibkRhbHFsWkw4R2R3cUljbXN4S2ZZZXYyM0ZkRXc2Tkh1c3ZWdDNsal9Ed0xTQlIzMHVQYnVOdzVhSS00LUNTUWl5Mk4wR25Wc1dLR1RVc2hza3pYR2JZc2w?oc=5",
+     "date": "2026-12-14T16:52:00Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -781,81 +831,12 @@
      "outage": true
     },
     {
-     "src": "Cybersecurity Insiders",
-     "title": "UK Police and International agencies disrupt Akira Ransomware Group IT Infrastructure",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHpkOXJ1Z1VaNV9HYnFzbVFwbnRsUjZmTUdNeUlyQjl2ZXhrdVd4X3BEanVvUkdySzdfZGNCcGRQTEJlSHdhOHRUSGxFMmpXbDdBbVZEQWNzVmVkR21vb1pOWVEzYmxSaHRsWmtHOVhXMWtzTmp2RUUtRlJaQU91NG5HZExDYXdlYnAtbVFfeHN1c2JhNnVmTC1RRUNtTXlabTlaR1JuN0MxTURPTjg5TWdQbENadS1Vb0tQWG1WQ0VfMm8?oc=5",
-     "date": "2026-12-14T15:29:01Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
      "src": "Help Net Security",
      "title": "Police disrupt over 300 servers and domains used by Akira ransomware",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcV8xTllRTHJKS0VVYTVVZXpaOThybFl0ZEtOSGRscUlfODQ3aTQza1M2YkpmSFZLeXF4ZHV6cTFBNUFBMnN0Z1NZX3FBSVNhcUdSNVNGWWx3U1h1aWVBMVNSdDF5OC0tZDh2TTVmdmpqbk85N19xZHZwcW1hNkVWMS1hTQ?oc=5",
      "date": "2026-12-14T14:51:36Z",
      "desc": "",
      "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 7,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "shattered.io",
-     "title": "Azure Outage Hits IndiGo as 10 Regions Are Listed",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaXVqX1Y3cW5LWkpNRWE5U28wTi1rWVRXTXpsR1NnNlc3bnZwUURHNlA0cW44TXk0dC1rdU45SHl4VXhJTWVGclpVSEJSNk9aUGlYbDdOTmdYMmN6Q2puRktBY3FheUlwVWlWcllnNFk3bkJIb053b1dvN3Ayc2lGcl85UDlCUkE?oc=5",
-     "date": "2026-12-14T18:06:40Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "ANI News",
-     "title": "IndiGo reports technical disruptions amid global Microsoft outage as Azure storage issues hit multiple regions",
-     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPM0M1MEpRNFUwS3REaW9CNThPb3ZSYzhlY0U5c2dSVEtwQmFyRkktbnVmcDZ5Q09saUhYaFZGLU5RWWVzeUN3c3VHZk1kdjFSclRoX3N6eVhOc0c3cXlFMm5hVHZvVEI2V3dKblpuMllsVjBPb2tpS0ZPRjg4dTlMdnpyQTVsdklnbS12cXZSU3BTd19pU0xwcjVoOE9NUWZVU2xpY1RUYlVMSjlablpXNG5rUllCZW1SUDV0RVNpdDVoa2RiN0x1YTdmcFZHeFpqVko1VFBWVEZWZFdOSXd5WEdEeXd6eHVmWnVUUmtSaU5TbU1XUk9HWG5mc1BxTHNMQm1vdWpR?oc=5",
-     "date": "2026-12-13T22:26:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "The American Bazaar",
-     "title": "Microsoft outage disrupts IndiGo flights, affecting more than 51,000 passengers",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2xieFBCSWFaY2NfQkJRa195Z2dOQmc3UzFscXVQcWUtNWVQeTBMV19icGhJY21pMk1BOEQzNnY1eTRBWEZVU01uRUp0TEVQakZzbldMNGQ4NkVOeEpxRGZmWGQ1UGNpR25wRFBFOEs2WXBNTWpVTUdzS0R5MThoc1l4WWREaFlhenB0UThHNzd1Y1hMZEo0?oc=5",
-     "date": "2026-12-14T16:25:58Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "Quartz",
-     "title": "Microsoft Azure outage cancels hundreds of IndiGo flights, Meta apps hit by separate outage",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15dFFyY1ZyR1dZV2Q4b3NIZ09mU054RVZlMTM5RTRuUXJpeXoyNzZmV2o3Qzh6REJKbVNCQ0ZDazNrbGk1V3NFTG0wVHRlQ2hFc0o2cnA0bVV4ZHNrbWdWUXNwN3hKRnk1WE9IUW9URUxibjJyNzFwdg?oc=5",
-     "date": "2026-12-14T12:26:55Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "The Hindu",
-     "title": "IndiGo flight disruption due to Microsoft outage impacts air travellers across the world",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPb3FRMDdrU2FoaUw5QXRwUjVOel9tT1F3Qi1pOGs4cnk2MlRiUl9ERURfYXhnZXhUc3U2dWZEQ2RiMmQ5dGMwTmdhRVJJbjZubS1HS2Ewd180RzhPOTRzaXJONmZZUl9taVlUNWNucGtqRFRlNWxhUTY0NGlmY2plQnh2ZEhxMWdvWlFMaUZiaG1pQW5uZURkRkt2VHRBNjZkcDhIRjRmZWtQeV9iZVZKYzd1NVU4OW5paDdTTWVzd21SVmQ5dk5pR2tzdUhQZjVidG1rWE1Uc2pQMFROekRacUNZUEFnUzBCRTNTUWF30gH0AUFVX3lxTFBYZHBlWThESmRsM0VBRTJ0ZjdvcmxlMVFwYjBNcWhXekp4SDlhR0toR2ZpeGY5X29WRUNVcS1zOTBQU29WbEo0azR2NzVMSTgzSVM4dW5QR3EwQUFTUE9XU2NFU0diR09MN2d4ZlVJcmx4b3dlUHVyYzh0Q0VzN2FGd2lmVVpTbUJxRkxNRWZjR2FTQnRSdWFpRkMwRU1HMXNFeDhkT3dfUU1LN3FwREItXzJiNG5HZk1OSEtmZ3d5Z0dYbjJpM1pSYlJhM0dkWHNLbDhiU2gyaDNfdmk3NHN5LVNnOUJhbXYxWHFJZ2NsTjdOT2o?oc=5",
-     "date": "2026-12-14T02:14:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "India Today",
-     "title": "IndiGo resumes normal check-in process after 297 flights cancelled due to glitch",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZQSmJpc25YRVNJM2ZFb3ZkdHhSWUhPRlc5dWY1dFo3VlE0R25rQXR4TjE5VkU1Z09zcGN6X2ZWX19LdW9LWmFxV1hrYlFUQmhUUnBYbzdVQmQ0TjR5NVpieFpfcXZWSHN0NzdZdmg4cWc3Q0ktTGFBRVNKVEZDdWxKOXkxM2E5dnZkeVUxTWN5M3IyVy1LeG5Lb0NNUDFwSWYzUnNqRnlnWGRsbG8yZW9YMEg3QkHSAbwBQVVfeXFMUENuUmk4bVBidEZFR2YwS2hwS0pPa3B3dlhLdkhRdHktSDBQdzVobXYwSHpOdENfWlVwakx2NDFIbmVQdVRPVFgzNjlnSUgwQi1ZdzlGT3NNZVdWZlU3dlJySkdsVHh2ZUNCSHJpQlBlU1MzRDBzTWM3WUJ5cmY4MHhGWVpVdnRpTEhscTJpaERqdWxmQXJRWnVPd2tzSXF5ZFItS3BIb2pHUXZ2dUFPaUlHS1U3bU5IVVRjQUU?oc=5",
-     "date": "2026-12-13T22:37:45Z",
-     "desc": "",
-     "cat": "service",
      "outage": true
     }
    ]
@@ -925,55 +906,55 @@
    "cat": "service",
    "headlines": [
     {
-     "src": "KVUE",
-     "title": "Meta products report widespread outages",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVXBfejFxODhhMHgxSmowVGdDczh3cE1FaDhZNzJMMmphc3BwUTRPMGc0dW9seWpxT0V3Wm53UzU5RTItUnBPRE9SOWxOamVCV3VkNkJTREtxb0tIV0szVUdjSmpDMFpMUzNPNkhMbTZhamZ4S0dZQVA0VkZidDdiUnltLWxWV0tPYy1SbUU5Ry1IaWJkUnZmUkZsTlo?oc=5",
-     "date": "2026-12-14T17:41:17Z",
+     "src": "Yahoo Finance Singapore",
+     "title": "Facebook, Instagram and WhatsApp down: Meta confirms reason for huge outage that took its apps offline",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaEpjMGNJanlsUzl6ZWJLWnl6WEVtV3ZoVDRWTDlfQTZKNEZxLXZab0FtRTBtTmVwZ0w4UVlaaVQwSHhvZV9lR0thRExiYU1IVzl5ZnJRQUdYZnhfZGdkV2RhNDhnVkVjOWhGTmY4TE5hSGM3WEIzTGl2N0ZfTTd3cVdzdXNTOEUzUFZkallRbw?oc=5",
+     "date": "2026-12-14T14:38:02Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "The Detroit News",
-     "title": "User outages reported for Meta products worldwide",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbGgzdTNNblFISWJJTUFqZ0Zwb3JHSFN2N2lxYkFMVFlmbjFSRTFtY3gwNTZNbEo2UlBnUnhMc1l2cTZWY1VJX0dsbzhJTG56NWdseEJaVFl2UWlOdWFCaXUxTlcxbU5JQThkeEpXOGhpUFN4SDczeHpqV0lnalowZkgzdEtGN2xCNENfVXI2TDVNdHExQzJxdUZMdWFVQnhBdjRPV1FmUmF4YW5CcmJaTkg0Nnh5czlfOElWVUVwNzhmbEZwU051eXlLRGdCSUJfUGY2QjB6MHdZVEJuNVRIYlJReFQ?oc=5",
-     "date": "2026-12-14T14:56:12Z",
+     "src": "Geo News",
+     "title": "Meta outage today: Here's why Instagram, WhatsApp, Facebook down",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd0dEaHVkVUQzMDhXNHZXdkpmNkFDZG1ibzQxazFWUi16c2hWajI2T2l1MTQyM21jTjRmOTZZUFRHb0lnRjlOaVVEWHpaX2dyZWdtVzVsNTh0b1ozdG5ZRjFaUzM2b2wwY05BdVpxckc4QlE1cHJOc2ZMbGI2WjBya2tORGJXZ3MtdHpPa1dXaFlZT3JpaEZCeg?oc=5",
+     "date": "2026-12-14T13:32:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "KVIA",
-     "title": "WhatsApp, Instagram and other Meta products reporting widespread outages, says internet watchdog",
-     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQnZGQjZ3ZmUtSVhBTG1GWTR1LWVLbEM1bHBDa3AtemgyTGpEejFpQmVMdzRReTI0dU1pd290VG9iWHFJT092MHp1Z3RvVjItcjBKSndMUFhXTHVCNTlrQUFBVG5yOHdRYVV3NE5YR0JaX3VqQU5FQVltMkgzSXpva2M5eVlnSGduZU45THRidngzc3ZqNk1OSUxfYzBldmlLd1V2WkhQWmtqckdIVUFmX0F2c1U2NXI0WU5XQnlLRl92VGpHalJ0SklBTlR6Unl5bnF0ZjBkVEMwMDNkS1k1NDUyR1NPVUFIYzBRellrMktXNW5RMWtadm13d2JNT0E?oc=5",
-     "date": "2026-12-14T06:43:12Z",
-     "desc": "",
-     "cat": "internet",
-     "outage": true
-    },
-    {
-     "src": "news8000.com",
-     "title": "Instagram, WhatsApp and other Meta products report outages, says internet watchdog",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZW5RTkl4NFgxNTM0WlZueHJKVzF0TndqZ1FlS1JCSDA2VFhCdGZrT0lEbVhWY2I2SVprRU5PclZacy1xaUJkdnd0VGRYSXdLemkzbG9uN0tvOHQweFpOdXdXNkxNNl83UkZuelp5Nmd0d2ZtSWJSb2NEdWlKVXhPSmt0cWNyRW5HNS10THM2RC1NRDJxMkVSbDduSk1hYnFCb3p0TzRKTktFMHRjMEY0RkZFbFFodHF2dVdLUmxQYVdWRDRzV3dvUExsZkZwd2E1UUJnazZGcG5rVy02ZzVvMlJVVVo5eS1PdEpkdEhZdEJ4a0dfS25OSzJFNzQteERF?oc=5",
-     "date": "2026-12-14T06:33:18Z",
-     "desc": "",
-     "cat": "internet",
-     "outage": true
-    },
-    {
-     "src": "Business Standard",
-     "title": "Meta fixes WhatsApp Cloud API, Ads Manager issues after widespread outage",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWFF2Q1dGb2Y4SkNZRFMxdUFGVUlQcEZFd0JvUXh2OEl0RV8xckFINmlKbHA4c3VIREtpdXdMMmdKY2tPZ3B6LU1ZUzdXa2pRMU9oOGZrYkxoWnhYVXdRMU9kWkpYU2VLNHZGa1BLdU5ubmZCX2VmcUZuek95a2tsTHpFSkxnZ2tQZ3YzMEFWaXhHX3JZeFRtRUE2aHlvZ0JtVFdUemtuMGZsQk43OVRfdDVwRnVTR1gtMlNFWGVpby1TdThtNGZGNE95ZVh5X2dxU3EyWlAydkI4WmQ1M1V3MNIB5gFBVV95cUxPQk1DaGcyWWVXcHpUMzFab000VzdWRU9pRzJoaDluU1lOSFVoVi1qdUQ4UV94RTFCNVZ5M0tYOU05enhGZzJyVzI0czZ0QUxJbjNLTWNMVVRKa3l3NWpGelFXN2NRTlJCSWtOeWJwa3FxSkkzd0luT1hWQWpiUzB4dTB6VDJuZmZ2c1pURTh2UlhqdnpmZ1RZSXU2MnVVcWhQbHpkdjdtYnBEaENKUDljMHNTS1Nza1ZnTjFaVXRKZUw5M2dpM0t6LWhKM3lVVWZpNTJadFRiRWVTTDlINVNqSjVGNVp0Zw?oc=5",
-     "date": "2026-12-14T05:13:40Z",
+     "src": "AOL.com",
+     "title": "Are Instagram and Facebook Down Amid Microsoft Outage? Here's What We Know",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObTBwM29DSm16cTZ6YTJlVEthb2FvR1RmVnhLNURwZFBnSDJOZTczQ1lBWHlVZEQwNG5USHVHdDNrak5KWVZyUWJfQjdwODQ3dG85endwTkFtWlliMVBNaUR3N0JZT3VoRGpyOUM1eEJtQmVfNTYzMUVNT1JjeFRvN0I3UllqMjRBQmc?oc=5",
+     "date": "2026-12-14T06:01:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "Global News",
-     "title": "Meta says mass outage mostly resolved but some \u2018disruptions\u2019 still reported - National",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81NEEtUWQ2YlgyaGJuRVVzTDc1amZQSjZtOFpOdnptRVc2Skg2ZVk4TFpNQUJPRkRnd2wzemRXcmZyd2l1Qnh5cEFpaHFPdTdDc2RhQlN3eHJNSEpxRmJybXQ1RQ?oc=5",
-     "date": "2026-12-14T14:14:49Z",
+     "src": "Reuters",
+     "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
+     "date": "2026-12-14T13:28:49Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "NewsCord",
+     "title": "Meta Services Recover After Outage Disrupts Instagram, Facebook and WhatsApp; Cause Remains Unclear",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORWp5bDM0d3pKVGYyMkN2OURhZjFJc3FFd3ZBMm5aMnk4c2x6S3F0Vl9NUnhjQXM1RVNId1FPc3dDNlZKXzRuRFpGcklSSTMzTjVxYUhuMV9EWjVzSUtwakVZZXJNOFVCbFpTb0d2ZWhySXZjQm9KSDZOR2ZrU1V1MW1HZUExWDAwaGhpSWNEYXRKNExYRlhxaWFyZlNlMnRKMERrSHRhV3ZfOFNaUzJ4Nk5naEFnYjItbnNNQjRUenl3bWYzOVA1aHIzeXVaYW00T0VUQ1llUmF2eTV5YXRoYWxnTktySzJWVWc?oc=5",
+     "date": "2026-12-14T11:20:30Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "NBC News",
+     "title": "Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVm8xeVN4a0ZUN3o1RVprOGlJb1hRT0JPMk9IT2tQdmRsQTh4Y1pNUlVDNGczRFI1V2JkWDlMMjVtWDhTTWFmejNGRk1DTDVVQ19JczdOUk5SRkpGTXFGbUtBYUgyTHdrVWFHd3o0eFVXeTl2Tm56SUVrMERhVVFLeEtlV09IZGVfOXMza0hILVNsaGlQTXhqRk1OQQ?oc=5",
+     "date": "2026-12-14T08:51:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -1087,6 +1068,75 @@
    "cat": "service",
    "headlines": [
     {
+     "src": "6abc Philadelphia",
+     "title": "Hospital-wide network outage at Children's Hospital of Philadelphia resolved, officials say",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM1FaMmExOWk3d052al9UbEZWaHJlUUlta3BtQjVocDZfc0FwZ0pNSklhdGFqaUhFWVlTeWZGLXdjRmttN0ZmbDlBLV9WTnNyYXZkWTlMWWJ5ZjkyVHF3MUt5SGxyT3VsV0RqY05BV1RuTVFNekVxOGxIUzF0SXg1TUF4XzRLbFN0dVc00gGQAUFVX3lxTE42VlgwX0ZFNDRRQm92OE9tTGhQdWNKQlhkSlJiYVRxR2w0Y05OTFcwdlVlQmZhS3gyVGxxVmlOODdzb1VpUHRfNEJVQlRxNGhWcjlQN1FFYXlLczNCbUxVOG5qSVN2Z0pway1JUnRROV9pR2kxUlRpSkc3bW5jeWJnMFo0ZzRoVlRacFYwWG1PZA?oc=5",
+     "date": "2026-12-14T18:18:50Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "CBS News",
+     "title": "Children's Hospital of Philadelphia says it's dealing with major network outage",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNandQQzJaY0lCcHR6RTJLMGhTQkpKVWMtTjVycVFHYzgzbm4ybGdrV0JsWEJzVnFOVmJObmFKX2xGUkxveldLQnN4bXlGMkl1aE9DZzhEX2pWbkNtTUJWR3NJaFViNzBZSEdkVHJnZE5WQURJN0g1a3hwSVRhWk9mMlNBckNrZDdfbmxlVXo4QnFwanl1bEVHa21nNlRsODF4THkwX1VBOFdzbXRKelpvMGFNaldJMjFMUC1tUkpR?oc=5",
+     "date": "2026-12-14T17:22:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "6abc Philadelphia",
+     "title": "CHOP experiencing hospital-wide network outage | What we know",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NR24zejUxUGRpVFZsRENxRWVRUzFwOVl3bHlkS0xIOWFwX0JlX1g4U192dmF1a3dmMFZNYzZNMHRoYU00SEpiMlU4ZGc?oc=5",
+     "date": "2026-12-14T15:46:03Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "6abc Philadelphia",
+     "title": "CHOP experiencing hospital-wide network outage",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LN0tFMTlwazdham9ZVjZEaWdWSlIzRVZ6SU5wOWp5NWlpcWZkX21lU1o0UTI2cVo1d1VwNi1uSHRhMkl2RUVKVFBaMDI?oc=5",
+     "date": "2026-12-14T15:25:26Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "CBS News",
+     "title": "Network outage resolved after disrupting phones, systems at Children's Hospital of Philadelphia",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGNVa3Q5ODBzcnJRUTcwSzJwbjVjQWxmS05Ic1hpUFNHQU5zNEY1aWEtYU92ZWNWVlJ4SkoxYTJDSjhiTUc0R3FSZkU1MzQ1Rlh0WDEtRTd5UEh2MGFCUFRuLVFaOVVXOUVULUp3ZTJZMVhkT25UTHRjMUFKWnlCUDk2ZDJKZHVvYTlHTF9pak4wcGd0THZvV3c5STdxM3BSV1BTeEFPdmQ?oc=5",
+     "date": "2026-12-14T13:06:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "NBC10 Philadelphia",
+     "title": "CHOP communication systems down due to hospital-wide outage",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmR3SERRTHh4MjJVQ0czVEhFeTRQSDBjenlSV0szTWJQY0tFSDU4MF91NEczdjVMUWZnZDFGN0J5cjRreXZSWmFSbWhFMDdTV3JkMjdsNVlxWC1FSVpReXVick5CdnJKZzFkOVlxZy1kRk5Za2hzejZzVC02WklweGFQS0N0Yl9sZVdBSEdXQ3lyN0pWdHRZUFJJZXpidnpScXVDckwtbW5UT0xJU0poatIBuAFBVV95cUxOd0U4VWt2Wm4yMXhockZCaE0wRmJRSXF3TlVaT1FHZHZQYXZ2MjVIVU1CQmxqSXhId014dW9wTGxYdnY5NmxHNGkxaWlCY0ZYVFJ0eTBKd0wzTmlMa3dyS3JvX3hlRnBBMkx1bFRHMS04REotb1hhNnFuM0VMeF9PeVROSF9CYzNzc1FXOFRuR1EyU2R6X2dNUUV4LUQ2SkNRam9mZng5RTlza0JSYkQ2X2FUZU1ZaGJt?oc=5",
+     "date": "2026-12-14T12:45:02Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 4,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "KETV",
+     "title": "'Prolonged system outage' impacting City of Omaha, Douglas County",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91VUo1TnFCWGxTcXJaNlhDdVprSVFMLUpPazc4SVN4R1ZjbmtTaTNfdGVfLTJ4dV9HWktuQ2dZeHRVX2VvUWlCMHZhbHBzdXcyb29PMkJlQWpPSjNGVGFRdUt6aWFOLWlSM3JQMVdTT1dzeHdfcDkyY1ZHUHc?oc=5",
+     "date": "2026-12-14T18:09:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
      "src": "thereader.com",
      "title": "Omaha and Douglas County hit with computer system outage",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHR5bktDemNFdDVlSTVmRnMwZTdsTVFXd01wS3lzQjZnTHd2M2RuTkRZVkVxWjZiZkpZejhwVG8teUV0UTdiSnlGWWhJVGZHckttNEhfUE9ORl9oZDA2LXVrZmFuNDFoa1RKbnhMUkNmaGljeTVVenZTczBZbjB3ek1SQmktYUpxYno3TWlFVXoyLXBk?oc=5",
@@ -1112,96 +1162,102 @@
      "desc": "",
      "cat": "service",
      "outage": true
-    },
-    {
-     "src": "KETV",
-     "title": "'Prolonged system outage' impacting City of Omaha, Douglas County",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91VUo1TnFCWGxTcXJaNlhDdVprSVFMLUpPazc4SVN4R1ZjbmtTaTNfdGVfLTJ4dV9HWktuQ2dZeHRVX2VvUWlCMHZhbHBzdXcyb29PMkJlQWpPSjNGVGFRdUt6aWFOLWlSM3JQMVdTT1dzeHdfcDkyY1ZHUHc?oc=5",
-     "date": "2026-12-14T14:34:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
     }
    ]
   },
   {
-   "pubs": 4,
-   "cat": "service",
+   "pubs": 3,
+   "cat": "cyber",
    "headlines": [
     {
-     "src": "indica News",
-     "title": "Meta Platforms Hit By Glitches As Users Report WhatsApp, Instagram Outages",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeEE0VHZqQUlQTl9zRkxETHBmLW9mSklhRGJQZ09SbEdSNkxzZkk3eUlSRWFETXlEM0pfVVRuNVJPdjJiYTkzMkxKQURVQUd2dFZVS1pQMVVxbjNhMC1oMm1Jd2lQVWs0bzVBTjliaGxiNURwNW5ORDhjZTRMblp5V0c3SE5XMGhxdVNTUW9DNm5HQWV3QUpCbHN0VG1qQQ?oc=5",
-     "date": "2026-12-14T13:27:31Z",
+     "src": "CBC",
+     "title": "U.K. 'almost certain' Russia behind energy cyberattack, Burnham says",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTzVJWWthMTVjQjNXSmdFMmc2MVFxNF9BSEtiQ01iem9pRVNVVDZhZFkzanBtV0RKdXpsamRMZzdMaFhZeWhtMGR3MmNLX0kxLW1jMkprYVFzcVlZa3lFbFpndE8tSlZLSXVsSTNQbXB3NVJiRlllYVdyaXpjWVJ0UlVaOA?oc=5",
+     "date": "2026-12-14T18:33:45Z",
      "desc": "",
-     "cat": "service",
+     "cat": "cyber",
      "outage": true
     },
     {
-     "src": "The Times of Israel",
-     "title": "Outages hit Instagram, WhatsApp, other Meta platforms; service restored",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOekptaWFxWEJ6M0cxbHhvZk5BdUpuYnZRM2ZIcDBkT0tjZG5ac3FndnZWMnhaVThFb0pYQ2NXUWZFZlptak01S3BEb1JES0VleXpjZHIta3pybHhhdDRldUl3M3hTMW9iOXpwUkNmR19iekt2dkxWMmtaYUx3c1M2Ymw0SWNVWGYtX2hvSmRPbDJ0a3I0ZGp0b2Zyc25Oak5z0gGmAUFVX3lxTFB0UXNCTmdPT0pSd25zLUJyWnlRc3JLQ2kxTXB1SmtoZUxOYzRZU1FGWUdJQm9ZZXBYbDM3SlF3RjIwWGFGSlluUnhBZ3VueE9OdGxKcFJXUDNTdW5zZnI4SzNrVmRTTXdURnlobTNPZkd1OG9ZY2hpTEtCMW1jOERydFFvRi1DTGZLb2VtSjh3enZNYUZuNEVHaUtjUlB6X1AzYUN2cXc?oc=5",
-     "date": "2026-12-14T10:40:39Z",
+     "src": "Reuters",
+     "title": "UK 'almost certain' Russia behind energy cyberattack in June, Burnham says",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hBSjVGSHFhRVhjWHkwR3F6NHZRNGw5Ui1WY2xyVTRCOFlfVVozUW9vRUlWbllOMEdDNFJ2Sl9BQlJDa01DcllXZFFia2FlT1VHWi1yZkZJMzhacWpfNVU3TGFzQWdid1J3VEpYTWFMcGN1NVQwZ1JjTnY5T3Vhd0xWRW5waWxWNU5tRU1oM2wwS1pvUG1zNlJmYVdySms2dGd6UEFhREdsaU1p?oc=5",
+     "date": "2026-12-14T10:25:44Z",
      "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "voz.us",
-     "title": "Instagram, WhatsApp and other Meta platforms are experiencing outages worldwide",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV2JFZGI0eXl6Wmt0UGE1WjNvc3pScVhWNUJLZER2anA2bWpNU2kzYzBkNjZmYTJPbUhUa2R5SDlaV2xLNnZjV2kwMU5ucm9QM2RvOVpNZ01CVWxSQ3dKVmpKbU8xOGlKcGVOU3lUU1U2eFdZdmVNWXVXRFR3bEE4MTRpRUdXa2tWOHRwTDB4U3FxUzJOQlZRQ0k5dldCcVZEZW1rcVozeE10Y2Znb3g0OW9nRjE4eUIxak1wcjd2OA?oc=5",
-     "date": "2026-12-14T10:24:20Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "France 24",
-     "title": "Thousands of users report disruptions to Instagram, WhatsApp and other Meta platforms",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN1FsUWRKS3RFTlZZR094MWhsV3MwTTJfb3FoRHdUZElCRFBqcXc0OGxVdTZfVGRYRHdZZlp0VzgzaDlhWVB4Si1MTGxZZkRrZndJVVBKQWJEcU1xSUhiMDc3Q19HTjVsMGFhOU81Y2ZfZ25CM2hBNFJzWGhYVVltQmxONC1WaXZySEdScXdQUTZBSi16OTJrMk44NDN6SnluWS1CUmpvMmQ1V3l0QWJxQTk0MkNSbVFhcnJQNTV0eEljY2JCMU5NbHZB?oc=5",
-     "date": "2026-12-14T09:12:54Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 4,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "Moneycontrol.com",
-     "title": "Meta's mega outage hits millions of users in India and US, Azure also down: Is there a common link...",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNekMtbVhmUHl1dVpoZVdKbnpsRV94Z3hHMm0wdm5aUXpVOEl6Rm5zYnNFQUxBZFhPd3RtclNjSFFKcjZDeUlqTEM3NnZJclNBYWtwbWU4UHRlR2lTRmM4RmN0YTJ5S25tbFZTc25EcGpCYTVMeVkyaFBLclg3MmtpWmpyWGhiaDNHaml6c1Q1Y1R4SnNuRHFudFBzZmtrYThQUjA4amdkdW9TX083ZGVtUEk3WXdRcmlFeG5Ha3ZqbVpwRUVaTklERnI0YWd4NElheDU2eVJ5aTNOS1JBNjl2V2dVN0dOd1VxOUJVZ2otSTd2bU1YUFpBM2tzb3EzZ9IBgwJBVV95cUxON3ZuVTcyX09uMWlZcGdGLU5GRHRRLUN0LXU2c0tGeFg2Yy1Ud1poNFJyb3pQZm8xQTdJaGs1Z1g3Y3dZUEhGRkgtR0lSR3VYNDVwM1ROc2g0bENzd1l6aWRQX0pfekpFYndMY003OHNuRDRESXBoSWN2MllJOENMb0E2NTZWSlZDZ2JXZnNOa0VPcEc3ZFJ3bTBhei05SWx6RzZnUXlOempWU2IycnpCVHZjQlFocGplcTVmd2hqUjhVblBiRDlEOE1EX2E4QmZGbTdHeTJJTU9ycV9VcFhxc0hGX294OGRsMFVaeDJIZVBiUU5KSFdxUXdzV2NhcXBqc0JF?oc=5",
-     "date": "2026-12-14T08:45:15Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "BBC",
-     "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wemdBeGx0NDYtN3FOZWUzUThpRGFQc2F4UWxJZ2NyWjVOZWJfTnpLZktXb29wZ0VqdlViaEp5ZHlpLTNyVVFRYUJad1JGX3Vwa2NfMng4dmEycU0?oc=5",
-     "date": "2026-12-14T07:54:07Z",
-     "desc": "",
-     "cat": "service",
+     "cat": "cyber",
      "outage": true
     },
     {
      "src": "CNBC",
-     "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWpYSkVlNDVNT2EwamhHUlJQLVllcWR0dEREdlZIMU43VjdTRzVWUURPMURNTnY5V1BSU09NUUVWU3NvbXBjT3JpdDFXVTh0VWJXODhUSGNtMlMxWS1zeDBqbkVKUmdwaGw3c1ktckNfN2FYdEM0dlV1MVRSR2FUTGRScGNiXzdGdHNFcNIBkgFBVV95cUxOakRvZDRzeGtaM1BfOVJsNnZObl9vS2NLVjhFTGM0SFlyWHZnS1pYaEdZYmdqYkRHV1g0QjUzWGpQYUJZd1F6dWZNMlppX1ZBNEYxY0JPOVpPcVdXZG1BSUFsLVBpQmxsOXNoOHFvWnVncC10UEhVTXJTT0hnZ2JIMFA0YU9Kc0RmZXo1X1VNVnpXQQ?oc=5",
-     "date": "2026-12-14T03:17:00Z",
+     "title": "UK says Russia \u2018almost certainly\u2019 behind energy cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KTGE1MkNZMzczeFBKdGJ5dEhpRUFSWDBQOW1VWXZQSnJIdERqVDVJRTIyRWxVOEJVcGU1dmQ0SDVQUk1UUnJkdWNWMU5rNjF5TmJlQmhTTFI1Z3FsdUIxU2UtUmRvdlNPQ1dOOVVSclNuVHPSAXhBVV95cUxOZERkZ0ZsNVFFeFRpSWhvT0tUZ0RaVmQ0U0lQSjF1TVpEWGJ3WFRoVFJjZ0oya01BZndlNUlpb2VXRHRDZXdLOUM4VVVOZ1Y4ckR4S1J2WEdscXBXTDN3enJGTmlVa0VKNDlHYkFhbFRGajUwcjFtdE8?oc=5",
+     "date": "2026-12-14T08:21:32Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 3,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "Gulf News",
+     "title": "Microsoft 365 outage follows Azure disruption: Teams, Outlook, and OneDrive affected",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzBlVUFZQzVERVRXMnIwOF9uN1hLd2twcE8tZ2RRelJjZi1HZVA0R29HNklUSDJtM3JDOWNkX25xVWpyRVNjajk5Ukcyb3ZVRm1hU0Y3ak4zWUEteW9TMGFVc24zSUhmbm9QNlZKdmt4ZmpSLW95WEJzcV9xNk1oVWxubDhpQXJJbjRQWFhUWklZWnh4SE0xemo5b3p0UmJ1MERRWE9xR21nMlJZZU5SeThCRFZYc2dF0gHIAUFVX3lxTE9JcGpwOTFFd0hlRGhRMmdxT0gyWm9BQkVfdVE2ekRzX3pWZlpzODJnVTI4YXN0WEktaTJLMU10OHd3SWdyLTZNWENiT2hDV2ZHN2lPYlYyelZwVnBWTlVzbHl1eURTNzh4SG84QnB3ZTNaZWUyVUJCSHdGZHZSSkkxa0RkYUllVFZsTWs0N2dFZ1NMeHpSeWFTSHBIZVdNLWw4Q0lQNTBKNmxRaEtCWU9wQ0puYWpHeGJtV25FSHQ1WXd2bGJNMUN1?oc=5",
+     "date": "2026-12-14T16:55:41Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "The Tech Portal",
-     "title": "Microsoft outage forces IndiGo, India\u2019s largest airline, to cancel some flights",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTm5PVUtUTkNhc1VTYkRBVTJXRGs4ZUdHRWR5OS1CR01LeHFrdW5mVGxMaDZhbndNdUZ0Nm5WbGE5SUo4VEM5Z0VWZXVLVGZJTDJYaE5EeC1nTVlyeEtMejdLVTNDM2ZMNmw3M3RKcVB3V2VHMjFsS1E3RzBZdF9kMWYzMEc5ZGhkMlhqZzRVcGhUQlZmU0pJdkRxZmdWSWxtRVJpU2ZoWDZDT0ZIQnpkT1prdE0?oc=5",
-     "date": "2026-12-14T01:23:51Z",
+     "src": "Moneycontrol.com",
+     "title": "Microsoft down again: Outlook and Microsoft 365 users report second disruption in 24 hours",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNUxMa2kyLTJkX0tFZEdMNmtIa1pMdUdnZzlacVNFc1dZcDFvdlQ5OVpMZndMSHBFWnlNY0YySGRiQm52OG1HaWU3X2RMWE0wUERnaXJ2VlVGSjVia0Y0bzhVT2ZtQWhNVG9iWHlTbE1LS19qWDhnSXgwU09uX1NTaUZ6Ql9LUGhwVkdWZmhlME1mdGpuSEJlbDAycDlVaWdSWm5TU2YzR0ZvT1NvelRLZF9hMDJxSXZvaEZ0Z3g2WjMxS0ZIZ1dCTWVnVHJySTlLX1hIZ2E2RTZ1UHphc3B2OHZsOU1pTjU1ODZBcURxSdIB9AFBVV95cUxOTXUwRnhtRGlLRjUyNmhZSnRmTW1CX20xa3VHOFNPOS05NV82QWpNSXRuOV96b1dHVmJ6WXNtNkx4UlVtZ2YtLUZtTURpLVB1c1c0Uk1vM3plSHVGN2JUa2xucUJzSFkzelo2WEFEOHdlMkZEQUlELUFDZlNnakxOVzctRmI3Q0djNmlFWDFKRTNkUGJBYTZhZFg3UWhuLUYwMFVKQmhydEs0VTNOckdYOW9BWWk1cGtXTTRXSWxkS0lua0RBeFpkNFpqeFdsTURYVzI4T0RjVWdkMUdSdWlqUEVMQkpXRkNQazlYaFRQX0ZBU21G?oc=5",
+     "date": "2026-12-14T16:34:45Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Men's Journal",
+     "title": "Is Microsoft Down? Outlook, Teams and Excel Users Report Problems as Microsoft Confirms Outage",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDdBOUVpMTZFc3FJRXJXd2VMbEoyNkd0WFM4c0xYaUhCeUI2eFREUGFDajE0OUtYZ0xKa0JEeHBDTkxiQXpiWDlCOGRqd2JSa1dTemF0ZXk4Umd6UTNhakw1aGR6WTFfdF9FNE1raThPR1pvNVNRSjAyaUlhVkMxeU15SEFkQQ?oc=5",
+     "date": "2026-12-14T15:19:34Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 3,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "LehighValleyLive.com",
+     "title": "Major tech outages disrupt flights, messaging and social media around the world",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUDFyNld2OEtPRFk0U1pLMDF6SDJBdE1jMjlRWWcwd0xIMUVvVkZQYXo0bndaNzJtNHR1S0NhemFHU3JGT3lXN2lpT05Sa0FWM3FmOV8wdnJ3di1DdHZVQ1Z1RkpoQjZOQlVmQ1E4YXpJTncwX3BfS0xBajkwQlp2c09fN2FpZzh2NUgtVzQ2YXVsTFE5NUo5dUltaEpJR3RxcFlSLVdQeUxBSkpQU0xiOGYwb05DOXQxY1JuME1pWFBERzRj?oc=5",
+     "date": "2026-12-14T16:33:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "The Globe and Mail",
+     "title": "Outage Disrupts Meta Platforms\u2019 Social Media Platforms",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbGg0Q0pzQURWRm5DdjBTNlV6U3NmbFhoWWF5SXdjNmY2ZGFNdXpYNGFhSGx1SzNXMFRLZWJLT0tRbWxxTVFfTklrbjkzaE44SFAyX1FJbGtIYTAzaFQ2bGhLM05hSzNwaWJBdkhfSDdoeWhhdFR4RG8tOWYtSjhLUy1NaS1fUVJKRkhYZE91THl6djJWd2hFY1UyYmllX1M3aWp2OUlLdnJ6Mkt3UjZOVW1SNXluQUJjLWpVNmI1NlhxMnpqM0ZGLUV4RF9uRDhyVUxzeA?oc=5",
+     "date": "2026-12-14T13:56:14Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "The Economic Times",
+     "title": "Is Facebook down? Social media users across the US, Canada, and Australia witness outage; here\u2019s what we k",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdjNUak1PLWVWdThvM2RiMHhBWnRmeDBVYVJuUmJFSWMxZVJnQzJocHhXOE9EbHBLSEJILThXOS1IR1RJNVZoM1VFTGx4cElNUHppU2xNVmZOb01WaUQzMW4tWVhxMEJqeElHN3RtNmdVNTBLWFdDdU9NV2xkV3Fmemk0QTdHMjB2S0FNZFBHOTlOdVR6RjFPS1ZuYUU5dTV1d084ZTZLbTRxd1g4OU5sNENWbWZCdDRXMEMxM05ScF8yMmxxSVc1dFg3OHo0VkVkLTB2NzlRVXRqZzEzQWRHQ2VoODdKc2NDOFFZRWhJNk45cGhLdWhnRU9CcDZkTjBSUVpKc9IBigJBVV95cUxOMVVZWWxrSnBiZ3doQUxKWW1HY3Z3cXB4Ni1TMDVYQ2ZodnJtNi02Y0Qya0c3VUJiNGZ1Yl9SaXlxM1Fpb1FMVE1yeExzaWNDeTFFdXR1UDlBeFlJTlJIR0xORWxpTkNDQWdxbGxXZllsZmFBeDNIcDllZHBEbWZQemI4THF3MWhQaHlyN0dCcVNWSl9fTEk3Zm5kMi0tbUZ2QmJDbFFkczdpcFN1YzZkRFB4NzRMWF92Q19ELW9WcG43ZnlOdHB6N2tqSUQwNllNWnc2bjJjZmFqM1NTXzI0eDNMOGhiMmptS3dQdnlVWWVZTHE4eXJTckZGeDVtVGRXX0tIb1ZSNDBsUQ?oc=5",
+     "date": "2026-12-14T05:47:35Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -1246,46 +1302,28 @@
    "cat": "service",
    "headlines": [
     {
-     "src": "6abc Philadelphia",
-     "title": "CHOP experiencing hospital-wide network outage | What we know",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NR24zejUxUGRpVFZsRENxRWVRUzFwOVl3bHlkS0xIOWFwX0JlX1g4U192dmF1a3dmMFZNYzZNMHRoYU00SEpiMlU4ZGc?oc=5",
-     "date": "2026-12-14T15:46:03Z",
+     "src": "The American Bazaar",
+     "title": "Microsoft outage disrupts IndiGo flights, affecting more than 51,000 passengers",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2xieFBCSWFaY2NfQkJRa195Z2dOQmc3UzFscXVQcWUtNWVQeTBMV19icGhJY21pMk1BOEQzNnY1eTRBWEZVU01uRUp0TEVQakZzbldMNGQ4NkVOeEpxRGZmWGQ1UGNpR25wRFBFOEs2WXBNTWpVTUdzS0R5MThoc1l4WWREaFlhenB0UThHNzd1Y1hMZEo0?oc=5",
+     "date": "2026-12-14T16:25:58Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "6abc Philadelphia",
-     "title": "CHOP experiencing hospital-wide network outage",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LN0tFMTlwazdham9ZVjZEaWdWSlIzRVZ6SU5wOWp5NWlpcWZkX21lU1o0UTI2cVo1d1VwNi1uSHRhMkl2RUVKVFBaMDI?oc=5",
-     "date": "2026-12-14T15:25:26Z",
+     "src": "Quartz",
+     "title": "Microsoft Azure outage cancels hundreds of IndiGo flights, Meta apps hit by separate outage",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15dFFyY1ZyR1dZV2Q4b3NIZ09mU054RVZlMTM5RTRuUXJpeXoyNzZmV2o3Qzh6REJKbVNCQ0ZDazNrbGk1V3NFTG0wVHRlQ2hFc0o2cnA0bVV4ZHNrbWdWUXNwN3hKRnk1WE9IUW9URUxibjJyNzFwdg?oc=5",
+     "date": "2026-12-14T12:26:55Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "NBC10 Philadelphia",
-     "title": "CHOP communication systems down due to hospital-wide outage",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmR3SERRTHh4MjJVQ0czVEhFeTRQSDBjenlSV0szTWJQY0tFSDU4MF91NEczdjVMUWZnZDFGN0J5cjRreXZSWmFSbWhFMDdTV3JkMjdsNVlxWC1FSVpReXVick5CdnJKZzFkOVlxZy1kRk5Za2hzejZzVC02WklweGFQS0N0Yl9sZVdBSEdXQ3lyN0pWdHRZUFJJZXpidnpScXVDckwtbW5UT0xJU0poatIBuAFBVV95cUxOd0U4VWt2Wm4yMXhockZCaE0wRmJRSXF3TlVaT1FHZHZQYXZ2MjVIVU1CQmxqSXhId014dW9wTGxYdnY5NmxHNGkxaWlCY0ZYVFJ0eTBKd0wzTmlMa3dyS3JvX3hlRnBBMkx1bFRHMS04REotb1hhNnFuM0VMeF9PeVROSF9CYzNzc1FXOFRuR1EyU2R6X2dNUUV4LUQ2SkNRam9mZng5RTlza0JSYkQ2X2FUZU1ZaGJt?oc=5",
-     "date": "2026-12-14T12:45:02Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "PHL17.com",
-     "title": "CHOP experiencing hospital-wide network outage; patient care may be delayed",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMUhESHdQT3JzSzRSekNFSnpxbDA4djd6M3NVVDYtTEg5SnEzMlY1b1FybWNWQUpuX3cxR3JVeUpnaDhQRklRNkVjOEozMHlmZDZ5Qlc4b2dWa3dmTDVqdDJCelUzNEgtekl2SFhRdF9TRmlHZ3d6WXZ4R1B0MDNhd3Zhc3kxUHVxeHdZdU1qZlhwREpibGhLeUdiQkJTMzBWREdIRzNHOA?oc=5",
-     "date": "2026-12-14T12:38:50Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "6abc Philadelphia",
-     "title": "Hospital-wide network outage at Children's Hospital of Philadelphia",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM1FaMmExOWk3d052al9UbEZWaHJlUUlta3BtQjVocDZfc0FwZ0pNSklhdGFqaUhFWVlTeWZGLXdjRmttN0ZmbDlBLV9WTnNyYXZkWTlMWWJ5ZjkyVHF3MUt5SGxyT3VsV0RqY05BV1RuTVFNekVxOGxIUzF0SXg1TUF4XzRLbFN0dVc00gGQAUFVX3lxTE42VlgwX0ZFNDRRQm92OE9tTGhQdWNKQlhkSlJiYVRxR2w0Y05OTFcwdlVlQmZhS3gyVGxxVmlOODdzb1VpUHRfNEJVQlRxNGhWcjlQN1FFYXlLczNCbUxVOG5qSVN2Z0pway1JUnRROV9pR2kxUlRpSkc3bW5jeWJnMFo0ZzRoVlRacFYwWG1PZA?oc=5",
-     "date": "2026-12-14T12:25:49Z",
+     "src": "The Tech Portal",
+     "title": "Microsoft outage forces IndiGo, India\u2019s largest airline, to cancel some flights",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTm5PVUtUTkNhc1VTYkRBVTJXRGs4ZUdHRWR5OS1CR01LeHFrdW5mVGxMaDZhbndNdUZ0Nm5WbGE5SUo4VEM5Z0VWZXVLVGZJTDJYaE5EeC1nTVlyeEtMejdLVTNDM2ZMNmw3M3RKcVB3V2VHMjFsS1E3RzBZdF9kMWYzMEc5ZGhkMlhqZzRVcGhUQlZmU0pJdkRxZmdWSWxtRVJpU2ZoWDZDT0ZIQnpkT1prdE0?oc=5",
+     "date": "2026-12-14T01:23:51Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -1375,54 +1413,6 @@
   },
   {
    "pubs": 2,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "Gulf News",
-     "title": "Microsoft 365 outage follows Azure disruption: Teams, Outlook, and OneDrive affected",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzBlVUFZQzVERVRXMnIwOF9uN1hLd2twcE8tZ2RRelJjZi1HZVA0R29HNklUSDJtM3JDOWNkX25xVWpyRVNjajk5Ukcyb3ZVRm1hU0Y3ak4zWUEteW9TMGFVc24zSUhmbm9QNlZKdmt4ZmpSLW95WEJzcV9xNk1oVWxubDhpQXJJbjRQWFhUWklZWnh4SE0xemo5b3p0UmJ1MERRWE9xR21nMlJZZU5SeThCRFZYc2dF0gHIAUFVX3lxTE9JcGpwOTFFd0hlRGhRMmdxT0gyWm9BQkVfdVE2ekRzX3pWZlpzODJnVTI4YXN0WEktaTJLMU10OHd3SWdyLTZNWENiT2hDV2ZHN2lPYlYyelZwVnBWTlVzbHl1eURTNzh4SG84QnB3ZTNaZWUyVUJCSHdGZHZSSkkxa0RkYUllVFZsTWs0N2dFZ1NMeHpSeWFTSHBIZVdNLWw4Q0lQNTBKNmxRaEtCWU9wQ0puYWpHeGJtV25FSHQ1WXd2bGJNMUN1?oc=5",
-     "date": "2026-12-14T16:55:41Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "Men's Journal",
-     "title": "Is Microsoft Down? Outlook, Teams and Excel Users Report Problems as Microsoft Confirms Outage",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDdBOUVpMTZFc3FJRXJXd2VMbEoyNkd0WFM4c0xYaUhCeUI2eFREUGFDajE0OUtYZ0xKa0JEeHBDTkxiQXpiWDlCOGRqd2JSa1dTemF0ZXk4Umd6UTNhakw1aGR6WTFfdF9FNE1raThPR1pvNVNRSjAyaUlhVkMxeU15SEFkQQ?oc=5",
-     "date": "2026-12-14T15:19:34Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "LehighValleyLive.com",
-     "title": "Major tech outages disrupt flights, messaging and social media around the world",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUDFyNld2OEtPRFk0U1pLMDF6SDJBdE1jMjlRWWcwd0xIMUVvVkZQYXo0bndaNzJtNHR1S0NhemFHU3JGT3lXN2lpT05Sa0FWM3FmOV8wdnJ3di1DdHZVQ1Z1RkpoQjZOQlVmQ1E4YXpJTncwX3BfS0xBajkwQlp2c09fN2FpZzh2NUgtVzQ2YXVsTFE5NUo5dUltaEpJR3RxcFlSLVdQeUxBSkpQU0xiOGYwb05DOXQxY1JuME1pWFBERzRj?oc=5",
-     "date": "2026-12-14T16:33:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "The Globe and Mail",
-     "title": "Outage Disrupts Meta Platforms\u2019 Social Media Platforms",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbGg0Q0pzQURWRm5DdjBTNlV6U3NmbFhoWWF5SXdjNmY2ZGFNdXpYNGFhSGx1SzNXMFRLZWJLT0tRbWxxTVFfTklrbjkzaE44SFAyX1FJbGtIYTAzaFQ2bGhLM05hSzNwaWJBdkhfSDdoeWhhdFR4RG8tOWYtSjhLUy1NaS1fUVJKRkhYZE91THl6djJWd2hFY1UyYmllX1M3aWp2OUlLdnJ6Mkt3UjZOVW1SNXluQUJjLWpVNmI1NlhxMnpqM0ZGLUV4RF9uRDhyVUxzeA?oc=5",
-     "date": "2026-12-14T13:56:14Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
    "cat": "power",
    "headlines": [
     {
@@ -1439,30 +1429,6 @@
      "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12U0hBYmRIcUlyakc5ZEtiU3VwRFlVd05KTUtvSk9fLUNEYmgwLTF6VEtXdXhVSk5NTkVra09vaU9sbkN0ZW8xRTRqMUEzQlNzaTg5c1FLaW5QelZ4UURqY0doRjN4OVFGRWfSAW9BVV95cUxPUkRHUW9WV2IyVWsybU5iRFJ6V3pfNEtCa0xENTQ4NUsxLTJoY2RfTXFZNWdyLTFHSC1kQVE4a0JWcUpCU0Z5eDYyMzNmMGgtRzRzRmdGdHVUb25uRVl6bVViV2xta0pQUU1naWt6anc?oc=5",
      "date": "2026-12-14T16:02:55Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "qz.com",
-     "title": "Downdetector's Instagram outage counts differ by country and app",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5QWVwSVM1NzJSZk9SQkdyYWVHQVllb2pDaWZ2UUhmMkIwRV8wODZUMFlpMzh1Tmd6bGVCVkRwVnN4eXcxT05tc1pxRFNKazdra1VZcnI3STZ5Y25SS0phVF8ycnZsQQ?oc=5",
-     "date": "2026-12-14T16:12:20Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "Nacionale",
-     "title": "Is Downdetector legit? How it tracked the Meta outage, and what its numbers can't tell you",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ2dHY1hOeUM1R2wxMmVJaXRGZ1F3bkRKQS1nSkJXcmE2a2RoUWt2MmlyeWpBWlRzSVJsOHAwRlFKNmYxU0R0Rk5lMUtEc0trT3U1NHY5M2hwR1Znb0ZuZHFvZVJQWi13Zi1lWnZkY2pyMkZEVUp4U1N0bllRa3dienRWZXF5Z00xemt2c1lwX2lRcmgtVmpSZTdnX2h2Rl9VelRDUEJB?oc=5",
-     "date": "2026-12-14T15:13:44Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -1522,54 +1488,6 @@
    "cat": "power",
    "headlines": [
     {
-     "src": "WMBF",
-     "title": "More than 3,000 customers without power in Horry County as storms move through",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVVzSlZEVXktTmdkZlVmZ2RZeldhdWIxWmdTRkluZTVrcmhKekpyVDhvc0tQUlQxcnk3LUkxWW1RT05RVXdiNDZwcnJWeFVqeTlzMmtNMEFSbFhDRHFwWFRUd254WXRmdkYtdWxSMmREYmpLc09kc1N1bjJGd1VkS1NiaW1WRWo2RjN1UHBCaTk4SElRZkVGREllUEtGQW5sb3dZMDh4Z0tSbmFRWU53?oc=5",
-     "date": "2026-12-14T14:06:00Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "Electric Choice",
-     "title": "Harris County Power Outages \u2014 3,101 Without Power",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81cTB6eWxuSmhWX3JtSG93c3Y4V3prUWgzbnNqMTZLLTVGaklEQ2RnSWh1dmdkOGpaUVI4Qk5jUkM5YmM5dEZqbF9LQmlNc1dOMkVOZUVKdnJ2WXljUlBOcHI1N0s1WUtjN3U0?oc=5",
-     "date": "2026-12-14T11:00:01Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "Inquirer.com",
-     "title": "Overnight network outage at CHOP disrupts digital systems and phone lines",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSENBTzVxQjhTbC0tWWZMcllERGtNdVdmTU1lRUFzTlBpUENfTmdHR0I0YmZFeUctZ041SHNjb1o4WGlhRVd0UVliaVNfVXBoUV9aRHUydktBeFhidE1fMmo1aTRDOUV4cjJFUFpVQlJteEw5MGVUQmF1aTg3N3VsbUpEUEZJV21BbkN6Rk4tYXQtMFBJN0dwcmdIdVRjSkc1dTJnVDAtWEx1dU0?oc=5",
-     "date": "2026-12-14T13:09:48Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "CBS News",
-     "title": "Network outage disrupts phone lines, systems at Children's Hospital of Philadelphia",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGNVa3Q5ODBzcnJRUTcwSzJwbjVjQWxmS05Ic1hpUFNHQU5zNEY1aWEtYU92ZWNWVlJ4SkoxYTJDSjhiTUc0R3FSZkU1MzQ1Rlh0WDEtRTd5UEh2MGFCUFRuLVFaOVVXOUVULUp3ZTJZMVhkT25UTHRjMUFKWnlCUDk2ZDJKZHVvYTlHTF9pak4wcGd0THZvV3c5STdxM3BSV1BTeEFPdmQ?oc=5",
-     "date": "2026-12-14T13:06:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "power",
-   "headlines": [
-    {
      "src": "FOX 26 Houston",
      "title": "Severe storm cuts Tomball German Christmas market short, leaves over thousands without power",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcUdGbnFDQTdpdElFdzZUcUo1elc3Znk3ck9mSE5MZUpPQXR0U1daeldVSGZRUXoyV2VoRzhwZkRsbVRKUnZFMlIyTzlrU0g0MUFlZkRqdEptM1FJV295N3YzZGlxUTZZSXB5SU1wREZvcF9iQTFxdjdMTHJ1ZFp3VGpubUw1YWlGMnBZMDQ0NmRLZXRkY0ZzN0lGWng5MzB0aThjUzZDRGloalBGV3d6Ny01NGRxOFdOcktZdWZDYzY1aFnSAcgBQVVfeXFMTTZMRXEyX2ZRbWtxcE5BQ3ZMdDVVVU5lelpTdVpIeWEtOGRncm5ET1BrbWgyT3hkcXI5eHM1WloyZ2FnSXRlSHRJb0lsU3hLSXlPUGxOc0dEbjhNSDFRdVRCcFFkX3FhUEhoMWhNV1FVd0YwU2h0X21zTnVTUXBoUExTS21kYWdwNnNKZ0U4aFh0OW8wbzhYT2h3M1l3bXMzV0QwaEhKOURkczhyTzhMR3J2dy1LdjdZWlZXRUtfRnQ2SjdoN013UVo?oc=5",
@@ -1591,24 +1509,90 @@
   },
   {
    "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "crossroadstoday.com",
+     "title": "Department of Energy among 80 government sites hit by AI enabled cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPbWlnME5BSGxNRGU1MFJrVEZycy1KcXNHcGMyaGFLRzNUbk1oV2NzTGJHa3d6WjZCWEtydzdhQ0J3UURMWEdZN2U1UDZSNmYwQ0VYcy1SWV9NVVN5YlBzbnFPbG1tVnJxbVQyZ2xuelVieUlBR2dmWEgzN3dZbHNCak53N3BzUW96a0pIRVhYUDhGRk1FM01BaFlRUGc4eFI3Znl4Z2R3UXctRk9Ea3RfUGZTeWtpTzczX05kM1psYThGNlJaQS1xbVk0ZlJ2cGlob2VlWTU0enNMdFpvMWZWS1FadlF5RXVNZmpjUTlWRzFnVHl3QWFvajkxWWQ1UF9vbmVYQ0hTa214YTFkMUVZVHhmeUJzSHdueVE?oc=5",
+     "date": "2026-12-14T18:33:44Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "WBAL News Radio",
+     "title": "Maryland\u2019s BEACON shutdown continues as state responds to cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTEtuYi1EX2wtWnc3dHFpWmVYa3NlekFoZDQwVzI1UlptbXdjN3N6OXZFLW4xVHR3X1BNT0dGaTRWTlk2RExyMzJYSDc3dXE4a2R1aGQ1V3V6dy1iOEZyUDlOSEVxWF9pNUpYUmZRNHJ1OWwwb1F1ZFBZYlczMXBtdHdJUkZCcV8tM1pQX3hmUERvVkU?oc=5",
+     "date": "2026-12-14T18:31:28Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
    "cat": "power",
    "headlines": [
     {
-     "src": "Operativ M\u0259lumat M\u0259rk\u0259zi",
-     "title": "Ukraine to impose power cuts of up to 14 hours on Dec. 15",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMFN3bHY3S2ZoNmZlR28zM0NNVGFzU0dGenplNV9nX054dlZpVGhtUmJRTXNfbUdvRktKazB1QWFmYmlfcFlOZHc3MzFsblA0dnVZNFluZGoyUTljSW1Mb25kTEZ5eXZoRmJ5WXRmU3NaTFhPZjI3N3VsMG94T1ZvYkxrWi13S09pVW5yVGF5djd1eThVNlNF?oc=5",
-     "date": "2026-12-14T18:10:33Z",
+     "src": "Rediff.com",
+     "title": "Dipke alleges deliberate power cut, restrictions on villagers during his Beed visit",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYk1mX0lWNXFPU0RBZUtpc000UUFReDI1SXg2RnhsVF93Q0d2RDh4a1VPQVc5ZUowOXppcUhNVktwN3o1anV6VHh6cHVpMFNQeC1zNlJRdWJKeTUzYW01Z1AxTVhBVFpITnByZ2hqOVd3MnJXeWZicWhlTk1iTC1GVDhtcVVLWm9TSk9mTzJYZkhQS29jdXhLMGJwX215V3dTTzNweFlpUzNoVGZ0Nm1rVkhhNFI2TWxjcVVsNXFHSFM1YWZIejJkVjlNWnpqcFZyNXdHV0tuelVjNHI3TVBGQkxnRGV6Q1k1X0pleVdRcUhocDdSR2hCYXJR?oc=5",
+     "date": "2026-12-14T18:26:35Z",
      "desc": "",
      "cat": "power",
      "outage": true
-    },
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
     {
-     "src": "Operativ M\u0259lumat M\u0259rk\u0259zi",
-     "title": "Power outages affect seven regions of Ukraine after attacks",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQenQtb0toMDZKUV9JUmNIWk5paVlIRVl6VTlFNGRTS18wTHlqcUhOSWpQT2ltd1BsTWlSekFuTTJRWkREUGNqelRRYzVFYVBpNWpjTnVPWEtuQU90M2hodFJMOEFfS0F4U0FhRmk1RzdwWFJUV3pWVDVNZjlibGJyYURSR3p0WUI5MjhFb0xwU1Y0eWZRVDRDS204Yw?oc=5",
-     "date": "2026-12-14T10:25:24Z",
+     "src": "The Business Journals",
+     "title": "Public company with Amherst office reports cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3dFSlBTNXN4RkNsVGlKOWRaMHRtZTJqS0hYekdvVzI3WmFaZURmYlpFbU9xUDM2Q2lmbERhTjl0dEhCVFVaQUduajBRQTBlNDdjNWRUQXd6Tkt4Zml2eHVRZlhWQlFFUlMyY1M0X1h5VEI2enZzSXlBVVRDT3JVM1FUbGExNnExcXJiaHVGWkFLU0xrZEg1X2Z4bw?oc=5",
+     "date": "2026-12-14T18:19:00Z",
      "desc": "",
-     "cat": "power",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Bitdefender",
+     "title": "Bitdefender Supports Europol Takedown of Akira Ransomware Infrastructure",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWGxzUW9QanpEeGowMDdsMTJCR2xpY1RFV3dUNVVmQzhzVjYwb0dQQ1dRQUFYc3FLMEZGbUxpMjdxZVZZcERRM1hBbDg5Rmg2OWVRWmRERGtrd3BZOXg4anhna0JVSS1kb1JVY0NhaVFvaGpxZlAzOTlCNXV6YXp4N1RERU5VU3ZCb2IySXh0VXc2dFNKZ2pfbHVHOEFxRUdPRk5lZGJHX0pvS1d1VERQMkVfcWw4SUJJRjVkaC1ocFlLdDhVVWpv?oc=5",
+     "date": "2026-12-14T18:14:47Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "shattered.io",
+     "title": "Azure Outage Hits IndiGo as 10 Regions Are Listed",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaXVqX1Y3cW5LWkpNRWE5U28wTi1rWVRXTXpsR1NnNlc3bnZwUURHNlA0cW44TXk0dC1rdU45SHl4VXhJTWVGclpVSEJSNk9aUGlYbDdOTmdYMmN6Q2puRktBY3FheUlwVWlWcllnNFk3bkJIb053b1dvN3Ayc2lGcl85UDlCUkE?oc=5",
+     "date": "2026-12-14T18:06:40Z",
+     "desc": "",
+     "cat": "service",
      "outage": true
     }
    ]
@@ -1624,36 +1608,6 @@
      "date": "2026-12-14T18:03:10Z",
      "desc": "",
      "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "The Laramie Reporter",
-     "title": "UW: Cyberattack temporarily compromised employee pay system",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORW9QT2YtUkdRSDJKT2gwQmdLSi1oUVhGQ2gxM0ZlVThLWUdseGFvLXdKNG1janFlN1pBYmozWFE0TVliaFR4M0JEdTJyc0E2WFZ5emsxSUtsSWU2LTRrajc0dU9DQVRQUHBwZEF3clV2TXV2NzgwWVh5YndudU1nOVpXcw?oc=5",
-     "date": "2026-12-14T17:55:44Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "The Worcester News",
-     "title": "Live updates as power cut leaves 100 plus homes without power in Worcester",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdGVTdmV1c0dIbUhvUUlmcndPU1JVTThDaGFMQThnOTFPdkhNWmJyWXhJTzktYl90VlAyTzZsM0RnbDR0SXd4MEhwNGdoUzdPSWpwQThielhSWXQzN2EySE9XOG5pZnd1ZTBzcFdwdkR1YmlsdEc5SHZhMFNSam9jcXVMTFF2cWRncWl4Q1EtT19FSlV1bkZZR3ZR?oc=5",
-     "date": "2026-12-14T17:54:18Z",
-     "desc": "",
-     "cat": "power",
      "outage": true
     }
    ]
