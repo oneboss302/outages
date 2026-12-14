@@ -1,14 +1,967 @@
 {
- "updated": "2026-12-14T10:00:22Z",
+ "updated": "2026-12-14T10:15:20Z",
  "counts": {
-  "internet": 0,
-  "services": 5,
+  "internet": 40,
+  "services": 6,
   "hazards": 1,
-  "news": 22,
+  "news": 17,
   "correlated": 1
  },
- "internet": [],
- "regions": [],
+ "internet": [
+  {
+   "loc": "country/EG",
+   "name": "Egypt",
+   "score": 490831.53951890033,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "EG",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/EG",
+   "news": []
+  },
+  {
+   "loc": "country/PF",
+   "name": "French Polynesia",
+   "score": 390920.7207207207,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-12-03T20:30:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "PF",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/PF",
+   "news": []
+  },
+  {
+   "loc": "country/TN",
+   "name": "Tunisia",
+   "score": 254139.31779357468,
+   "sources": [
+    "Active probing",
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-08T23:20:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "TN",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/TN",
+   "news": []
+  },
+  {
+   "loc": "country/IL",
+   "name": "Israel",
+   "score": 124370.68965517242,
+   "sources": [
+    "Network telescope"
+   ],
+   "start": "2026-12-12T15:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "IL",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/IL",
+   "news": []
+  },
+  {
+   "loc": "country/GE",
+   "name": "Georgia",
+   "score": 67626.66666666667,
+   "sources": [
+    "Network telescope"
+   ],
+   "start": "2026-12-13T10:11:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "GE",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/GE",
+   "news": []
+  },
+  {
+   "loc": "country/KP",
+   "name": "North Korea",
+   "score": 66954.54545454544,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "KP",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/KP",
+   "news": []
+  },
+  {
+   "loc": "country/ER",
+   "name": "Eritrea",
+   "score": 62490.90909090909,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "ER",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/ER",
+   "news": []
+  },
+  {
+   "loc": "country/PW",
+   "name": "Palau",
+   "score": 57283.33333333333,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "PW",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/PW",
+   "news": []
+  },
+  {
+   "loc": "country/KM",
+   "name": "Comoros",
+   "score": 55435.483870967735,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "KM",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/KM",
+   "news": []
+  },
+  {
+   "loc": "country/GW",
+   "name": "Guinea-Bissau",
+   "score": 55435.483870967735,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "GW",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/GW",
+   "news": []
+  },
+  {
+   "loc": "country/KI",
+   "name": "Kiribati",
+   "score": 53563.63636363636,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "KI",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/KI",
+   "news": []
+  },
+  {
+   "loc": "country/TO",
+   "name": "Tonga",
+   "score": 42432.09876543209,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "TO",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/TO",
+   "news": []
+  },
+  {
+   "loc": "country/TZ",
+   "name": "Tanzania",
+   "score": 42311.61688003794,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-07T23:20:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "TZ",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/TZ",
+   "news": []
+  },
+  {
+   "loc": "country/TV",
+   "name": "Tuvalu",
+   "score": 41409.638554216865,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "TV",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/TV",
+   "news": []
+  },
+  {
+   "loc": "country/FM",
+   "name": "Federated States Of Micronesia",
+   "score": 41409.638554216865,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "FM",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/FM",
+   "news": []
+  },
+  {
+   "loc": "country/MH",
+   "name": "Marshall Islands",
+   "score": 40916.666666666664,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "MH",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/MH",
+   "news": []
+  },
+  {
+   "loc": "country/LC",
+   "name": "Saint Lucia",
+   "score": 40916.666666666664,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "LC",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/LC",
+   "news": []
+  },
+  {
+   "loc": "country/ST",
+   "name": "Sao Tome And Principe",
+   "score": 38188.88888888889,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "ST",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/ST",
+   "news": []
+  },
+  {
+   "loc": "country/CF",
+   "name": "Central African Republic",
+   "score": 36370.370370370365,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "CF",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/CF",
+   "news": []
+  },
+  {
+   "loc": "country/VU",
+   "name": "Vanuatu",
+   "score": 33696.07843137255,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "VU",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/VU",
+   "news": []
+  },
+  {
+   "loc": "country/SB",
+   "name": "Solomon Islands",
+   "score": 33048.07692307692,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "SB",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/SB",
+   "news": []
+  },
+  {
+   "loc": "country/GD",
+   "name": "Grenada",
+   "score": 32121.495327102803,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "GD",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/GD",
+   "news": []
+  },
+  {
+   "loc": "country/SS",
+   "name": "South Sudan",
+   "score": 29886.956521739132,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "SS",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/SS",
+   "news": []
+  },
+  {
+   "loc": "country/TL",
+   "name": "Timor-Leste",
+   "score": 29886.956521739132,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "TL",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/TL",
+   "news": []
+  },
+  {
+   "loc": "country/WS",
+   "name": "Samoa",
+   "score": 29127.118644067796,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "WS",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/WS",
+   "news": []
+  },
+  {
+   "loc": "country/GQ",
+   "name": "Equatorial Guinea",
+   "score": 28404.95867768595,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "GQ",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/GQ",
+   "news": []
+  },
+  {
+   "loc": "country/BW",
+   "name": "Botswana",
+   "score": 27000.589970501478,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-03T20:00:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "BW",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/BW",
+   "news": []
+  },
+  {
+   "loc": "country/VA",
+   "name": "Holy See (Vatican City State)",
+   "score": 26438.46153846154,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "VA",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/VA",
+   "news": []
+  },
+  {
+   "loc": "country/DM",
+   "name": "Dominica",
+   "score": 25649.25373134328,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "DM",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/DM",
+   "news": []
+  },
+  {
+   "loc": "country/KN",
+   "name": "Saint Kitts And Nevis",
+   "score": 24726.61870503597,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "KN",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/KN",
+   "news": []
+  },
+  {
+   "loc": "country/TD",
+   "name": "Chad",
+   "score": 24021.73913043478,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-09T18:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "TD",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/TD",
+   "news": []
+  },
+  {
+   "loc": "country/BI",
+   "name": "Burundi",
+   "score": 22464.052287581697,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "BI",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/BI",
+   "news": []
+  },
+  {
+   "loc": "country/GN",
+   "name": "Guinea",
+   "score": 22174.193548387095,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "GN",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/GN",
+   "news": []
+  },
+  {
+   "loc": "country/VC",
+   "name": "Saint Vincent And The Grenadines",
+   "score": 21481.25,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "VC",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/VC",
+   "news": []
+  },
+  {
+   "loc": "country/TM",
+   "name": "Turkmenistan",
+   "score": 21347.82608695652,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "TM",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/TM",
+   "news": []
+  },
+  {
+   "loc": "country/AG",
+   "name": "Antigua And Barbuda",
+   "score": 20704.819277108432,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "AG",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/AG",
+   "news": []
+  },
+  {
+   "loc": "country/SM",
+   "name": "San Marino",
+   "score": 20580.83832335329,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "SM",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/SM",
+   "news": []
+  },
+  {
+   "loc": "country/SZ",
+   "name": "Swaziland",
+   "score": 19929.88929889299,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "SZ",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/SZ",
+   "news": []
+  },
+  {
+   "loc": "country/LR",
+   "name": "Liberia",
+   "score": 18679.34782608696,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "LR",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/LR",
+   "news": []
+  },
+  {
+   "loc": "country/CV",
+   "name": "Cape Verde",
+   "score": 17099.50248756219,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-10T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "CV",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/CV",
+   "news": []
+  }
+ ],
+ "regions": [
+  {
+   "loc": "region/976",
+   "name": "Ash Sharqiyah",
+   "score": 714953.488372093,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "976",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/976"
+  },
+  {
+   "loc": "region/1881",
+   "name": "Haifa",
+   "score": 638510.1449275361,
+   "sources": [
+    "Network telescope"
+   ],
+   "start": "2026-12-09T01:26:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "1881",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/1881"
+  },
+  {
+   "loc": "region/971",
+   "name": "Al Gharbiyah",
+   "score": 637414.673046252,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "971",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/971"
+  },
+  {
+   "loc": "region/426",
+   "name": "West Herzegovina",
+   "score": 636028.4153005464,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-12-02T04:20:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "426",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/426"
+  },
+  {
+   "loc": "region/1885",
+   "name": "Jerusalem",
+   "score": 635800,
+   "sources": [
+    "Network telescope"
+   ],
+   "start": "2026-12-09T01:26:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "1885",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/1885"
+  },
+  {
+   "loc": "region/625",
+   "name": "Los Lagos",
+   "score": 624857.7235772357,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "625",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/625"
+  },
+  {
+   "loc": "region/3086",
+   "name": "F.A.T.A.",
+   "score": 607269.135802469,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "3086",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/3086"
+  },
+  {
+   "loc": "region/1883",
+   "name": "HaZafon",
+   "score": 601403.7037037037,
+   "sources": [
+    "Network telescope"
+   ],
+   "start": "2026-12-09T01:23:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "1883",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/1883"
+  },
+  {
+   "loc": "region/977",
+   "name": "As Suways",
+   "score": 588946.3601532567,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "977",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/977"
+  },
+  {
+   "loc": "region/986",
+   "name": "Al Minya",
+   "score": 581624.3243243243,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "986",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/986"
+  },
+  {
+   "loc": "region/988",
+   "name": "Kafr ash Shaykh",
+   "score": 559679.2452830188,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T16:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "988",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/988"
+  },
+  {
+   "loc": "region/3091",
+   "name": "Cocl\u00e9",
+   "score": 550949.8207885304,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "3091",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/3091"
+  },
+  {
+   "loc": "region/4675",
+   "name": "Unknown Region in Egypt",
+   "score": 532618.6666666666,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:50:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "4675",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/4675"
+  },
+  {
+   "loc": "region/115",
+   "name": "San Juan",
+   "score": 528705.7902973396,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T05:00:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "115",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/115"
+  },
+  {
+   "loc": "region/975",
+   "name": "Al Qalyubiyah",
+   "score": 524609.3998553868,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "975",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/975"
+  },
+  {
+   "loc": "region/985",
+   "name": "Al Jizah",
+   "score": 520804.29835651076,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "985",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/985"
+  },
+  {
+   "loc": "region/4149",
+   "name": "Rize",
+   "score": 502715.7232704402,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "4149",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/4149"
+  },
+  {
+   "loc": "region/972",
+   "name": "Al Isma`iliyah",
+   "score": 495941.13475177303,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-12-03T06:20:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "972",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/972"
+  },
+  {
+   "loc": "region/987",
+   "name": "Bani Suwayf",
+   "score": 495854.8387096774,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "987",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/987"
+  },
+  {
+   "loc": "region/1933",
+   "name": "Barletta-Andria Trani",
+   "score": 494509.496124031,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "1933",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/1933"
+  },
+  {
+   "loc": "region/982",
+   "name": "Al Buhayrah",
+   "score": 493406.1728395061,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "982",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/982"
+  },
+  {
+   "loc": "region/984",
+   "name": "Al Iskandariyah",
+   "score": 489393.05501365586,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "984",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/984"
+  },
+  {
+   "loc": "region/974",
+   "name": "Al Qahirah",
+   "score": 486509.06827880506,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "974",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/974"
+  },
+  {
+   "loc": "region/866",
+   "name": "Santiago",
+   "score": 464671.5249662618,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "866",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/866"
+  },
+  {
+   "loc": "region/894",
+   "name": "Distrito Nacional",
+   "score": 443847.983014862,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-11-30T04:40:00Z",
+   "end": "2026-12-14T10:15:20Z",
+   "ongoing": true,
+   "kind": "region",
+   "code": "894",
+   "url": "https://ioda.inetintel.cc.gatech.edu/region/894"
+  }
+ ],
  "services": [
   {
    "name": "AWS",
@@ -124,7 +1077,7 @@
     "Ashburn, United States - (IAD)",
     "Annaba, Algeria - (AAE)"
    ],
-   "n_components": 81,
+   "n_components": 79,
    "news": []
   },
   {
@@ -166,6 +1119,28 @@
    "desc": "1 active incident",
    "components": [],
    "n_components": 0,
+   "news": []
+  },
+  {
+   "name": "Zoom",
+   "url": "https://status.zoom.us",
+   "indicator": "minor",
+   "desc": "Partially Degraded Service",
+   "incidents": [
+    {
+     "title": "Service Degradation Affecting Zoom Phone Outbound Calls in China Region",
+     "impact": "minor",
+     "status": "investigating",
+     "start": "2026-12-14T10:14:51Z",
+     "updated": "2026-12-14T10:14:51Z",
+     "detail": "We are currently investigating a service degradation affecting Zoom Phone Outbound calls for users with phone numbers that have a specific prefix in Shanghai, China. Our team is actively working with our underlying carrier on a resolution, and we will keep\u2026",
+     "url": "https://stspg.io/1r2s3401c8z8"
+    }
+   ],
+   "components": [
+    "Calling (Inbound/Outbound)"
+   ],
+   "n_components": 1,
    "news": []
   },
   {
@@ -357,27 +1332,17 @@
    "components": [],
    "n_components": 0,
    "news": []
-  },
-  {
-   "name": "Zoom",
-   "url": "https://status.zoom.us",
-   "indicator": "none",
-   "desc": "All Systems Operational",
-   "incidents": [],
-   "components": [],
-   "n_components": 0,
-   "news": []
   }
  ],
  "hazards": [
   {
    "kind": "Tornado Warning",
    "title": "Tornado Warning: Dixie, FL; Lafayette, FL; Taylor, FL",
-   "when": "2026-12-14T09:42:00Z",
+   "when": "2026-12-14T10:11:00Z",
    "level": "red",
    "url": "https://alerts.weather.gov/",
    "place": "United States",
-   "detail": "Tornado Warning issued December 14 at 4:42AM EST until December 14 at 5:45AM EST by NWS Tallahassee FL",
+   "detail": "Tornado Warning issued December 14 at 5:11AM EST until December 14 at 5:45AM EST by NWS Tallahassee FL",
    "news": []
   },
   {
@@ -389,6 +1354,15 @@
    "place": "China",
    "detail": "",
    "news": [
+    {
+     "src": "Al Jazeera",
+     "title": "China earthquake kills at least 61 : Why Gansu region is so vulnerable",
+     "link": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
+     "date": "2026-12-14T09:53:22Z",
+     "desc": "Dozens of people are trapped in the rubble in freezing temperatures, with thousands of homes damaged.",
+     "cat": "service",
+     "outage": false
+    },
     {
      "src": "BBC",
      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
@@ -431,15 +1405,6 @@
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
      "date": "2026-12-14T05:17:33Z",
      "desc": "A magnitude 5.8 earthquake struck China's northwestern Gansu province, killing more than 60 people.",
-     "cat": "service",
-     "outage": false
-    },
-    {
-     "src": "Guardian",
-     "title": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
-     "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-     "date": "2026-12-14T04:56:11Z",
-     "desc": "The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with\u2026",
      "cat": "service",
      "outage": false
     }
@@ -498,7 +1463,7 @@
  ],
  "news_reported": [
   {
-   "pubs": 64,
+   "pubs": 65,
    "cat": "service",
    "headlines": [
     {
@@ -512,10 +1477,10 @@
     },
     {
      "src": "Guardian",
-     "title": "Meta users \u2018having trouble\u2019 accessing Instagram, Facebook and WhatsApp across the world",
+     "title": "Meta users around world report problems accessing Instagram, Facebook and WhatsApp",
      "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
      "date": "2026-12-14T09:35:13Z",
-     "desc": "Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live \u2013 latest updates Tens of thousands of users across the globe have reported issues accessing Facebook\u2026",
+     "desc": "Tens of thousands have reported issues accessing social media platforms, according to outage tracker Downdetector Business live \u2013 latest updates Tens of thousands of users across the globe have reported issues accessing\u2026",
      "cat": "service",
      "outage": true
     },
@@ -558,14 +1523,41 @@
    ]
   },
   {
-   "pubs": 16,
+   "pubs": 24,
    "cat": "cyber",
    "headlines": [
+    {
+     "src": "www.connectedtoindia.com",
+     "title": "UK accuses Russia of cyberattack targeting energy sector",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ3UzZVdxNUdnWHp5cXV3NnE4a3JwYlBDYmxLNjNaUWlxbzJtbEtiUDBMWWVPQmlaWGhtYzJBSjZYVmxsRTM2UEtIUHZXUWQzQWRDbkhnUXR3NHgxVkRNUXYxcUNfTkM5WDlDUEVUS1F6QkVoR0VuMHZzbk1nV1RMa1JtSGh6OU1keHFQeVB2OTFDZFVZ?oc=5",
+     "date": "2026-12-14T10:08:21Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Al Jazeera",
+     "title": "UK accuses Russia of cyberattack on energy sector",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORUpuS1ZGMjhiSTh6aHpwYVpwSXZPRVdLYVJVMnF4OG5NMTJhMGtvN2E2dWd0U0FueWdxbHdFR0lQN0JZUXB2WHdSZUZFVFhkeU12akxDRVdFZVo4c0gyVkx0VFNMX1pVaGppWFdnSXlaal9uRTR3Y01Od2xoWFZsYmJEWG9OckZjd3JpT0ZoTEhNV3gzNFHSAZsBQVVfeXFMUHB6cU1aUFhBUWFkOHhMamh6Uldidkd2U3dkbmFkMmVkejlVMVdEZllkbWVhNXcyeHZIeEx1UFdVWWt0QTdFc290ZzJqa2xDcXU0Qm5pVGpRaUxRbUZIRVladmh5T2dFM0tEdUhNcFlnOFRyVDhlSmhwN2RwZGdqOHd4WDBhUFg3RUg0VXJyNVpQdEE3akpiVi1YZ2s?oc=5",
+     "date": "2026-12-14T09:59:57Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
     {
      "src": "\u0633\u0627\u0646\u0627",
      "title": "UK blames Russian security service for June cyberattack on its energy sector",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xZ1AyekpjUm9jYUxYQXZtcFdDclRSVkpVUVN6RkxmZlUyTUR0N0hjN1hjb05kelQ3cXpZdHZBblBRRXA4eXlSb0dqR2JlWnVDbjVV?oc=5",
      "date": "2026-12-14T09:50:57Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "The Moscow Times",
+     "title": "Britain Blames Russia\u2019s FSB for June Cyberattack on Energy Sector",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORDRvaE9jeGg1eUVhcG14ZE5FbmhwTW0zMVFfSlI2UXhSS0VzQzVRNHA3WkF6di1EMnIteFRfQWVickNtaVdzaXd3ZkUweEtrcjBjTXRKRVhOMEtXMmFwRzR2ZjNqbXVYbGZkREVudWx2a2FSUkJQZ3NnTFVrMkxVdnVQbDJoZWhaa3o0NkUzVGFxTFIwVmJTVnNSLXFkd2NlSU9iMkszLWllUUQwWi1QU3hnQ1I?oc=5",
+     "date": "2026-12-14T09:45:27Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -580,37 +1572,10 @@
      "outage": true
     },
     {
-     "src": "UkrMedia News",
-     "title": "UK blames Russia\u2019s FSB for cyberattack on British energy sector",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmNYb1J2VUFXakg0MFcySXlUb0NKejY1THJvOVRtTklrUUVPVWU4dkxEaFppUl8zVjFMLXR4dTFVWGF5SmJKM2FIWjZJZlNiV1JyX2JXdkNZVjVKdGlPXzVGd3NyOWtWd0FvTmg3NUhudmNGbzc4N3BTVEYwcWttUjBKUC1lMEhO?oc=5",
-     "date": "2026-12-14T09:29:21Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "The Next Web",
-     "title": "UK blames Russia\u2019s FSB for energy cyberattack and sanctions Centre 16",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2V3lFeFBqR2FSaHZmY2tEWWxQcWVUREQtY0dxUFpkMXVmMmxLcW5SaHI5QVdLSTZoR1hsZEtrckJDeUszYU5fbEtMdTNNb1lJdEltNTgtOUZ0YWl0ZHVFSjlZU1VjbzdST3d3dVBFSTA?oc=5",
-     "date": "2026-12-14T09:25:24Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "The Record from Recorded Future News",
-     "title": "UK blames Russia\u2019s FSB for cyberattack on energy sector, sanctions spy unit",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlREJuZmtsT2FmODdQcW1RRDVFSlV4bGJENVY3bDAzaUl2d0JvVkQ4d1FvT1otdFdoWHk3T2lMZWlTYVRSeDZ5ZXp0cHlabXA3Z2JvcHFoY2pWZ29vbnA1NmZXQjh3RVhndWQycg?oc=5",
-     "date": "2026-12-14T09:19:42Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-     "title": "Burnham stated that Russia was behind the cyberattack on Britain\u2019s energy sector \u2014 London imposed sanctions",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVWQ0Z1RlaWdDbGJ5VGswNUZfbmNBazFFYTJXc3pLcEEzclJBMTBnOGVqNjFfR2tKNS1qNm1hZm9xQXpkbi1ZWmtmZ05JODdiaVphYzlWREhvYWpYby1QdTF1bF9Ja2dNc2E5SmVvVk1ZUGZQZkJJbDIxalpDaV9RbVdOcThfdjBsN0RZZ1BjLVV6enEtUks4TzV4cVdiaXVQZ2FFUlk2REZXOWhqa2QxSS1EWXNvNTFpa1hFVXIzbUlUZGlRcFHSAcQBQVVfeXFMTjdENzZQUkQxSzV4TTR6NDRZWnp2TVZONE5JYzJsX29OV2d2MVI1eW1ZWUNkV2k2SXdSQ1BGZjlrWVBvTzhLWEg0S0FGZ0JYWVg3anMtOFNGOEUzR1g1Y2QxTnJJejQ2alhpejhPSmo1N2Z1N2ZjaTZkc0hmdHhKVG5JZWlBei1pZDN4YWlrbXpSZl9va2FjRzhqV0piM3NCbUowN21UYlk0YkFHZDZ1Z0dJdzBnb0FOcVphd19BVEhRM0J2Tg?oc=5",
-     "date": "2026-12-14T09:11:07Z",
+     "src": "Reuters",
+     "title": "UK 'almost certain' Russia behind energy cyberattack, Burnham says",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hBSjVGSHFhRVhjWHkwR3F6NHZRNGw5Ui1WY2xyVTRCOFlfVVozUW9vRUlWbllOMEdDNFJ2Sl9BQlJDa01DcllXZFFia2FlT1VHWi1yZkZJMzhacWpfNVU3TGFzQWdid1J3VEpYTWFMcGN1NVQwZ1JjTnY5T3Vhd0xWRW5waWxWNU5tRU1oM2wwS1pvUG1zNlJmYVdySms2dGd6UEFhREdsaU1p?oc=5",
+     "date": "2026-12-14T09:35:24Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -618,9 +1583,27 @@
    ]
   },
   {
-   "pubs": 12,
+   "pubs": 14,
    "cat": "service",
    "headlines": [
+    {
+     "src": "Nasdaq",
+     "title": "Microsoft Azure Suffers Global Outage; Majority Of Issue Resolved",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYkIzS2RJUEVKTlRveFdKcllORVBHcmY4RmtIcVM5djRiVHV3UUZneE5URTZoZTJYM0dtT3VWM1Z2RHJNT0xldzJMVTVteGRDNGpLdUNKRUpzaC1yZXRrWG41Qks5UE1NMWpZUHh6QV9HMF8xT1JoanRnbEp1eVh3Q2VIdFZyOUtEYkc2cGMxSGQwRmxkamJ1Xw?oc=5",
+     "date": "2026-12-14T08:48:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Investing.com",
+     "title": "Microsoft says Azure services restored after global outage",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcW5fMUtaWFB5RmFfUGxWc29ydEE3dmVyNk1ZYjNOc1J6MWtVejFrSlRhUUs3LWZ4TlVIcVEyZHRjelkxTjBWRXFOSTgxWHJfZlFJTTZRcUpMRzVQUV9vSG1ZUUVCXzJMUkV3MVJKbjBobndYZDNORUN0cGdJNVVjS0YtVEtuai1NSHdIRHdNUlNxS0lJbHJ5T0xMU0dIQQ?oc=5",
+     "date": "2026-12-14T06:33:03Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
     {
      "src": "Cybernews",
      "title": "Microsoft Azure outage disrupts services worldwide",
@@ -656,21 +1639,63 @@
      "desc": "",
      "cat": "service",
      "outage": true
-    },
+    }
+   ]
+  },
+  {
+   "pubs": 11,
+   "cat": "service",
+   "headlines": [
     {
-     "src": "Hindustan Times",
-     "title": "Microsoft Azure outage hits services worldwide, flights cancelled, passengers stranded: What has happened | World News",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOTVRX0ZsMlhYSEVDZGxRUFVqbGphNUk5OC0zdjlwZkRNNFNyTndaTkVDSXl2YVVxa0NJdFQ2eFN5WHhwMmE5a2NTT0RqcU16TW04NTlJVGtEemUxbzZ6VVZiMjY5TUt5LTBDaFJxNWNDUEhyeXoxTGstaGJJSDNTZjYyc2VQVnNSMmJrOGVYY0hfRDVNbzAwVHNUQ3NBbVRqSnFuLUNLUDdsc1J1OFJNTnBmVlR6aHN5Njhadm9rbU1ZZm5La1hEM3YwM2FkWEhtU3ZQeGJKcVVnVnlISG5MT0tvUzNvdVlONk94aHNXSEFGRmVCSmxWZ9IB_gFBVV95cUxNTmM0NW5jaG5JRC1sN19yb3lpeGF5U3UtNDhzV2toNmxzaThtY2xpbkNoWXpDaTFQZTUtTkcwV0VOWFVtaGdoMGJsUnZKS3pFMDRjU1FRb0o4SUt6UkhrSnpoOVJCNTZQNHNBeWhIYkdFdjU0dDNDb3pXN2JJbE1jRDZ0LXg3Q01QR3pkenoxTm5GV21GMzlnTV9OUS1FQTA0VDRXRENqVEM2U2sxcG1ZS21jS0hwLVFENWhsTlphVy1RaWpESEVDMFhkbTVYYVZzMDNyeGstN05YQ0NKQ3N1OW5XMXJzOTdRR2tLaU42a29nV0lOcTVnaE5WYWhkUQ?oc=5",
-     "date": "2026-12-14T05:08:33Z",
+     "src": "Anadolu Ajans\u0131",
+     "title": "Meta platforms recover after outage affects tens of thousands worldwide",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMmM0UG9HT0M0WnFiY2dJa0ZLT1NwenA2M3Y5X1J4V2g1Si1MU2k4WVk1OG9Qc1EtVkItM2hvR3NEY2pVUXNuVElzNTJnc1UwVkJuQ3kyX2RZcUVOWTZfX0R3Nk5QNndQcFdxMFk1eFp0TUdwenl2NnlEU1ppWVZvei1FX1ZxUmlaSFQyeFEtNHVIT1A5cVZqbExiaGQ4UXQ4U0JjZ0stT0xCUkpXcnFhN1hpYUlrS0o1VVVYN2dNQnY?oc=5",
+     "date": "2026-12-14T09:43:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "The Times of India",
-     "title": "Microsoft Azure outage takes down services worldwide: Outage timeline; services, regions impacted, and Mi",
-     "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOMTFLRmpONUd3dmZiVzRkaXFzNHdrMjdCX1ZRQ3VqYmZHSUhvYjdKa2pEY2xnaWhuc0xEUUZ0eHNQSHFSYkVZS05sOFZVMmRFVWxHdF83YUR1QWU1dnFkVWN0aDg5NWZFMlNJN01KNHNaRFdlVklDTEx1eDBRREJQdk9HNmRZTE1fdjhXSWlMQzQzTmtSb0NHSDJyZXA4NV9RbFIzbU9XaUtLTHg0cmNnbWt2M0NDZnpPT081ZWtCSVhmUVZWV1RXSEJ0QVRYTVpaZEhZZ2syU1lSUWs0NFlBYVYzSEJwQ0hubm1NR0FydzZFV2k2djlqZ1hZRDRGdUJjaFEzSGRRZk5pYUlQZFQwRHFrem5jYjFxaWQydGNwUm9vSUpzTEtfQWRwY1pCekZIa0JHNjdDMHlHZHBaRWQydEpmRUQ5amVvbXBV0gHQAkFVX3lxTE9wWXBNaDNXYS1aSEZCMmMxWUFuMU5EUXFLRUl3YVlDRmRtM1gyRVV3MTlQS2dUSW9WcEFkVmMtanFVTlZIV3RDVnNHR0FIVWpoRjR4dEZ1QkdYaU5LcDRzbldOQTNvRnFyNl9UeEszaDRCSnZ2a05qMmNxWTgtM0dnTHJGNXR2TlVOenBBR04wT1ZPZGQ2N2o4YkZlMmIyZVlMenlIYW9WTGR1a1F4Qmd0QldhQzlBSHMyNFpGNy1rS2xQZ2xlRzZqaTlBbjJjTTNDRUROa0c3bXFjbkV1cDFDVEpVaTFOcU9BRGJmOEVxc0FmTEFVQmkwRjR0UUZJZTNQSU9YNFF0bnJ2aExRVmtrQzRCcWh3Y0p1WGFlTWhZN3FUa2NsRE1KNVo2QU0zei1rNURFdmFUeUk3eUVyc0kyc28taENDRm5RaVdSaThRag?oc=5",
-     "date": "2026-12-14T04:25:00Z",
+     "src": "France 24",
+     "title": "Thousands of users report disruptions to Instagram, WhatsApp and other Meta platforms",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN1FsUWRKS3RFTlZZR094MWhsV3MwTTJfb3FoRHdUZElCRFBqcXc0OGxVdTZfVGRYRHdZZlp0VzgzaDlhWVB4Si1MTGxZZkRrZndJVVBKQWJEcU1xSUhiMDc3Q19HTjVsMGFhOU81Y2ZfZ25CM2hBNFJzWGhYVVltQmxONC1WaXZySEdScXdQUTZBSi16OTJrMk44NDN6SnluWS1CUmpvMmQ1V3l0QWJxQTk0MkNSbVFhcnJQNTV0eEljY2JCMU5NbHZB?oc=5",
+     "date": "2026-12-14T09:12:54Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "The National",
+     "title": "Meta platforms WhatsApp and Instagram hit by service disruption",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWXVVa2lJZzA3Rk42ZXpneUQxLVNKdWpiQmRQUVFJOF9pTnU1RURXMWJ6RDA3UEJvMTQ2bGtvd3NZQlEtQ0h4SzZMbDJ2RXg0ZGt0eXpHTno2cTJ1dlRVQkR5dm9TZTZXcDJ3MDAtUG5aalp3NDYwTXIxdVJQRExzcnpIZHltcDhBOEtDQzZqYW9GcFU4Zzl6bVVncW9DaGlWSDJTUGxQbTlWaU9qX1JOUTFfRjdxU19aNjRMWG04alJfa2s?oc=5",
+     "date": "2026-12-14T08:49:29Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "thenational.co.za",
+     "title": "Outages hit Instagram, WhatsApp, other Meta platforms",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVzItYzQ4TTExWk0zQTVtVXFUUnM5dTRqWmY0UkhILS11TDlKLThrc0pIa2FLN0FCNTZLM01ZZlNJZFowR2NJeWZoNF9KUTFiRE1uQWh2d2wyOHFPelBZYmRZU3lWSWdPcTU2U1g5Qm1Jcl8zbllpUGw2T3NIMTU0dWpPaXk5YUhMdHRuM3BOSzJGTERKd3dKNFpR?oc=5",
+     "date": "2026-12-14T06:37:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Gulf Business",
+     "title": "Instagram, WhatsApp and Facebook hit by disruption as thousands report problems",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJLcDFIUWp2QjRhc1hlRWxRUTlDclY1TlJzdkpYWUZlN1NpWHhvMTlDdDVvbDl1UzJJVlNoaFVySHVhSUpTRTM3UWtTbjdoSVY4TUVZSFg5bUtoc3Bkc2VWcG5aOUQ3VVJtdzhfemRUZWYwczhPS21rUEdoV3Etb1lxNWJMRnQydm9xZzE2X2l3dkhRcU5YNXRBVkJuNWJmeFBxTExKV3ptXzFoWTZCVUdyUnNwRkxa?oc=5",
+     "date": "2026-12-14T05:55:43Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Kurdistan24",
+     "title": "Meta Platforms Face Service Outages Across Multiple Countries",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84RFUtRlR6SmpSUTBUcFBZaS1rbzR6eGZ1SEI2dU91amw4SXV5M3ZQcmpzd041a1RWWWlDLTZ1UUxxcDNrb3diSmlIbFlDMG5xMHF5dENB?oc=5",
+     "date": "2026-12-14T05:35:19Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -742,130 +1767,10 @@
    "cat": "service",
    "headlines": [
     {
-     "src": "France 24",
-     "title": "Thousands of users report disruptions to Instagram, WhatsApp and other Meta platforms",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN1FsUWRKS3RFTlZZR094MWhsV3MwTTJfb3FoRHdUZElCRFBqcXc0OGxVdTZfVGRYRHdZZlp0VzgzaDlhWVB4Si1MTGxZZkRrZndJVVBKQWJEcU1xSUhiMDc3Q19HTjVsMGFhOU81Y2ZfZ25CM2hBNFJzWGhYVVltQmxONC1WaXZySEdScXdQUTZBSi16OTJrMk44NDN6SnluWS1CUmpvMmQ1V3l0QWJxQTk0MkNSbVFhcnJQNTV0eEljY2JCMU5NbHZB?oc=5",
-     "date": "2026-12-14T09:12:54Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "The National",
-     "title": "Meta platforms WhatsApp and Instagram hit by service disruption",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWXVVa2lJZzA3Rk42ZXpneUQxLVNKdWpiQmRQUVFJOF9pTnU1RURXMWJ6RDA3UEJvMTQ2bGtvd3NZQlEtQ0h4SzZMbDJ2RXg0ZGt0eXpHTno2cTJ1dlRVQkR5dm9TZTZXcDJ3MDAtUG5aalp3NDYwTXIxdVJQRExzcnpIZHltcDhBOEtDQzZqYW9GcFU4Zzl6bVVncW9DaGlWSDJTUGxQbTlWaU9qX1JOUTFfRjdxU19aNjRMWG04alJfa2s?oc=5",
-     "date": "2026-12-14T08:49:29Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "thenational.co.za",
-     "title": "Outages hit Instagram, WhatsApp, other Meta platforms",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVzItYzQ4TTExWk0zQTVtVXFUUnM5dTRqWmY0UkhILS11TDlKLThrc0pIa2FLN0FCNTZLM01ZZlNJZFowR2NJeWZoNF9KUTFiRE1uQWh2d2wyOHFPelBZYmRZU3lWSWdPcTU2U1g5Qm1Jcl8zbllpUGw2T3NIMTU0dWpPaXk5YUhMdHRuM3BOSzJGTERKd3dKNFpR?oc=5",
-     "date": "2026-12-14T06:37:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "Gulf Business",
-     "title": "Instagram, WhatsApp and Facebook hit by disruption as thousands report problems",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJLcDFIUWp2QjRhc1hlRWxRUTlDclY1TlJzdkpYWUZlN1NpWHhvMTlDdDVvbDl1UzJJVlNoaFVySHVhSUpTRTM3UWtTbjdoSVY4TUVZSFg5bUtoc3Bkc2VWcG5aOUQ3VVJtdzhfemRUZWYwczhPS21rUEdoV3Etb1lxNWJMRnQydm9xZzE2X2l3dkhRcU5YNXRBVkJuNWJmeFBxTExKV3ptXzFoWTZCVUdyUnNwRkxa?oc=5",
-     "date": "2026-12-14T05:55:43Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "Kurdistan24",
-     "title": "Meta Platforms Face Service Outages Across Multiple Countries",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84RFUtRlR6SmpSUTBUcFBZaS1rbzR6eGZ1SEI2dU91amw4SXV5M3ZQcmpzd041a1RWWWlDLTZ1UUxxcDNrb3diSmlIbFlDMG5xMHF5dENB?oc=5",
-     "date": "2026-12-14T05:35:19Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "Nacionale",
-     "title": "Will Meta compensate you for the Instagram and WhatsApp outage? Not automatically",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRFIzSkVUYW5DUHNOUnI5ajlyUzc4R1RqTHVHOUhJU0FoMG1ZcHZLSl9sT2hKc2ZlS2FXNlZZaE84eE5EM2VydzBWWXAxLW1lbXVQRjd5UjFqc0hoS3FGYWZGeVl5OUZmXzBZRmZ4TkZlQlJIbmVxYUt4emxDTmczS1ZkdkRMMUw1NEFnX2x0d0xfQjNNTHBHcllNbFRIZjZRUnVKX1ROc29QUjh6WGNGVmVieFFaSndZeUJxUXdn?oc=5",
-     "date": "2026-12-14T07:17:08Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 7,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "Meduza",
-     "title": "British Prime Minister Andy Burnham accuses Russia\u2019s FSB of launching first-ever state-sponsored cyberattack on U.K. energy infrastructure last summer",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZFRKSXdiZWxSeXQ5T29PX3pGbEhzZ0MyMnFpT0JSQVZzMjk1Y05qRlVEdVNfU085M19kOWlpelBOeExaMURBV3p2d3lPcXIybzNKcWd2UVgtazVkclI4aGZ5MWxGLU51cFZfRjNPVUNtS3E1YWw2UjFGMzZ2VkY2Z2tsaWEzbHhsaEtZakZNWF9DZWptYzktLTNiQzZ2T0dRLW11MWF2RmlQVFI2eUMwMnpGUS1nb3M1RlUwNUQzRk1pbzNPSnhoc1B1eTVnemlSV3RFblZDZFVaM3NWdmtIWTRKSWtlVVlqZnFPdll1TEVQU3ZzYlFpelowelc3VkV0N201a9IBigJBVV95cUxQZFZPRVJvM3RpSjFrVi1Sbm5DbHRyWmtQQmFEUEFCeXJEUDA0OElKakh1MXZad2pUY25DeVAyaENMcGVVVFJMbGZsRTN6TGJXZi1naGpZamZBQnRETTJ1bUI0c3BsekExUXBDRzhfMzVJZ2xBTm9vMVdJelRYMURhaFhTMHdvZGNGWXlnVXNIUElXNXdnUG1kMFFjOVhUdFVnVktVQUF1OFluaDhoYm9PQVd3MVdDVEQwYXRZdmFhUkJFT0VnWUF0cVdwOUZsLUFzcVVLeUJvQ1pYYkl0YXRmdlE4Sm5VczR3clliS3F5YVFRcEhfeWhPaGZPd09VUnpMakRocm9FQlRiUQ?oc=5",
-     "date": "2026-12-14T08:42:00Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "CBS News",
-     "title": "Russia likely behind energy hack, British prime minister says",
-     "link": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/",
-     "date": "2026-12-14T08:27:23Z",
-     "desc": "The cyberattack, which occurred in June, was the first Russian \"state-inspired attack on U.K. infrastructure, according to Andy Burnham.",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Guardian",
-     "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-     "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-     "date": "2026-12-14T08:05:06Z",
-     "desc": "PM promises \u2018robust response\u2019 to first known attack of its kind against Britain by hacking group linked to FSB How \u2018FSB Centre 16\u2019 has escalated Russian cyber-attacks against UK Russia launched a major cyber-attack on\u2026",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "seMissourian",
-     "title": "British leader says Russia was behind a cyberattack on the U...",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOWpOMlg1bXpYcWxOY2h2NTJGNnVnZFFXM2R0YlFYUlk3eWdkbFdfNWdZei1TNjRxXzhVRjJmRlp0U0UyeFRKbWhONXZtaVJqN2VuTTFQbDhkUUpWc3RWZWY5RDFzVWJhU3RYOEdieE1oQkl1a1YyTTBObTJsVElQVk9QLURuSW4xWkNKNzVucU5aZWVnbE14akpfa2RYcGhESkF2ZVFPdW9WSFpVczlJMVphZmN6M3JKOUV6RDAxUDVqRE92M1NQVTh3?oc=5",
-     "date": "2026-12-14T07:26:37Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Reuters",
-     "title": "UK 'almost certain' Russia behind energy cyberattack, Burnham says",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hBSjVGSHFhRVhjWHkwR3F6NHZRNGw5Ui1WY2xyVTRCOFlfVVozUW9vRUlWbllOMEdDNFJ2Sl9BQlJDa01DcllXZFFia2FlT1VHWi1yZkZJMzhacWpfNVU3TGFzQWdid1J3VEpYTWFMcGN1NVQwZ1JjTnY5T3Vhd0xWRW5waWxWNU5tRU1oM2wwS1pvUG1zNlJmYVdySms2dGd6UEFhREdsaU1p?oc=5",
-     "date": "2026-12-14T07:18:40Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "WINK News - Southwest Florida",
-     "title": "British leader Andy Burnham says Russia was behind a cyberattack on the UK energy sector firm in June - WINK News",
-     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZ3ZQWDh3Qk53Uy1MTjhaRmlsbXEzazBheHY3aGpNcWJjam5wYld2eDFSV25vS05lSk5SX3hXQjZLNTM4cWNCdUhvY0FrdXB2cHdFV0pWXzJnNmk5dVdqTW5zVTJWbUJyTElsZEZ0RE5DXzdjZkRYMzNNa1g4MVdqNTF4YWhmMjJRTlFGVDl4ZldkS0tvWVo5UTJHWW5aS0RKNmVKYUlWNGtTOG1aaUZaVXU0MlB0cGxiSEpBSkx2TlMtSWNlYlRuS29lOEgyV3RBZEZiV19EMG9MSlFqaEd4cFhFYnhMWW5La09DbXowRkl2M0Y0Q2FibTI4Q2IwVEVSWFE4LVhyMTE4aXBsNHBZ?oc=5",
-     "date": "2026-12-14T07:16:00Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 6,
-   "cat": "service",
-   "headlines": [
-    {
      "src": "WSJ",
      "title": "Meta, Microsoft Suffer Outages Across Services",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5",
-     "date": "2026-12-14T08:37:00Z",
+     "date": "2026-12-14T09:25:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -880,37 +1785,37 @@
      "outage": true
     },
     {
-     "src": "Moneycontrol.com",
-     "title": "Microsoft global outage resolved after disruption; company says underlying issue fixed, service restored across all regions",
-     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWnRybUFvb2hkMFdWSTh3WGJheV9WVTZJSHhyU192Z1Q3LWJnVHFhcFFnZ0lxOWxYRkl0enVHUkUtNUhBcFlHUnppSzE5czdFOUNoMnlwSUg5TTZpcVh6Y2QyWnZRZ3d2cTRFeVM4cUQ2Z095cER2TG8xakU0RHRaZEd6cU1RSjRYTk9vdDkxc3N2RHJuYy0yN1I2bzl3VHRGSkp4Uk8yYVd2VVdJQW01enhmclpLQzNyLTJha0VMVktvRDRYdUF1N0RUY0lEQXBCY1VuNU5JQlBzY0hHX1VVZkFUSS01QzVrVGQtTDRIVGZ3dkFmRkkteEhCbmpUNVY0bFJWYTZFZy00aElnRi0wSA?oc=5",
-     "date": "2026-12-14T06:59:10Z",
+     "src": "The Times of India",
+     "title": "Microsoft outage: Company claims full recovery; says that 'affected resources had recovered and the rate",
+     "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPNFZ5N2pmdXNtUjdFLV9RWno1MEZxM0p2NmlJeTR5QVZYdVRPbmpUN2hrM1YwTExGY1NHYWUwajNyaUMxVW1HRlZDTlNKc08zaE0wSXIwWi1fTjl6MUtlRHJ0cnNuZ2hmMzFiTDRQd20xc19xQXdUaWlLWlRPdVFTMkZYZDJwNTVET1hHNlpYZXRaakxXU2wtTzdkS0VPOGhRall1cjhRYlM0TTZjUUdpTWZrVVZoNGV2aWRhOUcxT19DVW0wT0FLVjUtdzZxcXhSUzZzdkxRczE0dGhkcjMwNjNVMG9WT2k1YWFuNkZuc09MVGRac1BkS0lENmh6Y0VGY1lLeWRMc3ctMEFCSjNSclJkSDNDWG1HMXBnSGZLZmFMdlhDR3hjbjBHcXnSAbICQVVfeXFMT1VwUE9QZ052MmVoeEtDLWVrQ3F0d3N6U0hLY0ZyRHYzYlVlNFpJUFJFaW5xX0RfMmRJMHE1N0k5UlE1dGo3SDhrc19ZSHNPZXFQd0VQak9WSlJYLW1sdUlrS0pQR2ZENkhSTTVmaHcwTlpHQklhVU1oS1VnQnJzVW5Xc3BBODJoY0s0ZEUwc1g4WlltOHJOb2pJemtYblZScnFiOEJ5QmkwNUEzUmVDbVhkcVZvanhSSVhRb2JSclRsRG90WkJ5UG52WTFVb1pkQ1ZiMTh6WExGOUU3a3IyWGdONWF5dF9rcVJIZzliMDZtN3FtV0J0M2lfOVUyRHBfb1Vfb1dFVFpUMnQ3Ymg4QWhqblZDSlFweGEybGh4OWlXTjdnSFhfTDFVUExjckNFdXBB?oc=5",
+     "date": "2026-12-14T08:12:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "Investing.com",
-     "title": "Microsoft says Azure services restored after global outage",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcW5fMUtaWFB5RmFfUGxWc29ydEE3dmVyNk1ZYjNOc1J6MWtVejFrSlRhUUs3LWZ4TlVIcVEyZHRjelkxTjBWRXFOSTgxWHJfZlFJTTZRcUpMRzVQUV9vSG1ZUUVCXzJMUkV3MVJKbjBobndYZDNORUN0cGdJNVVjS0YtVEtuai1NSHdIRHdNUlNxS0lJbHJ5T0xMU0dIQQ?oc=5",
-     "date": "2026-12-14T06:33:03Z",
+     "src": "BBC",
+     "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wemdBeGx0NDYtN3FOZWUzUThpRGFQc2F4UWxJZ2NyWjVOZWJfTnpLZktXb29wZ0VqdlViaEp5ZHlpLTNyVVFRYUJad1JGX3Vwa2NfMng4dmEycU0?oc=5",
+     "date": "2026-12-14T07:54:07Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "Gulf News",
-     "title": "Microsoft Azure outage: From cloud servers to cancelled flights",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmtQb19tTm14S0xrYnFoNmhhSnM1T3p6RVo0UHlZVmtSdnRmTVlFUGlUQzVKWXdMUFBrS2lZSDlJdlZDcXN6MzRRS01rR1FyVjAydFctYjJVT0lnVW1ycXdRX3paNnhzSmtIa3FQRzRTbXR2YzVtaU1mWUI3V1BJcW9lTXlUY0kwdGpXbWo0MU04cmxJSi1wbV9Za3ZhME5qZjBMX0w3bjNnWExuRktz0gG_AUFVX3lxTE5KVk9HbzBFMGpCd2VjRWdXeFVqWUY0cnNFYml0SWpYWktEYndFTXZIeWRBeUJfV2ZBR0ZOWTRZS2duQUNRQUVJWUg2ckdLVFBRMFBlYWliMTQ1UTczc0lxZnFTMFNhSmFYUi05LWMwSDlWd0FlcEFZRGUxUExMZWIxYk5xYWtKel8yX2JvZHlmMHVqbGI0QllIU1YtQnFLNWk4NDhfT3FkZHJFaEowUURxMW0wam4ybkZmSUU3SDln?oc=5",
-     "date": "2026-12-14T05:44:54Z",
+     "src": "Bloomberg.com",
+     "title": "India\u2019s IndiGo Cancels Flights Amid Microsoft Services Outage",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRjI3U0xkSndRY2tCVDUwaHFHWnJZTlJsRXlqMExuNXVsSVRKSmgzamk3bV9XdGJENnZrNkNBR1dKcWNiTGhDQ0x3akYtVkVBRVpiZEwzYm1YLWdnMEJLTEdYa3lsaG1qS3NqLVFaZ0JQMlhhalU5X1NsUmh4UTZOY29HZHZsSlpGOEVQQ1RwZXJKSDNIQTZYLWY1UlFIc2c2a015M2VIQ2E2bG1OMlVKTU1R?oc=5",
+     "date": "2026-12-14T05:32:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "NDTV",
-     "title": "290 IndiGo Flights Cancelled Due To Tech Issues After Microsoft Azure Outage. All You Need To Know",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNc3oxNzBnVlNKVzhlQ2VqNUZoSFEtSFJuejhId0Q3a2kzX0l5U283ZE9JM09NamhrOVhpRUdiN19oYWhBOWEtSnQ0YVU3cVhXN1haYTNCeDVxZXdfTWhnQnBnSVlFSWkycTFUSEtGWGlJWXc2TTFVR25IU3pBVWM4VGdqR0F3ODVnRGpOMG5KOFkzRnlVMDZ0b2xfcmhvcDhua1N6X0tGbnBKWHdmd3p2cFFYXy1iNEktZHRURnhzcmJhRExNWHpkMXN5ZGMtMVZkNER5ZjE0NC1ZSDjSAeMBQVVfeXFMTlFmV2NMM0RFN0hLdTgyUHpkMTV5ZXpIM0UtUmhVbU9yUnJ2bmJtUHNVc3VUMDFvVkhxb1ZObi1zRU9BbWhZWjFiTUF4TURUenZCdldLdmc4ZjFYd2VDZF9SRXJBanMwT3R5SEtXRVN1WmZ3UjIxRzVDNHctaDctVmhZRzI3MmFhUFNxRTZtb2RDVFBpQlROOFRyaUh3YkZzMHoyWlBNZ09renBDRjE2dUY3eWh0eE5iQkUtWHBGOTJJQ0pWRHNiQno1ZWRrUU9IaEJ5RU12ZEdTblVWQWMwa25RUWM?oc=5",
-     "date": "2026-12-14T01:21:49Z",
+     "src": "CNBC",
+     "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWpYSkVlNDVNT2EwamhHUlJQLVllcWR0dEREdlZIMU43VjdTRzVWUURPMURNTnY5V1BSU09NUUVWU3NvbXBjT3JpdDFXVTh0VWJXODhUSGNtMlMxWS1zeDBqbkVKUmdwaGw3c1ktckNfN2FYdEM0dlV1MVRSR2FUTGRScGNiXzdGdHNFcNIBkgFBVV95cUxOakRvZDRzeGtaM1BfOVJsNnZObl9vS2NLVjhFTGM0SFlyWHZnS1pYaEdZYmdqYkRHV1g0QjUzWGpQYUJZd1F6dWZNMlppX1ZBNEYxY0JPOVpPcVdXZG1BSUFsLVBpQmxsOXNoOHFvWnVncC10UEhVTXJTT0hnZ2JIMFA0YU9Kc0RmZXo1X1VNVnpXQQ?oc=5",
+     "date": "2026-12-14T03:17:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -918,7 +1823,7 @@
    ]
   },
   {
-   "pubs": 5,
+   "pubs": 7,
    "cat": "service",
    "headlines": [
     {
@@ -964,6 +1869,66 @@
      "date": "2026-12-14T02:14:00Z",
      "desc": "",
      "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "NDTV",
+     "title": "290 IndiGo Flights Cancelled Due To Tech Issues After Microsoft Azure Outage. All You Need To Know",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNc3oxNzBnVlNKVzhlQ2VqNUZoSFEtSFJuejhId0Q3a2kzX0l5U283ZE9JM09NamhrOVhpRUdiN19oYWhBOWEtSnQ0YVU3cVhXN1haYTNCeDVxZXdfTWhnQnBnSVlFSWkycTFUSEtGWGlJWXc2TTFVR25IU3pBVWM4VGdqR0F3ODVnRGpOMG5KOFkzRnlVMDZ0b2xfcmhvcDhua1N6X0tGbnBKWHdmd3p2cFFYXy1iNEktZHRURnhzcmJhRExNWHpkMXN5ZGMtMVZkNER5ZjE0NC1ZSDjSAeMBQVVfeXFMTlFmV2NMM0RFN0hLdTgyUHpkMTV5ZXpIM0UtUmhVbU9yUnJ2bmJtUHNVc3VUMDFvVkhxb1ZObi1zRU9BbWhZWjFiTUF4TURUenZCdldLdmc4ZjFYd2VDZF9SRXJBanMwT3R5SEtXRVN1WmZ3UjIxRzVDNHctaDctVmhZRzI3MmFhUFNxRTZtb2RDVFBpQlROOFRyaUh3YkZzMHoyWlBNZ09renBDRjE2dUY3eWh0eE5iQkUtWHBGOTJJQ0pWRHNiQno1ZWRrUU9IaEJ5RU12ZEdTblVWQWMwa25RUWM?oc=5",
+     "date": "2026-12-14T01:21:49Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 5,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "1News",
+     "title": "Cyberattack cost Woolworths $218 million in lost sales",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTBOWHR6aXRHTHhaN1JjblBBRXBNM3NnUUZiTDYwZ1V2Mk1nYmJRazBxdE9zWWk5aGhLMVpBakViSWhURGFJSFg2Z3BGUDZUVnBQdGVfMVllYlU3Qk9LcGRpbE1vM2hJVUQ0eFVPdmNZcFRxdWxBeVNSVFd4dGNXYlRCMEtjbmRJalZqVENqWjFvRTQ?oc=5",
+     "date": "2026-12-14T10:10:52Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Japan Today",
+     "title": "Australian shopping giant Woolworths says cyberattack cost millions in sales",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLXJtcjVOTjN0UnM1MDN3ekdyV3B4amU2R1ZDTjYzbXJQb09KeW1hUTRyanBsWHlnVTllaWVjUFRrSVZTek9Gc1d5d2w0NnVDc2dkdi1Ick8zbnlIcHRINFZpSGlqNngxUEdTMlpYYWFMbmNwU1VWZm10YlFWRDJIbHNVQVR5dHJ1ZVF6NHZkNTk3OFlwbUJpR1VqaWZLaGtJQ0ZmLTlKY0h3Zw?oc=5",
+     "date": "2026-12-14T06:41:43Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "shattered.io",
+     "title": "Woolworths Cyberattack Dents Sales by A$180M",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYzBCXzFiYURhSW41azZKdU1KS1FWWmg1dDFUMmNSM3plaHJyZTFZZkJxQnl2bjdzY3hKM1JySGFZd3JlaHJTRmJVRTNEZEoxVWJaRmVGb19BTTJqenA5d0JQb3I0MWVHbjhHYmUyZUg3VXp1THVqd05ZS3ZQdlMyTUdYT1FjZWxtTkxmdDlB?oc=5",
+     "date": "2026-12-14T03:56:24Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Forbes Australia",
+     "title": "Woolworths cyberattack wipes $180 million from sales in six days",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX2FfQnJwMDZyWU10bm5SdldTcGIwSFJWNnVBVks0OEQ5VEU4NlVYRmRtMkJWM1VJNkZIQVNQZG5zcUNGYkN1dXZRWHktZ2pnbVI2eHc3a2ZuTTNRZlRUaUR2bl9xci1ocTZYYU5iaHBiZFZkSmZkQTVQZWVPVGEtOERpUm5iTEpjRzZJ?oc=5",
+     "date": "2026-12-14T03:20:15Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Arab News",
+     "title": "Australia\u2019s shopping giant Woolworths says cyberattack costs millions in sales",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMWx3VHJhOXpxLWhjT0RVa2FGaVdJNXBkaHJkSHlCOW5OMnF4SHUwX0ZyLWxCZmFEWFhmSE1hZmVBWG5ka0lydmhoV3g5TjQtSy15VndPTk5INGNPN3FybjRuWlhSSXNGYmU4VTh1YkZPcS14amtGTmZpN0EwYVdabzFhQnRPNExwT2hHT3BZYUh2dldyTVd2N3BYelB1VU12Zk9mZS0xMFlnSVBGQ1J4UjVqZFVTRVU?oc=5",
+     "date": "2026-12-14T02:04:05Z",
+     "desc": "",
+     "cat": "cyber",
      "outage": true
     }
    ]
@@ -1015,132 +1980,6 @@
      "date": "2026-12-14T03:06:01Z",
      "desc": "",
      "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 4,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "Anadolu Ajans\u0131",
-     "title": "Meta platforms recover after outage affects tens of thousands worldwide",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMmM0UG9HT0M0WnFiY2dJa0ZLT1NwenA2M3Y5X1J4V2g1Si1MU2k4WVk1OG9Qc1EtVkItM2hvR3NEY2pVUXNuVElzNTJnc1UwVkJuQ3kyX2RZcUVOWTZfX0R3Nk5QNndQcFdxMFk1eFp0TUdwenl2NnlEU1ppWVZvei1FX1ZxUmlaSFQyeFEtNHVIT1A5cVZqbExiaGQ4UXQ4U0JjZ0stT0xCUkpXcnFhN1hpYUlrS0o1VVVYN2dNQnY?oc=5",
-     "date": "2026-12-14T09:43:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "TVP World",
-     "title": "Meta services hit by major global outage",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOXd5R1pmM2N6aGNqbGZITWEyLXEzcFJRd0hBRGNuclp6V3A4ZTVuVl9jTWNNRjY0dTRHYVFQT1ZjbDB4aGJHSEJWdGQya0sxTnBYWXduWFJudWNOM2Iyc0sxMl9KNHlvRFlsQmhCZ2VwQXhRSFlHY2lieGJHVXJEd2NtWUNDMTFmNmV4VkR4czVaUG1WdHlYZlB1dmdVQ2pPa2EzSg?oc=5",
-     "date": "2026-12-14T08:27:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "TVC News",
-     "title": "Meta Services Hit By Global Outage As Users Report Disruptions -",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTjZhWWowd2Z6MjhyOHFrTzQ3R2g1LTRtamxqNW9ZNVhlMnRNOGFRbngzR3A4eHh6NzIyT3RGSkdqUFdYN0gzeDFja1QxM0VDWHBUdGNfbFd1MXpKMTBLLVdBN0JuMkYya1Btb185bVpJckZKRXNMeXM3SlR1N0Y0NTFEcllhUEx3dWpyMnctVQ?oc=5",
-     "date": "2026-12-14T06:20:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "ANI News",
-     "title": "IndiGo reports technical disruptions amid global Microsoft outage as Azure storage issues hit multiple regions",
-     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPM0M1MEpRNFUwS3REaW9CNThPb3ZSYzhlY0U5c2dSVEtwQmFyRkktbnVmcDZ5Q09saUhYaFZGLU5RWWVzeUN3c3VHZk1kdjFSclRoX3N6eVhOc0c3cXlFMm5hVHZvVEI2V3dKblpuMllsVjBPb2tpS0ZPRjg4dTlMdnpyQTVsdklnbS12cXZSU3BTd19pU0xwcjVoOE9NUWZVU2xpY1RUYlVMSjlablpXNG5rUllCZW1SUDV0RVNpdDVoa2RiN0x1YTdmcFZHeFpqVko1VFBWVEZWZFdOSXd5WEdEeXd6eHVmWnVUUmtSaU5TbU1XUk9HWG5mc1BxTHNMQm1vdWpR?oc=5",
-     "date": "2026-12-13T22:26:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 4,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "BBC",
-     "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wemdBeGx0NDYtN3FOZWUzUThpRGFQc2F4UWxJZ2NyWjVOZWJfTnpLZktXb29wZ0VqdlViaEp5ZHlpLTNyVVFRYUJad1JGX3Vwa2NfMng4dmEycU0?oc=5",
-     "date": "2026-12-14T07:54:07Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "Bloomberg.com",
-     "title": "India\u2019s IndiGo Cancels Flights Amid Microsoft Services Outage",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRjI3U0xkSndRY2tCVDUwaHFHWnJZTlJsRXlqMExuNXVsSVRKSmgzamk3bV9XdGJENnZrNkNBR1dKcWNiTGhDQ0x3akYtVkVBRVpiZEwzYm1YLWdnMEJLTEdYa3lsaG1qS3NqLVFaZ0JQMlhhalU5X1NsUmh4UTZOY29HZHZsSlpGOEVQQ1RwZXJKSDNIQTZYLWY1UlFIc2c2a015M2VIQ2E2bG1OMlVKTU1R?oc=5",
-     "date": "2026-12-14T05:32:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "CNBC",
-     "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWpYSkVlNDVNT2EwamhHUlJQLVllcWR0dEREdlZIMU43VjdTRzVWUURPMURNTnY5V1BSU09NUUVWU3NvbXBjT3JpdDFXVTh0VWJXODhUSGNtMlMxWS1zeDBqbkVKUmdwaGw3c1ktckNfN2FYdEM0dlV1MVRSR2FUTGRScGNiXzdGdHNFcNIBkgFBVV95cUxOakRvZDRzeGtaM1BfOVJsNnZObl9vS2NLVjhFTGM0SFlyWHZnS1pYaEdZYmdqYkRHV1g0QjUzWGpQYUJZd1F6dWZNMlppX1ZBNEYxY0JPOVpPcVdXZG1BSUFsLVBpQmxsOXNoOHFvWnVncC10UEhVTXJTT0hnZ2JIMFA0YU9Kc0RmZXo1X1VNVnpXQQ?oc=5",
-     "date": "2026-12-14T03:17:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "Hindustan Times",
-     "title": "IndiGo cancels 297 flights across India, revises schedule as Microsoft Azure outage disrupts services | India News",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaWd0MjlIVzZKZzBFNHJUVW5MQnZ6eFMyV2k5OWZxeF9zQXpqTkpBZGp6eC1TX19nc0d2ajVqdlVDYUhhaTFUbVB3NFByaEJKcHhETVFzR0syZ3p2aE10RHNHVHNURnFXUnRMeHJFVnRrYjVrc190RGZkanVSLUNXN2FLNi1PVkdTWk5yUEdYTzloOThlMG5TcUhTUmMwUE1ZRlE2ajljRWpyN2xJYXVadGNleHYtc0JEM1Z4MUN0aGVzdzB0UWhlTVJRZDFrUnFMYkE5MFFETG1nREtXa1A3R2VKcXFoUU44MHZhM1Q5U3c2RUlhUElRUURIUzQ1R01MRkHSAYcCQVVfeXFMTk1nQWdTaC10aFhkSGtRMmR1ZzFOSkR2blNyMTkxdUtjRGd4dXpVZlhJMTRzdUo4TVFpNy1seEhRSnd5WElXRktlX0NuRC0tdjkzRnBtcUhoWDAwV0JsRWFiUzlPLVRERWR1RFB5M09YdEFBbUNmR3Y4MURYX3BKSDZCMkNhNFVkd0UydnA0UDNtX2t2NFlPcFE1cXBNWnBGYndFN0NfWkpUak1JZGI1UW9rQWF3Tzc4NW9EUlBGZURWdHFKc2s5TUZ4RUJTZG80SVZsS1RBcTBYTkc0cV96VzBBRW4td19lYVgtXzF6NEd2TEJSN0ltRFo2ZUhnTnhsZ1dtbTUzMzg?oc=5",
-     "date": "2026-12-14T01:29:05Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 4,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "Arab News",
-     "title": "Australia\u2019s shopping giant Woolworths says cyberattack costs millions in sales",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMWx3VHJhOXpxLWhjT0RVa2FGaVdJNXBkaHJkSHlCOW5OMnF4SHUwX0ZyLWxCZmFEWFhmSE1hZmVBWG5ka0lydmhoV3g5TjQtSy15VndPTk5INGNPN3FybjRuWlhSSXNGYmU4VTh1YkZPcS14amtGTmZpN0EwYVdabzFhQnRPNExwT2hHT3BZYUh2dldyTVd2N3BYelB1VU12Zk9mZS0xMFlnSVBGQ1J4UjVqZFVTRVU?oc=5",
-     "date": "2026-12-14T07:34:36Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Japan Today",
-     "title": "Australian shopping giant Woolworths says cyberattack cost millions in sales",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLXJtcjVOTjN0UnM1MDN3ekdyV3B4amU2R1ZDTjYzbXJQb09KeW1hUTRyanBsWHlnVTllaWVjUFRrSVZTek9Gc1d5d2w0NnVDc2dkdi1Ick8zbnlIcHRINFZpSGlqNngxUEdTMlpYYWFMbmNwU1VWZm10YlFWRDJIbHNVQVR5dHJ1ZVF6NHZkNTk3OFlwbUJpR1VqaWZLaGtJQ0ZmLTlKY0h3Zw?oc=5",
-     "date": "2026-12-14T06:41:43Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "shattered.io",
-     "title": "Woolworths Cyberattack Dents Sales by A$180M",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYzBCXzFiYURhSW41azZKdU1KS1FWWmg1dDFUMmNSM3plaHJyZTFZZkJxQnl2bjdzY3hKM1JySGFZd3JlaHJTRmJVRTNEZEoxVWJaRmVGb19BTTJqenA5d0JQb3I0MWVHbjhHYmUyZUg3VXp1THVqd05ZS3ZQdlMyTUdYT1FjZWxtTkxmdDlB?oc=5",
-     "date": "2026-12-14T03:56:24Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "H\u00fcrriyet Daily News",
-     "title": "Australia's Woolworths says cyberattack costs millions in sales",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0xNNkJ5OGNGZU1xUkU4STlQc0tSUktQQWF5TENjSFF5a25iajNaZ05kY1RWdldiMVRFVnVxamtCZ3gyNTJzWU82MFRfRUJLckVBTEpDQXg2SkZSTHhOdjdkM18zY0dMT0NLdUpaYmNmYTVURmlfc2pmWEhtdUl5RDNIWllzbVRTMzJEaGpDZmRYdjNFMGZmR3VheUcwNUVLQ1FoU2p3?oc=5",
-     "date": "2026-12-14T03:19:23Z",
-     "desc": "",
-     "cat": "cyber",
      "outage": true
     }
    ]
@@ -1216,19 +2055,19 @@
    "cat": "service",
    "headlines": [
     {
-     "src": "Brighter Kashmir",
-     "title": "IndiGo Restores Systems After Microsoft Outage, Flight Operations Gradually Stabilising",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaFlveG9wVy1rYjEtb2h5Y3J2emNHQ21WV2tsMnc1dFZSQkUtSkg3Wi1HRUtHc2sxLUU3VTlGT3phN1Z1NDV1WHV1QmFjeEpTX21mVFR1UVhia2pKMmc1b21nOW5icENWNUdKc08wVzFiOGVjSURRWmlsRjZaNFZSdkdUdkFwZldaZEZDWUgtU0tZVG9LTnNuZ0hoSDFaTUZIcElyR1FaNThlNHNmLXI5bjVZREg?oc=5",
-     "date": "2026-12-14T08:46:33Z",
+     "src": "Howl.Link",
+     "title": "IndiGo Restores Systems and Stabilises Operations After Global Microsoft Outage | EquityBulls",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9nSXV4MDFBelVhOFk4aFVUaGJLU0pkZi1fVzkyb2hyRnBiTWc0aFVXQkRkQV9EVmpVMUpv?oc=5",
+     "date": "2026-12-14T09:11:24Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "Big News Network.com",
-     "title": "Systems up and running; services gradually stabilising, says IndiGo amid Microsoft Azure outage",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWmNoaTFZNFA5bzJSZWE4VEozNnhJM3N0N05YZzF6bmZLV3VrSVByRnJ3X1FMb2VlRDdyWGxGaWVtanN4a2ZXOTQ1ZndJeGtZZnpkUGNoZTdOMHo3a3lNVm9mX2Vqc1JQT1RNQjVqTW1SMjQyVFk3Zlk4b1ZkNjg5ZEo2aXQ1Vk5XdkZpc3pTdkxYTjVRVWk0OWJHd2x2b2VfS2NxazBpbkRYUmxpbi1RMUhYUDZkQWxIT1hWVWNmMmNRcTI0Vy1FY2tCVmpoTE5KVVBMM2Fn?oc=5",
-     "date": "2026-12-14T06:33:00Z",
+     "src": "Brighter Kashmir",
+     "title": "IndiGo Restores Systems After Microsoft Outage, Flight Operations Gradually Stabilising",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaFlveG9wVy1rYjEtb2h5Y3J2emNHQ21WV2tsMnc1dFZSQkUtSkg3Wi1HRUtHc2sxLUU3VTlGT3phN1Z1NDV1WHV1QmFjeEpTX21mVFR1UVhia2pKMmc1b21nOW5icENWNUdKc08wVzFiOGVjSURRWmlsRjZaNFZSdkdUdkFwZldaZEZDWUgtU0tZVG9LTnNuZ0hoSDFaTUZIcElyR1FaNThlNHNmLXI5bjVZREg?oc=5",
+     "date": "2026-12-14T08:46:33Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -1261,30 +2100,6 @@
   },
   {
    "pubs": 2,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "1News",
-     "title": "Cyberattack cost Woolworths $218 million in lost sales",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTBOWHR6aXRHTHhaN1JjblBBRXBNM3NnUUZiTDYwZ1V2Mk1nYmJRazBxdE9zWWk5aGhLMVpBakViSWhURGFJSFg2Z3BGUDZUVnBQdGVfMVllYlU3Qk9LcGRpbE1vM2hJVUQ0eFVPdmNZcFRxdWxBeVNSVFd4dGNXYlRCMEtjbmRJalZqVENqWjFvRTQ?oc=5",
-     "date": "2026-12-14T07:10:55Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Forbes Australia",
-     "title": "Woolworths cyberattack wipes $180 million from sales in six days",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX2FfQnJwMDZyWU10bm5SdldTcGIwSFJWNnVBVks0OEQ5VEU4NlVYRmRtMkJWM1VJNkZIQVNQZG5zcUNGYkN1dXZRWHktZ2pnbVI2eHc3a2ZuTTNRZlRUaUR2bl9xci1ocTZYYU5iaHBiZFZkSmZkQTVQZWVPVGEtOERpUm5iTEpjRzZJ?oc=5",
-     "date": "2026-12-14T03:20:15Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
    "cat": "power",
    "headlines": [
     {
@@ -1303,30 +2118,6 @@
      "date": "2026-12-14T05:50:41Z",
      "desc": "",
      "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "WLOX",
-     "title": "MDES system offline after agency identifies cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS2VXaE9xVnVaS3BYQUc1LWdOb05OTkRZaVh5R0NxNlpQNEs5REg5N0wwZHdRX3l1M3MtNUpDM0hEaTA5N21vVUNfWUtDanVDYzdLbGdRNUN0d1ZaSTRaOEJVQURLNlpmSXo5VzlHdWc5ZHUtdUFxU3pPUmtqZXM1WTFSLXB2MTRYcTd6WktlZVV3dw?oc=5",
-     "date": "2026-12-14T03:36:00Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "DeSoto County News",
-     "title": "Mississippi Unemployment System Offline After MDES Cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHBRdUlxS21hd2dMSnBCamZGS2c0amthbzRtNU5uNkN6MVloUnhPeWpOSTI3VE1lemtDdDU0VkNmTkhpaFlYaW9Td1c0VmIwZUVMVWVwbU9zcndsSzhHRzh1QzBXLXpWRXpUaHVTckE5dWJSWnFwREtkVUNyNnZOTWtIdXc1d1ljbXdZOTZnUkh1c093SS1rQ2JBS3RSTGtlbk9CazF0MTU1RkF2XzZGUQ?oc=5",
-     "date": "2026-12-14T00:47:25Z",
-     "desc": "",
-     "cat": "cyber",
      "outage": true
     }
    ]
@@ -1399,6 +2190,36 @@
      "date": "2026-12-13T13:05:18Z",
      "desc": "",
      "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Intelligent CISO",
+     "title": "Czech government cyberattack disrupts international consular and visa services",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRkxlUGVhd2tEYnAwQjk2WGUzSGhvOVg5WEVZa0w1S3luWl9sNHYxWUJKSTlJU1VHbFJPLTJxS0ctbnJtSWF6QlRsMTVXUm40blA0V0VzRm1QV3pEVjBaYWZRYzllVFhqaTF3SHVDT1gtM3hDRDFVTTgwdGoteVdFWGpES25KLUdyWTdJMXRiUXhFb0xkS1VuNUdtVU1LTDQ1QlFuWTBZai15U2lpYko5UnUyQkR2WGdtUTVsb25ycw?oc=5",
+     "date": "2026-12-14T10:06:12Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Breakingthenews.net",
+     "title": "Kremlin rejects UK's cyberattack claims as 'baseless'",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1VyY1lpdWhqVjAxUDFCU1RyOHNyTHZoUlZLMWRoUTlZTHhGVGV5NlF5OW9qYlpkVC1iV3pZdVpXUWhpb2NoLU9DeFBrYW1HTk1RalJvX1ZOYzd1UXZYbFNPQk5CWTlBZTJXYmR6ZWtwWXJvRjd6M0xZLWlJTGRWdXoxT1U5QWJCemNxSnJhUTZNMXA4ZjRwWmhtY2tXSzQ?oc=5",
+     "date": "2026-12-14T10:06:00Z",
+     "desc": "",
+     "cat": "cyber",
      "outage": true
     }
    ]
@@ -1522,10 +2343,52 @@
      "outage": true
     }
    ]
+  },
+  {
+   "pubs": 1,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "Silicon Republic",
+     "title": "Platform resilience under scrutiny as Meta, Microsoft report outages",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbS0tOFhJcm9EaDBTek1XVkJUc3VubnhCd0pNQ01kRVBrSVZ6OFZVZTJFam01M0xqLXY1N2hvWng4WXZNdmhPV0VvaW1YSlBXVGQzZmU3TEZIbHlieVA2TFdpdFRDMzROQzBvZkZwMk1vcmthS1hVUjJnVzd1N3pSX3JfVWFtb1QyeS0xd0Y2b1VTQVVkRTlORk9mZzJYTm5U?oc=5",
+     "date": "2026-12-14T08:58:57Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "internet",
+   "headlines": [
+    {
+     "src": "India.com",
+     "title": "Complete internet shutdown in 42 hours? Viral warning emerges after Microsoft, WhatsApp outages - Is the clai",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVFBCUVVGMFR5eXJXdXRTc1pfdS16VXF0YV9hZXNvb1FIQ0pqTmVscWQ4bDI3emw2YUhIUnhJVXRmVklKcS1WS0Q2ZWQ4cUlEMFZiemVQanlvckhCaVA3UkZaZ05WV3pDX2xzU2F6QnRSRVdPMjlfclluZWFMZ1ItbFhiMlFESEpLT25fRjhic3BGVkJPQ3kya3NTa2ZBWXRwTElLZmdBWmFON09YMXJfVndiT3FmMmVJaW5UNGt5aVFvdWtybFRlWU1KYWhkZkpvYWRjcWE5ZnA1c1UzU3Q0d1duczN2NVJL0gHuAUFVX3lxTFBQc1Vub3F4VG9iSGFBblFHTlgwU1p5TThlanJySVo5ekg2bTUzeGFJSE14V3prUkpfa04xeVlVLXpBa3pVVThCUWs0dGtuLTJxQXZKaHB5RURnN2ZmNXRwMklBcG5qOEFZS0tTMGtzXy16UTJxS3BheVp0enNITHhuam5hMThiZGFOcHpxRnV0OW1Za1ZmYzFxZzNmQjcwLUd1d3ljdzF3VlN5VDVRSXlmMVpMdW1UUUFyRTZaZHp1Wkk3TzRhZHVTOTJyalVvanpORko0S09oVUF2NTFLS1doc0RncF85ZWV4VjcySFE?oc=5",
+     "date": "2026-12-14T08:56:23Z",
+     "desc": "",
+     "cat": "internet",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "\u0426\u0435\u043d\u0437\u043e\u0440.\u041d\u0415\u0422",
+     "title": "Enemy attacked DTEK facilities in Dnipropetrovsk region: parts of Dnipro and Dnipro district without power. PHOTO",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTXRSTjZnX2U3WHFESjZoQUhGZDk3aEN2dk84YmJHLUxHRzdnV1dtNlcxS3k1eGtYWi1DQ1hIUHlZcUVCeDFWWlAxVHU3YXhkeW9PZjJPLWk5NHVER3FtaHZ4N25XaHdZaEtGSXBraGVVSV9iNjA1dW4zSC1ta0VoRHFmUHRWRXlWYnBiNThta1lydC1XS0ZYQU9FcFhEZVNZUFBRTENiMkd5SS1iZl9jbVV6aG9Ld3c1cU50QUlMQ0ZOVk5BN2Jpc3llTEZkeU0?oc=5",
+     "date": "2026-12-14T08:54:00Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
   }
  ],
- "failed_sources": [
-  "ioda_country",
-  "ioda_region"
- ]
+ "failed_sources": []
 }
