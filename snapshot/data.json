@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T07:30:19Z",
+ "updated": "2026-12-16T08:15:18Z",
  "counts": {
   "internet": 0,
   "services": 5,
   "hazards": 0,
-  "news": 27,
+  "news": 28,
   "correlated": 0
  },
  "internet": [],
@@ -45,15 +45,6 @@
    "indicator": "minor",
    "desc": "Partially Degraded Service",
    "incidents": [
-    {
-     "title": "Event Webhook Delays and Expires",
-     "impact": "minor",
-     "status": "monitoring",
-     "start": "2026-12-14T22:26:27Z",
-     "updated": "2026-12-16T06:46:35Z",
-     "detail": "We have observed the recovery of event webhook. For webhook posts that expired during the impact window, customers may request a data export for a limited timeframe through Support. We will provide another update in 2 hours or as soon as more information\u2026",
-     "url": "https://stspg.io/d000jmrv6mqf"
-    },
     {
      "title": "Voice Call Post Dial Delay From a Subset of Twilio Phone Numbers to Mexico",
      "impact": "minor",
@@ -109,6 +100,15 @@
    "desc": "Partially Degraded Service",
    "incidents": [
     {
+     "title": "R2 performance issues in Chicago, Illinois",
+     "impact": "minor",
+     "status": "investigating",
+     "start": "2026-12-16T08:09:20Z",
+     "updated": "2026-12-16T08:10:57Z",
+     "detail": "Cloudflare is investigating R2 performance issues in Chicago. Users may experience elevated error rates. More updates to follow shortly.",
+     "url": "https://www.cloudflarestatus.com/incidents/6owxhywx68cl"
+    },
+    {
      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
      "status": "identified",
@@ -121,12 +121,12 @@
    "components": [
     "Ahmedabad, India - (AMD)",
     "Albuquerque, United States - (ABQ)",
-    "Athens, Greece - (ATH)",
     "Arica, Chile - (ARI)",
     "Ashburn, United States - (IAD)",
-    "Annaba, Algeria - (AAE)"
+    "Annaba, Algeria - (AAE)",
+    "Bangalore, India - (BLR)"
    ],
-   "n_components": 72,
+   "n_components": 79,
    "news": []
   },
   {
@@ -425,66 +425,6 @@
  ],
  "news_reported": [
   {
-   "pubs": 8,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "KAKE",
-     "title": "Kansas unemployment system remains offline after cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR01RRXBvR3NGcFZfdHlKLUZmODN5RXQyMFA2UGtnWWtGaUZPdWhoVFhNdFRIbF80aFVoSXFrMDdlMkJRa1RXd2V1VXI5YVJNZjBQZzczYUh2Tm1FdHF2cTNaMEstYi1FWThkTi1fVExBZW43aFduWUk1dzVFdmNicXNPM2xGdWJpRVNHVWdtMm9FajYtdzlmVjZSdHVjUy11d2pzTl84U21rOFpSVjdMX21aMWI3eUdwVmJGMncwRTFfWEJTMXcwNkVGa0w2RlJXUVE?oc=5",
-     "date": "2026-12-16T03:02:52Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "CBIA",
-     "title": "Cyberattack Shuts Down State\u2019s Unemployment System",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSXdQYzdZUGstQmJETkVOT21GWEo2Y2s5OHdsQnFsOVlCWFMwcmlsU1N2Q2IwTWh0bHI4cWZ6S2tBdVNKS2JTbkZXM21Wc09wb2o3WUhyN3FPUDB3N1BtMHFxMkFPYWp0VXlQQkVKaDJzS2h1cVlQeFByeVYtMVVmSG9FV1dxOW9VVHV2WA?oc=5",
-     "date": "2026-12-16T00:23:32Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "WJTV",
-     "title": "Mississippi unemployment system down following cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3Y5TEJvc0hmZkNPMW5BOHBhSTJmZDE0NWtQektoSjNiV3FDbHlXemJKMVc1QXJiV25Cd0J5YVplMl9oTkNWdjVwWXE2dzlja29QanFyTlh1VEU0WHY5RG5GRlZKYmdLYi11Si1TYWpaMjRoYjdRcm9LU01TNERaVGVDMEdDcnFiTF9jY1BENkFBby1MS1RSRGY5RQ?oc=5",
-     "date": "2026-12-16T00:17:08Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "KSAL News",
-     "title": "AI-Driven Cyberattack Locks Out Kansas Unemployment System",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVjBuZFlJdDU3SEN0UXhHeG13YzZGVTNfQ3NkYWlMZFJyS1dMZ1RhdndnaEZ2NWlqMU96VmcxWjB6TWZabERadEMxQk1iSWVScEQyMC04MEtLTzhLUjFkUkVyN2twOU5DcE1NVXFPNzhtTHowTFlkVktOZTJkOGpDeGNzV2JoWkE?oc=5",
-     "date": "2026-12-15T23:13:53Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "KSNT 27 News",
-     "title": "AI cyberattack caused Kansas unemployment system outage: KDOL",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUkxONzRTMGlwZERNTFdRLWowcmdKQ3cya20ydTJzYi1RM09nQTJnM1BLeVFoeThCaUMwc0IySDdsRlNfd0pCOTRNcndwNF9kQ1BuV3JKVFp5cFBydnhacmdLejV2TW5BZm1rSU1LR3g2RG8wYVhYV1NhbFB4RWdqRzZaSE12T21FWjBNTXp2d1otNjIxQXZfZGV30gGfAUFVX3lxTFBmMWU4ZFhUUlNvS0x4bGhncDRDb1ZXSlZjWk5aaTFTOE5SUXhueHpNaVo1bUNtQXcwWHpZX3dCcFhlSWFCWHhPUTZYZGlUWHJjcks3VENPdjExZlo5UnNRMVBPTGZtQ3dfdFZ5Sl9DVHRaa1RTTThzb2hHU0Jsa0tCLThYZ0VDVnlFYjhDNWJiMV93TjFMRHBHNE1fclhOTQ?oc=5",
-     "date": "2026-12-15T21:20:59Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "sentinelksmo.org",
-     "title": "Kansas and 16 other state unemployment insurance systems hit by cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11amtuNWxpdXFaT29aQmhDRG9tOHBXLWkwZzNzR01CenloRktxOGFOSzRyWnJ0TjlHdDhlYVRYU1FXQTR2XzcyVFBLbGJTRTItZWp0S2VrYklsU0xtdjJ3aEVFRFZ3U2tQaXZKTDl4MVZWZ3M?oc=5",
-     "date": "2026-12-15T19:38:43Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
    "pubs": 7,
    "cat": "service",
    "headlines": [
@@ -540,6 +480,66 @@
      "date": "2026-12-15T11:22:19Z",
      "desc": "",
      "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 7,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "KAKE",
+     "title": "Kansas unemployment system remains offline after cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR01RRXBvR3NGcFZfdHlKLUZmODN5RXQyMFA2UGtnWWtGaUZPdWhoVFhNdFRIbF80aFVoSXFrMDdlMkJRa1RXd2V1VXI5YVJNZjBQZzczYUh2Tm1FdHF2cTNaMEstYi1FWThkTi1fVExBZW43aFduWUk1dzVFdmNicXNPM2xGdWJpRVNHVWdtMm9FajYtdzlmVjZSdHVjUy11d2pzTl84U21rOFpSVjdMX21aMWI3eUdwVmJGMncwRTFfWEJTMXcwNkVGa0w2RlJXUVE?oc=5",
+     "date": "2026-12-16T03:02:52Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "CBIA",
+     "title": "Cyberattack Shuts Down State\u2019s Unemployment System",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSXdQYzdZUGstQmJETkVOT21GWEo2Y2s5OHdsQnFsOVlCWFMwcmlsU1N2Q2IwTWh0bHI4cWZ6S2tBdVNKS2JTbkZXM21Wc09wb2o3WUhyN3FPUDB3N1BtMHFxMkFPYWp0VXlQQkVKaDJzS2h1cVlQeFByeVYtMVVmSG9FV1dxOW9VVHV2WA?oc=5",
+     "date": "2026-12-16T00:23:32Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "WJTV",
+     "title": "Mississippi unemployment system down following cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3Y5TEJvc0hmZkNPMW5BOHBhSTJmZDE0NWtQektoSjNiV3FDbHlXemJKMVc1QXJiV25Cd0J5YVplMl9oTkNWdjVwWXE2dzlja29QanFyTlh1VEU0WHY5RG5GRlZKYmdLYi11Si1TYWpaMjRoYjdRcm9LU01TNERaVGVDMEdDcnFiTF9jY1BENkFBby1MS1RSRGY5RQ?oc=5",
+     "date": "2026-12-16T00:17:08Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "KSNT 27 News",
+     "title": "AI cyberattack caused Kansas unemployment system outage: KDOL",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUkxONzRTMGlwZERNTFdRLWowcmdKQ3cya20ydTJzYi1RM09nQTJnM1BLeVFoeThCaUMwc0IySDdsRlNfd0pCOTRNcndwNF9kQ1BuV3JKVFp5cFBydnhacmdLejV2TW5BZm1rSU1LR3g2RG8wYVhYV1NhbFB4RWdqRzZaSE12T21FWjBNTXp2d1otNjIxQXZfZGV30gGfAUFVX3lxTFBmMWU4ZFhUUlNvS0x4bGhncDRDb1ZXSlZjWk5aaTFTOE5SUXhueHpNaVo1bUNtQXcwWHpZX3dCcFhlSWFCWHhPUTZYZGlUWHJjcks3VENPdjExZlo5UnNRMVBPTGZtQ3dfdFZ5Sl9DVHRaa1RTTThzb2hHU0Jsa0tCLThYZ0VDVnlFYjhDNWJiMV93TjFMRHBHNE1fclhOTQ?oc=5",
+     "date": "2026-12-15T21:20:59Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "sentinelksmo.org",
+     "title": "Kansas and 16 other state unemployment insurance systems hit by cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11amtuNWxpdXFaT29aQmhDRG9tOHBXLWkwZzNzR01CenloRktxOGFOSzRyWnJ0TjlHdDhlYVRYU1FXQTR2XzcyVFBLbGJTRTItZWp0S2VrYklsU0xtdjJ3aEVFRFZ3U2tQaXZKTDl4MVZWZ3M?oc=5",
+     "date": "2026-12-15T19:38:43Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "The Commercial Appeal",
+     "title": "Cyberattack hits Mississippi unemployment system. Will benefits be delayed?",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUERGU2xOV3g3RE5SWkdBRmJMdXpGbHdiS0hNWkYzNGFvUXdqNDh6UTZzZ1B5Z05NY3JjdXNrSU5sM1FmSm56aXg5SjhaeXd1NUI3RVJNd045WXhuYnlTVExVUjEyOFNwX295NVNaOXBXeGhmcGNRemtQLUlxRWRzd084dUdQeC00amdlRHdOamxPd1RJYzkyNnRhcXlLTmUwaWhLSjRLcU80NjFTcHUyZHFDTzNIeV9HMnZUaVNlS2puNTg?oc=5",
+     "date": "2026-12-15T18:07:00Z",
+     "desc": "",
+     "cat": "cyber",
      "outage": true
     }
    ]
@@ -795,30 +795,129 @@
    "cat": "cyber",
    "headlines": [
     {
-     "src": "DysruptionHub",
-     "title": "Cyberattack disrupts Omaha and Douglas County services in Nebraska",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRTRUZWF5c1ZrV3NvVVM4bGUzVVNFUUx3NXRlS0haSUFicmJIbHVzMHFUcjhER3BQRnR5ZHZ2VWV4X0RudmozQl9wN0hGWTVaOTBuNnp2SGZ2RlR3Y09lTDNsMGlkQ0cwTE1CdVFtZ2FxRDNFSXctdTZkdm5MdXlWOUMySzhvdWp5V3lueDRLWkI2QQ?oc=5",
-     "date": "2026-12-15T21:51:45Z",
+     "src": "Guardian",
+     "title": "Woolworths says online shopping won\u2019t return until 2027 after cyber-attacks",
+     "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+     "date": "2026-12-16T07:54:15Z",
+     "desc": "In a statement to the ASX, the supermarket giant says customers won\u2019t be able to order online until next year and suggests DoorDash as alternative Australia cyber-attacks: what we know so far Reader callout: tell us\u2026",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "France 24",
+     "title": "Australian Woolworths says cyberattack-hit online shopping won\u2019t be fixed until 2027",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUzNfa1NzUUF0NmdBd3NNTklaZGJmMUk0Wk9CRGMzMkpjVGo4eUdrQnBMRHBSTFJjWE96RE9GR0ZDMjFybjBZMHVTU2hFODFMSk0xb2M0Q0JVbGl4c01kNGFtd1pQMkVTUWZkM0laaDBIbWljcnNUY0k5WkpiZUNydlhJQS1YdDVxc3YwRDY0NHdvWkVfUWt4OXpYUUN0LW5LaXFxUGlsR1BoRklTazVBRi1fTVZrYTd4X2dGcjZYeUR2X0ppb3I2V0w0M2paeWM?oc=5",
+     "date": "2026-12-16T07:52:41Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
     },
     {
-     "src": "Nebraska Public Media",
-     "title": "FBI investigating cyberattack on Omaha, Douglas County IT systems",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaERhNjA4VkU0aC1Ub0R4VEhSZUNsZkt2VUFtN3RtQzlVRkRmWUxobWdlYjYxOVRhLUQ1MWptMHY4SmRBU1dreVdSWVBCOWtlZy1uMEJDU1BSZDlsNTJzOXp1clU4ZHFfcGd2aGt3eVlUYXlmVTQ3QTVKb1NKYzh2SWNQT3lEYm9weTA2WkVDVmVPeENfZU5uSE5KVTczZ2htMDlUdnFHZmJmT3dZcjhaYlFtWDlfU2JfTGM0?oc=5",
-     "date": "2026-12-15T20:57:24Z",
+     "src": "Reuters",
+     "title": "Australia's Woolworths delays online shopping restart until 2027 after cyberattacks",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS0xMbmM4bHdiOU9oR0NnS3lYdVJnZzRoVjZMazhyZzJNRVd4UFRkak5LRl9zcGxGeUltMFV5ZHlaYUpBdWV2bWNCTE1KNVJZeEhsWTlnUTE2VmVvbWxXaXBUMFdOTHhDYzg4M2liRktIRTVsWXBmZ1Fsb0M5QkI4N3M2RGhpeTNVTXhyaTdBUDQ5WjRQcjFoWEJtYXdocTUtT29rNkJac3RMWGFtRmNiQUdVTFFxZkU5cFpSU0pIZzVOdw?oc=5",
+     "date": "2026-12-16T06:27:44Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 3,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Startup Fortune",
+     "title": "Burnham warns an AI cyberattack could stop people reaching their bank money",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWE5hQ2Y0Q1hpQXF4UHl3UzJxSFVaWFo0Rmo4ZURVclRzdHVSdkVEaHZBOW1YR0l4Q3JITTBLVldDOE5wSEQ2bDUybzlqZ19adnZJWHpLZ1Y3X2ROMFlGMWxvRmN2a2QyTTAybWJTODE5bGdqa0Zab0tVRXBsaC1Uc1NtbGg5UnNYd25XVjVxQUk5VTFaZUN5amxsaG43NmVJbjVjOWtR?oc=5",
+     "date": "2026-12-16T07:50:39Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
     },
     {
-     "src": "KMTV 3 News Now Omaha",
-     "title": "Omaha and Douglas County network outages disrupt internet, phone and printing services",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTWpjMXRjSlBFWWFLV3IxTk54UC14X1o4c1lzZTFiVnhENV9ubldIWUxmX0J1R3dZV0M0dWNTV2JlTG1sTFNyb01JaEtscWItejNWR2hMdnlobU1IRWlyN2lTMXhfX20zQnpvRXBmOHhEX0dWZktSS1hSZVItcURzNE1IR0xDV2JIcGhxLXNSMm5DZUUyemgwWl9XWUU3RkFFWjZQV2VoWTVzamJuZ1d5M0dqc3otc1pvUUtiZzUtam9Idw?oc=5",
-     "date": "2026-12-15T16:32:03Z",
+     "src": "POLITICO.eu",
+     "title": "Burnham says UK bank withdrawals could be cut off by cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaERwNldZeVZYNjVTbVJfSk4xMWR4cVNycE9EemRsLUtsa0tzMVJtTGtVYTNXdEVDaWtleU85VW1YVlYyMXVVU21sSTIzTVRITWVGcG40c1h6c0ZrUzB0cnBPRkdMMzljd1pDZkk3VzBSVFJONE5WQnJ3OWhFeWljWHhQQkdfSS03ZHl4ZnNR?oc=5",
+     "date": "2026-12-16T06:06:55Z",
      "desc": "",
-     "cat": "internet",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Guardian",
+     "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+     "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+     "date": "2026-12-16T06:02:47Z",
+     "desc": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy\u2026",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 3,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Reuters",
+     "title": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
+     "date": "2026-12-16T07:44:19Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Al Jazeera",
+     "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+     "link": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+     "date": "2026-12-16T06:40:21Z",
+     "desc": "Prime Minister Anthony Albanese calls a virtual meeting of state and federal leaders next week to discuss the breaches.",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "The Defiant",
+     "title": "Allstate Links Outage to Suspected AI Cyberattacks",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbjhtR2FiOFZYSjJNNGd0WUdCdnFDQ2NZS0lfUEZrWlNMd1IwaFA5YmlwZEtEMFpjeUZkTElLcGt6LTVlUnZHbWZoXy1qRjdsTzJ5TXFldFB5cE9GSE54TDh6bnVCMS1FZ2dZVkIwMDJsTWt3elhkWDFReG9YU2QxdW8xODFBSVRJRkFFZg?oc=5",
+     "date": "2026-12-16T00:04:22Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 3,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Trentonian",
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia\u2019s Woolworths grocery stores",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10eHM5cTNHdVdqMGtuLU83MVhWdjZvSHVHSWo1eTBmU1FpSEdIaGpqVEFCZ1lrUVRPVnpMcUxyUk9icmJzeThXOG5fa2wyTlpDVnFyYzVFbExLa1ZxUi1MdGZnZExGWUlIdVFfVmlCbHFXNG8?oc=5",
+     "date": "2026-12-16T01:05:20Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "NBC News",
+     "title": "Australia\u2019s largest grocery store faces some empty shelves after cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM1BuMktIRWFzT3JWN2VleGRHS2R5R2loR1ZjS0dkcXlPN1NxSTlWMUJYMXZObHNVMktUanNkS3hLSEgxcHRiVTROYnVpSVZmdTRLTXBLek55bXVkWWg5UGY3TUZPWC1YUUJFZmlfTFVtMEdpTTk1ZF9wV0dpbC1LcDV5SUF1NGNJNHF1MGYtd0dBNzJsTkJBaVFGRGNFTFVzNzRwLVVET0hMYmFmZHdaLVlKczBvLWl5d2s4?oc=5",
+     "date": "2026-12-16T00:47:02Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "NewsNation",
+     "title": "Cyberattack on Australian grocery store leaves empty shelves",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNFlyTXVlNVBtLUZUQnJtd0xSMUkwZmhKRVlQclppLXdHb3BMUWdRSGs1UHFaYkJ2WnRVZXM3dXFmc2trS0hEdTl0TUlRTGhYMW4xR2luR2xYZ3pqVlhnTTlpVzE0azNlYXBDdlNuYnZUSmRVMGlmOHlqaFNMU2lLVkQ3TkZIbnp3WVRCT1FIQTZDdk9DMk9z0gGcAUFVX3lxTE13ZXliRHRhT09YeFF1cFhHdUlMNmlKcjVVWUplYzFxWEVKaGNERmh1V0FtVFRSSk1GOXNrOTg5ZThqSVEtbWNyN05qU3BxQnFzRVBtUkRMNW1zM0FUS3MycnhFSjJJRW9Yb2txclpGNE15WlBSbmh6N3JlaDFMZElvc0xCRjZyZk5BZ3RDMVhrcERhcFRaalVyZEFQVw?oc=5",
+     "date": "2026-12-15T23:11:56Z",
+     "desc": "",
+     "cat": "cyber",
      "outage": true
     }
    ]
@@ -891,30 +990,6 @@
   },
   {
    "pubs": 2,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "Guardian",
-     "title": "Woolworths says online shopping won\u2019t return until 2027 after cyber-attacks",
-     "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-     "date": "2026-12-16T07:24:19Z",
-     "desc": "In a statement to the ASX, the supermarket giant says customers won\u2019t be able to order online until next year and suggests DoorDash as alternative Australia cyber-attacks: what we know so far Reader callout: tell us\u2026",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Reuters",
-     "title": "Australia's Woolworths delays online shopping restart until 2027 after cyberattacks",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS0xMbmM4bHdiOU9oR0NnS3lYdVJnZzRoVjZMazhyZzJNRVd4UFRkak5LRl9zcGxGeUltMFV5ZHlaYUpBdWV2bWNCTE1KNVJZeEhsWTlnUTE2VmVvbWxXaXBUMFdOTHhDYzg4M2liRktIRTVsWXBmZ1Fsb0M5QkI4N3M2RGhpeTNVTXhyaTdBUDQ5WjRQcjFoWEJtYXdocTUtT29rNkJac3RMWGFtRmNiQUdVTFFxZkU5cFpSU0pIZzVOdw?oc=5",
-     "date": "2026-12-16T06:27:44Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
    "cat": "power",
    "headlines": [
     {
@@ -972,46 +1047,22 @@
   },
   {
    "pubs": 2,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "POLITICO.eu",
-     "title": "Burnham says UK bank withdrawals could be cut off by cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaERwNldZeVZYNjVTbVJfSk4xMWR4cVNycE9EemRsLUtsa0tzMVJtTGtVYTNXdEVDaWtleU85VW1YVlYyMXVVU21sSTIzTVRITWVGcG40c1h6c0ZrUzB0cnBPRkdMMzljd1pDZkk3VzBSVFJONE5WQnJ3OWhFeWljWHhQQkdfSS03ZHl4ZnNR?oc=5",
-     "date": "2026-12-16T06:06:55Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Guardian",
-     "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-     "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
-     "date": "2026-12-16T06:02:47Z",
-     "desc": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy\u2026",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
    "cat": "service",
    "headlines": [
     {
-     "src": "Mashable",
-     "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-     "date": "2026-12-16T04:41:45Z",
+     "src": "LiveChennai",
+     "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1RHdnN0Y1cmpETUtkOFFtX1l6Y2daV2txeW83MTZxNzRvcVFTcXRxWWk1NUtZdk5jVzNEQVZxczlqZnpYMnNxSXVXai1qcmJScmtwdkNKMXJrTTZGcG8ySWRjcnJhajh6S1FDZWZUOURydw?oc=5",
+     "date": "2026-12-16T05:40:38Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "LiveChennai",
-     "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoZTNFbG5GWkdzZlJmd24ydVFSZ3BZVXF4cTlWdFhJMnRZVnJEVjZlOERrRGtpUGV4anYtUll2dzFxYW9IQVlUUVNCUEdacS1rZVZhZE4yUjFyanYzaXBIYVYtU1dKUm9rcmpXUHV5VHVKTzg?oc=5",
-     "date": "2026-12-15T21:05:51Z",
+     "src": "Mashable",
+     "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
+     "date": "2026-12-16T04:41:45Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -1069,30 +1120,6 @@
      "title": "Officials confirm Omaha, Douglas County system outage caused by cyberattack",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaEJ2S2RuaDE4V1VoeGtwd2RtTmJua1VrVkQ1VzQ4dmZXLXBCZE9nemdMS3NPN09Baml6Mmp6WWhyZm1kNFRXM1QtYW9EcDdZbFQwQkFDUTBEWDFfdnFOTFNZWDZBdEVpZ2d0dHNKWkpJTDVaT2pCbnUxcnpTa3FTOFR5QTZBYmpUd2Q2Unc3WFdBejE1clFiZnBTaUtoVy00TU9oOXQzX051dEk?oc=5",
      "date": "2026-12-15T16:16:00Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "NBC News",
-     "title": "Australia\u2019s largest grocery store faces some empty shelves after cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM1BuMktIRWFzT3JWN2VleGRHS2R5R2loR1ZjS0dkcXlPN1NxSTlWMUJYMXZObHNVMktUanNkS3hLSEgxcHRiVTROYnVpSVZmdTRLTXBLek55bXVkWWg5UGY3TUZPWC1YUUJFZmlfTFVtMEdpTTk1ZF9wV0dpbC1LcDV5SUF1NGNJNHF1MGYtd0dBNzJsTkJBaVFGRGNFTFVzNzRwLVVET0hMYmFmZHdaLVlKczBvLWl5d2s4?oc=5",
-     "date": "2026-12-16T00:47:02Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "NewsNation",
-     "title": "Cyberattack on Australian grocery store leaves empty shelves",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNFlyTXVlNVBtLUZUQnJtd0xSMUkwZmhKRVlQclppLXdHb3BMUWdRSGs1UHFaYkJ2WnRVZXM3dXFmc2trS0hEdTl0TUlRTGhYMW4xR2luR2xYZ3pqVlhnTTlpVzE0azNlYXBDdlNuYnZUSmRVMGlmOHlqaFNMU2lLVkQ3TkZIbnp3WVRCT1FIQTZDdk9DMk9z0gGcAUFVX3lxTE13ZXliRHRhT09YeFF1cFhHdUlMNmlKcjVVWUplYzFxWEVKaGNERmh1V0FtVFRSSk1GOXNrOTg5ZThqSVEtbWNyN05qU3BxQnFzRVBtUkRMNW1zM0FUS3MycnhFSjJJRW9Yb2txclpGNE15WlBSbmh6N3JlaDFMZElvc0xCRjZyZk5BZ3RDMVhrcERhcFRaalVyZEFQVw?oc=5",
-     "date": "2026-12-15T23:11:56Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -1221,6 +1248,30 @@
   },
   {
    "pubs": 2,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "Inc.com",
+     "title": "Principal Says Its 401(k) Systems Are Back After a 12-Day Outage. That Hasn't Stopped 3 Proposed Lawsuits",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORllkamR1WGRaSHZqalJ6WXhoZUhXV0lkSDFhYXQySWY2ZXlqekZJTzBfNDRsX2lLbmpRMXgxUjFpajBsbXpCby1nbTIxRlF6cS16S0dJSGdfSmZINUZ3dldxUzBGemlMXzJNT1h0OWMtMnF3dDRtWURVN1dpbkdEdzBaX1BjeVdRcDVMTzgtd2wyVHdLUGpPc3FXOA?oc=5",
+     "date": "2026-12-15T19:37:40Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Digital Boom",
+     "title": "Principal Outage Update: Systems Back Online, What Works Now",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PNnVvamc0RVYzRmhRaGp1dTRjUDgwRkdvMFBhdk56aTVEVGtxbzI2TU1Yb3R2WjdLNHdRbWxRQ0F2MGRGS1NjdkpPRFRBVFh1dHVzNWJKN3U3bkU?oc=5",
+     "date": "2026-12-15T13:11:12Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
    "cat": "internet",
    "headlines": [
     {
@@ -1245,24 +1296,42 @@
   },
   {
    "pubs": 2,
-   "cat": "cyber",
+   "cat": "power",
    "headlines": [
     {
-     "src": "The Independent",
-     "title": "All the major organisations and businesses hit by recent cyber attacks",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUNXN2hVa0xER2FzS0JOaVV6emFKUm13QkhsTTh3YXAtb2t3Yk5OSG5ZRDVuamJrVndLX3M0MG5xTXVjYnJaVm5RUTN4cDBwWktpQjc5a3poa0Z5OFBfWHl3bDZMYXFDQXJXbzAwZjhHejV0Nnh2d0N3NS1oVTZ0V1VaT1dlVFNyUWUtRkJHTHlBUmhpSnRKWjVQMEt3NGxGUkswZ2RDekY?oc=5",
-     "date": "2026-12-15T11:57:00Z",
+     "src": "Patch",
+     "title": "Thousands Without Power In San Diego's North County",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMlhOdTZPNndSX1dTTVhaTmIyWFBpd043aW9lT3BYMmhMenIyTGlpUWtwdS0xc0dFZlowUjJaNWgyeHBJN0dJSTBKR21pNGNwT1hCcF9sUl9FdWZlLVdXNXd5VjFBRHZrOEVIeHVJUl9YRWZCOUd6c21hVi11cWNjWWZIUDlPMWlUYzBxNy1rZ9IBpAFBVV95cUxPcUlqQ01VM2xXQjFBVFM5SUZoaWhlOEJ4RlAtbEljSnFoUjBZUVhNWnBkXy1yeXVncFV6WU1iMlJtRWxONURHakktVWc0Z0ZLN3RsekRaYmxjU1ZDbkJzZGh0NlAyZ1FsQ2RtcnpUREM2OXo0UzNCMnNnVW5CVkZZb2M2T1ZXT0pOZUduejlxdm82cTdVeVdPT0FXcHd0d1lmSDdXYw?oc=5",
+     "date": "2026-12-15T16:28:56Z",
      "desc": "",
-     "cat": "cyber",
+     "cat": "power",
      "outage": true
     },
     {
-     "src": "Silicon UK",
-     "title": "Meta, Microsoft Hit By Major Outages",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0SEFJQ3M5WmVsMG5XeFo0ZkhHSHM5UFNsWkJNSThpZ2U0WUMtX0dUcXRYZFJlbDlzN0FUcXA5X2NCamtmYVBwZE9PSDY1cWtiMjM3bW5tSVhJNnhkYmxPOWQ3dEF3VG0tVFVwUEFn?oc=5",
-     "date": "2026-12-15T08:00:27Z",
+     "src": "Electric Choice",
+     "title": "Tarrant County Power Outages \u2014 16 Without Power",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KYzQwX3pmSGFUQnlQaW5NN2tTOHhwOGh3NEVDRGZXN1pLZUQtclVrUHI5dHJtU1ZwVVZqYlJlUkdJQVpfaHVmSWJDYnJNRWFqaVhnWGs3OW5qZjJUUE1tdjJuNVFaUHNxSDVHNw?oc=5",
+     "date": "2026-12-15T12:44:20Z",
      "desc": "",
-     "cat": "service",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "Electric Choice",
+     "title": "Harris County Power Outages \u2014 1,121 Without Power",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81cTB6eWxuSmhWX3JtSG93c3Y4V3prUWgzbnNqMTZLLTVGaklEQ2RnSWh1dmdkOGpaUVI4Qk5jUkM5YmM5dEZqbF9LQmlNc1dOMkVOZUVKdnJ2WXljUlBOcHI1N0s1WUtjN3U0?oc=5",
+     "date": "2026-12-15T12:28:03Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "Electric Choice",
+     "title": "Dallas County Power Outages \u2014 847 Without Power",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TR1VlQ2VZWUowU2h5bVM1T2xydlo1b2E5a1Z4Y1RlaWxHMDBjcVdLNmJVQWRrNXI2QWhUMWJXejg1VGZYbi1yNTM3WjRjNVpoV0NNY21qR2RiLUdBOW84X3MtU1dod3hpU2dr?oc=5",
+     "date": "2026-12-15T11:00:18Z",
+     "desc": "",
+     "cat": "power",
      "outage": true
     }
    ]
@@ -1317,45 +1386,30 @@
   },
   {
    "pubs": 1,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "BleepingComputer",
-     "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-     "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-     "date": "2026-12-16T07:19:18Z",
-     "desc": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "Guardian",
-     "title": "MPs \u2018deeply disturbed\u2019 UK\u2019s has no plan for food supply disruptions",
-     "link": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
-     "date": "2026-12-16T07:00:31Z",
-     "desc": "Warning comes as climate breakdown and cyber-attacks pose serious and growing risks to food security MPs say they are \u201cdeeply disturbed\u201d to learn the UK government has no plan to deal with severe disruptions to food\u2026",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
    "cat": "power",
    "headlines": [
     {
-     "src": "Ipswich Star",
-     "title": "Three men banned from Ipswich restaurant after power cut forces evacuation",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTldvVG9YMy1ITVlpeFlPNndxTWZ4RWp6UGdtN3ZCWjFXU1RsM1FENDYxTHYxb3c3SjBiRGo1VXRRYW84cnh0akdtRjFXQUVkeE1ROEw0MjRCSjFWN3FFMVlvdFNxZ2pranZxQlhPSnhJcnpiN1h4QjFrWUtQVTNfR0NmTXFCYmhZNzF3RG44X282MnZY?oc=5",
-     "date": "2026-12-16T07:00:00Z",
+     "src": "Daily Mail",
+     "title": "Canadian government publishes emergency guide for digital blackout",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa2tkMXlZZG01M2hxdEpPakRFQmotSUJ6RUtUTklHbl96QkJIeFVCb2p2QnJMVWdSa1JIWmpEMlJBWjdvbzZUSmRPamQteUpqQ1A2bzB5N2kzNjhlZVVoYUV0dUV5YUJmVWpTTjFZSXRGSTNfWVFVbVlDZ2ZWdkoxRVpnc2tJNGFhNHJCOVBvejE0YmdwUlVvNGhPcHA?oc=5",
+     "date": "2026-12-16T08:02:11Z",
      "desc": "",
      "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "France 24",
+     "title": "Australia's Christmas harvest in chaos after supermarket cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzhETVRVLUFVY0xFWF95TlJUaE9BS09BRlFTN2t3REdUd2E5RGxZTUI5R0N2X1VmSDBhaEZzSVZSQTFPME9xS2tWa0VFczFka3YwREZBWFVBc0dhUzlGT3Z2Y2p3QThTOWRicGZlSTN2RzhLcFRNQ184LXFnaWZqMHNsVy1icGNNakdJcmtkVm96UVVYd2duWGh2U2J6UkpjTHV4VjUwX0JwRG8wZ3dBaWc3TWNMZw?oc=5",
+     "date": "2026-12-16T07:43:28Z",
+     "desc": "",
+     "cat": "cyber",
      "outage": true
     }
    ]
