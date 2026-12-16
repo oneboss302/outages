@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T19:30:21Z",
+ "updated": "2026-12-16T20:00:22Z",
  "counts": {
   "internet": 0,
   "services": 6,
-  "hazards": 1,
-  "news": 22,
+  "hazards": 0,
+  "news": 25,
   "correlated": 0
  },
  "internet": [],
@@ -74,11 +74,34 @@
     }
    ],
    "components": [
+    "SMS, Europe",
     "PSTN",
     "Mailsend: Comms API",
     "Voice, Latin America"
    ],
-   "n_components": 3,
+   "n_components": 4,
+   "news": []
+  },
+  {
+   "name": "Box",
+   "url": "https://status.box.com",
+   "indicator": "minor",
+   "desc": "Minor Service Outage",
+   "incidents": [
+    {
+     "title": "[Critical] Issue with Microsoft Online Powerpoint",
+     "impact": "critical",
+     "status": "identified",
+     "start": "2026-12-16T18:19:43Z",
+     "updated": "2026-12-16T19:33:29Z",
+     "detail": "We are continuing to work on a fix for this issue.",
+     "url": "https://stspg.io/tc4rmlwp1092"
+    }
+   ],
+   "components": [
+    "Microsoft Office Integration"
+   ],
+   "n_components": 1,
    "news": []
   },
   {
@@ -87,15 +110,6 @@
    "indicator": "minor",
    "desc": "Partially Degraded Service",
    "incidents": [
-    {
-     "title": "Elevated write errors for R2 Object Storage",
-     "impact": "minor",
-     "status": "monitoring",
-     "start": "2026-12-16T18:10:34Z",
-     "updated": "2026-12-16T18:10:47Z",
-     "detail": "Some customers experienced intermittent errors when uploading objects to R2 in the San Jose and Phoenix storage regions. Write error rates have returned to normal, and we are monitoring for recurrence.",
-     "url": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg"
-    },
     {
      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
@@ -114,29 +128,7 @@
     "Bangalore, India - (BLR)",
     "Belo Horizonte, Brazil - (CNF)"
    ],
-   "n_components": 68,
-   "news": []
-  },
-  {
-   "name": "Box",
-   "url": "https://status.box.com",
-   "indicator": "minor",
-   "desc": "Minor Service Outage",
-   "incidents": [
-    {
-     "title": "[Critical] Issue with Microsoft Online Powerpoint",
-     "impact": "critical",
-     "status": "identified",
-     "start": "2026-12-16T18:19:43Z",
-     "updated": "2026-12-16T19:24:29Z",
-     "detail": "We are continuing to work on a fix for this issue.",
-     "url": "https://stspg.io/tc4rmlwp1092"
-    }
-   ],
-   "components": [
-    "Microsoft Office Integration"
-   ],
-   "n_components": 1,
+   "n_components": 67,
    "news": []
   },
   {
@@ -374,16 +366,6 @@
  ],
  "hazards": [
   {
-   "kind": "Blizzard Warning",
-   "title": "Blizzard Warning: Aleutians East Borough",
-   "when": "2026-12-16T12:46:00Z",
-   "level": "red",
-   "url": "https://alerts.weather.gov/",
-   "place": "United States",
-   "detail": "Blizzard Warning issued December 16 at 3:46AM AKST until December 17 at 9:00PM AKST by NWS Anchorage AK",
-   "news": []
-  },
-  {
    "kind": "Earthquake",
    "title": "M5.2 earthquake, southeast of Easter Island",
    "when": "2026-12-16T10:53:59Z",
@@ -549,48 +531,6 @@
      "title": "AI-powered cyberattack shuts down Kansas unemployment benefits system - The Topeka Capital-Journal",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORy1qVHRibHBjdXBSR19DeUpZM3ZrMVpWNFI4OFk3Sk55Ri13ak9tV19yLWVQNVg3YlRRbTBtNHBBVEg1eklWSlZwUGYyM284Z0xFcm5ncmlmZTUzUmhzNk0tOWVYUW9mNDJIeEdJV3dGaTJxT3U1cjl2d0N6SlRfV3I2ckRVOXkyNWtjbmpNTHM5UmtjS21mOTBZZ0Niell1Q0xIc3hCbk9IN0lKV1VJOWlocTAyVy1LY2tHelppUUxFZGoyZjFCVWtMaDhxQ0JMQ0gzSWZjU242Zw?oc=5",
      "date": "2026-12-16T10:08:00Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 4,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "Guardian",
-     "title": "Woolworths says online shopping won\u2019t return until 2027 as court injunction granted over \u2018potentially impacted data\u2019",
-     "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-     "date": "2026-12-16T11:02:10Z",
-     "desc": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us\u2026",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "France 24",
-     "title": "Australian Woolworths says cyberattack-hit online shopping won\u2019t be fixed until 2027",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUzNfa1NzUUF0NmdBd3NNTklaZGJmMUk0Wk9CRGMzMkpjVGo4eUdrQnBMRHBSTFJjWE96RE9GR0ZDMjFybjBZMHVTU2hFODFMSk0xb2M0Q0JVbGl4c01kNGFtd1pQMkVTUWZkM0laaDBIbWljcnNUY0k5WkpiZUNydlhJQS1YdDVxc3YwRDY0NHdvWkVfUWt4OXpYUUN0LW5LaXFxUGlsR1BoRklTazVBRi1fTVZrYTd4X2dGcjZYeUR2X0ppb3I2V0w0M2paeWM?oc=5",
-     "date": "2026-12-16T07:52:41Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Reuters",
-     "title": "Cyberattack-hit Woolworths won't resume online shopping until New Year",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS0xMbmM4bHdiOU9oR0NnS3lYdVJnZzRoVjZMazhyZzJNRVd4UFRkak5LRl9zcGxGeUltMFV5ZHlaYUpBdWV2bWNCTE1KNVJZeEhsWTlnUTE2VmVvbWxXaXBUMFdOTHhDYzg4M2liRktIRTVsWXBmZ1Fsb0M5QkI4N3M2RGhpeTNVTXhyaTdBUDQ5WjRQcjFoWEJtYXdocTUtT29rNkJac3RMWGFtRmNiQUdVTFFxZkU5cFpSU0pIZzVOdw?oc=5",
-     "date": "2026-12-16T07:26:36Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-     "title": "Woolworths delays online shopping restart until 2027 after cyber attacks",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzVhZS11aWdCc2R4ZXZyUEJsbDgtd0c4Ry05cmxzdVNuNU5WSVlwalBIRVBtRllHRDJVejFPSmVzX1BzUEpFVTRYc3hxY0RSV3FERWpQd0FsRnpuUzd4QzNoTFZGeWNOd0JBRlZ3bDdrZkl1Tmhhdmt3bUprbTNMR2F1eU1uMnpPV0Q2d0FmVVZUZG92M0lKdEJPLXIzZUk0cG1R?oc=5",
-     "date": "2026-12-16T06:35:13Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -773,6 +713,39 @@
   },
   {
    "pubs": 3,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Guardian",
+     "title": "Woolworths says online shopping won\u2019t return until 2027 as court injunction granted over \u2018potentially impacted data\u2019",
+     "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+     "date": "2026-12-16T11:02:10Z",
+     "desc": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us\u2026",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+     "title": "Woolworths delays online shopping restart until 2027 after cyber attacks",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzVhZS11aWdCc2R4ZXZyUEJsbDgtd0c4Ry05cmxzdVNuNU5WSVlwalBIRVBtRllHRDJVejFPSmVzX1BzUEpFVTRYc3hxY0RSV3FERWpQd0FsRnpuUzd4QzNoTFZGeWNOd0JBRlZ3bDdrZkl1Tmhhdmt3bUprbTNMR2F1eU1uMnpPV0Q2d0FmVVZUZG92M0lKdEJPLXIzZUk0cG1R?oc=5",
+     "date": "2026-12-16T08:03:04Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Reuters",
+     "title": "Cyberattack-hit Woolworths won't resume online shopping until New Year",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS0xMbmM4bHdiOU9oR0NnS3lYdVJnZzRoVjZMazhyZzJNRVd4UFRkak5LRl9zcGxGeUltMFV5ZHlaYUpBdWV2bWNCTE1KNVJZeEhsWTlnUTE2VmVvbWxXaXBUMFdOTHhDYzg4M2liRktIRTVsWXBmZ1Fsb0M5QkI4N3M2RGhpeTNVTXhyaTdBUDQ5WjRQcjFoWEJtYXdocTUtT29rNkJac3RMWGFtRmNiQUdVTFFxZkU5cFpSU0pIZzVOdw?oc=5",
+     "date": "2026-12-16T07:26:36Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 3,
    "cat": "service",
    "headlines": [
     {
@@ -806,13 +779,37 @@
   },
   {
    "pubs": 2,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "Bloomberg.com",
+     "title": "Amex\u2019s Resy Restaurant-Reservation Platform Faces Service Outage",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaHpnbGhJX0FCTHJmNmlUa3VMSFNVVEsycEVaN0xtQWFQaFlJd3RrYkFqZjdrY0pFSGdodlQtT3lfT1pwamhIUU1RMS14MTdJdE5vek9JSmVJcUxxY2NiTzczSjlIN05oeVJuWEdCMm5SWHNuRGM3WkZHb1Z4T2xnZWlyWlRYRWR1bHhxRXRHamYwMVhpUVhYTlBucG9mRXNPLVZVNFJRaTVCTjBIT3lJRFFkNk1rVjg5Q2VNRHFDSEo5Q2YwanNRS0gwUDU?oc=5",
+     "date": "2026-12-16T19:34:25Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Inquirer.com",
+     "title": "Resy is down as the reservation platform investigates \u2018suspicious activity\u2019",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzI1M2VFdEJXLWY0MkQzUUFHRjBrWVA1Vm1YUXc3RDF3YTktMDBOa09wN3ZpSEJTMlpUZVpBdThQTk16YzlUSDlyZWx1ZGd0aGh4Q1NnSjEwYm9UOG9YNFJGajRLWGRZTmxRMGxkRVphNEFnV0JiOVJfTnFiZEdEUnV0M1hzQWk0Y0ZIeXp6N0dFbTV1ai12OE56aDl3Y2VkZkI0?oc=5",
+     "date": "2026-12-16T18:55:10Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
    "cat": "cyber",
    "headlines": [
     {
      "src": "Courthouse News",
      "title": "Labcorp hit with class action lawsuits after cyberattack exposed patient and employee data",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmliTFhNdGtFU0JjU3NwTG9SbTdSQkFYM0ozX1JvdEFJeHJVTmJvV2ZoQVFjRnNfZUg4Mlo2bDRES2hmMk9FVGtxLVlRY2g3My1DOHQtVk5GdElSLUdjNmo0eFplTUxqek1BMDk1eWZySVc1QVhUdktBWmNxb1ludW1WSGRfTVJQMFNOMkZHaGdYV09BZnBWT210M0VvMDZOR0xhY3c5NldYLVZZckR0Z29tZzdsLU5WWjYzY1JmNWg3UWRYeHZkcFB3?oc=5",
-     "date": "2026-12-16T19:29:16Z",
+     "date": "2026-12-16T19:29:42Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -844,10 +841,34 @@
     {
      "src": "KTLA",
      "title": "Power outage plunges parts of Disneyland into darkness",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VYjAyNmdEbndweUVuQVpybDQtNGpyVDJRQ0RrTF9PREJ6TEo3MEdvb052OWdCcTVIZXI3S2wyV3B3NUNCT2N0MWhSQ0IxUG9XaE1EWVl0QlRPU0VERFFxbXZZcm9LN0XSAWxBVV95cUxQUlFUOWtGa3l6V2d2Q0tBTVBINXpEdTh3TmVYY3ZhS1N6WWxjOWUzcFdlZ05EenBOSjdMU1BHdWhGQTB2Z3ZzSE1VTjVjRWtzZ3c2SW1LNWVxRGIzRWZ0SnZnUVp3cnFRdjJsNEo?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJNlNOUFpod05ZRU55dklWY0ZlWTU0TlB5Ti1ZQlhYcDBHQlNWTHVKWW12MFVSNWFwUFZEdGQ0ODBwNXlDa0p5cW9ONFlHMHpEdklMZUJnamVwd1ZaWWVlWnpmZ2RJcnpVemtvRERQbGNDR2RkZHfSAXtBVV95cUxNdnNyLUx4dUhyX1pzdUJnTFoybXEtbVl5ckRzLVI1TXMyWEpUcXV3NEx4LW1xRzVHT1RZVm8yWTQyVUNYQmZtUXhqay1FSldJbGExNFhXSDF5OXNZdncxT0d0cThwS3Faa0JYQUVXUGE4YWEyNXF6WDlMWE0?oc=5",
      "date": "2026-12-16T19:08:40Z",
      "desc": "",
      "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "KOB 4",
+     "title": "City of Alamogordo hit with \u2018sophisticated\u2019 ransomware cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZThtdGpNVUVPYVdlcV9pWDd1bFA2ZmdQdWVsLW1tOXlUeExOTGZZUWhMSnJuZlZ2TUE2TU5LanFDZm9hWXNyOFJpVVZxaUlDdnp0ZjFiN0gtMHBOZ2IyZTQweEdBNWxpXzZBb0U1MDF6YVF5VXN3MUIwNTdtcXJmc3hnazJBVXZ5c1E0cWZyVmRodExLZHRWWEE2ZU1uMThr?oc=5",
+     "date": "2026-12-16T18:54:09Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "KVIA",
+     "title": "City of Alamogordo reports ransomware cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQW8ydHVrbE9NRXZIa2NibzlqUEdLRDZBc216T2gyNnQ3WWVpX01CN0RQTzZDRnBOeFl6aGp5WDJMS1NTd0FFZDhGNHhoSXBqQWRmMHZ1WnFTWjc0OWFYRVEzc3NoUU1KaUNiODQ3WmJ3czBLRVd4enpTUUlSTllTQnY4YzAxdmtaSU0w?oc=5",
+     "date": "2026-12-16T17:39:58Z",
+     "desc": "",
+     "cat": "cyber",
      "outage": true
     }
    ]
@@ -894,6 +915,30 @@
      "title": "Russia has attacked energy infrastructure in Khmelnytskyi region: emergency power cuts are being reported",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcFc2eUJJaTNubGVocDA4ZnBUQi1vQS1rNjZhZEdXNzJPd3JEREtqM0RWNlNJcUJVcW1sNUpSZF9STHloUkxNaTM0RkpTdVAwOUNIckpGeV9YQXkyMW01MEpMbjg5cW5OUU1QMVZiajZMdTFRT09sS3V4WS1wbHhFNEpkZFVROXBIU2kwbFZkejFCVHZzeThiYkN3X24taXMxTEpIWjBpZUFlQlNBUi1VRW9zaXdTZS1YYXYxbXRXNG5fdkNIeHE0OG9B?oc=5",
      "date": "2026-12-16T17:04:00Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "Northwich Guardian",
+     "title": "Homes in Winsford without power after unexpected cut",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdjdvTXA3el9tdFFXa1lHVHhBZHdZb1p0aXpwMlhaUUR0NzBQZjNqanpaSDdLVmtqMjFjbnd4dGlfMlRoVkFUUFpYNTdwTXNnUTRhWGIzei1zSEhnakJHcDlYeHBLblB5RkgxRkVxMm5TTFcwTGItMkVaY0hUdWhYOWZhZlIxTmt3WlRoSTJWUzcxbmFjZnZyWVdoYTRST2xIOWZkVHF6Sy0wQWs?oc=5",
+     "date": "2026-12-16T16:53:00Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "Warrington Guardian",
+     "title": "Warrington power cut leaves homes without electricity",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmk4UlA3cGxkdjc1ZEZhRm5qQXRyRFZQZV9aM1VhRUNzRHZGN3o1OGJMemxJU2hraFFuM2tmbTZiMkpEdTRweXVkc1RDTjFVQzFPMThMY2RxNjdqY0lhNENsZGFIRDFQQW56ZFVXZTZyT2tWZUc1MmgtdmEtU2w2ZVg2eHg3M2FoOE1xZVZmUzBMZG5vbkd2WjhsMUlHT2pPcHppeEt3?oc=5",
+     "date": "2026-12-16T08:45:00Z",
      "desc": "",
      "cat": "power",
      "outage": true
@@ -998,24 +1043,24 @@
   },
   {
    "pubs": 2,
-   "cat": "power",
+   "cat": "cyber",
    "headlines": [
     {
-     "src": "\u0426\u0435\u043d\u0437\u043e\u0440.\u041d\u0415\u0422",
-     "title": "Emergency power cuts imposed in Kharkiv due to low voltage, \"Ukrenergo\" says",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM1J4dHJTT1NkWFdNX0F6b1JscmN1ZjQ2RVNxY0h4MklnR0tXSGNfQnBEbHJZTEV6UThhMW1GTnRBTmdpbkY2eEJUcTVGQ1VTaEd3T2ZPVFc5X2xheGRudFlxbDJtSV9DcVN5RGJlYTZGQnlrUEZlOGtGZHFXOXNIMXVkOEI2VWVzOTB0WGNaRnBkczNibG9GVVM3M3hSOUFKR05MOGNRRTY5WEhO?oc=5",
-     "date": "2026-12-16T13:59:00Z",
+     "src": "SC Media",
+     "title": "CISA warns of ransomware gangs exploiting VMware authentication bypass flaw",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZDJHSXU1Q21XSGp0Ym5EUl83Y2VqcEFBNGNHdFJpcHhMMkhpX2hoNmpiN3VsYXZQd01DSVhPbTJaa1YzNFl5RzI4dHM1YWU4c2xWakRsaHktUzhFN1gwWHVqbVRlQU15Y29DcFdRR2J6dDByLXdHUkJhNm1RSW5UOXdDX3BJX1ZyNGdBTTQtUXc1MWZRcE9HcVJQN0xMVjZhZzVWVzFXSzI?oc=5",
+     "date": "2026-12-16T13:39:26Z",
      "desc": "",
-     "cat": "power",
+     "cat": "cyber",
      "outage": true
     },
     {
-     "src": "UA.NEWS",
-     "title": "Ukrenergo has implemented up to 3.5 rounds of power outages for December 16",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWRtUXpVbGRucXB2RVlEbW9BYUZiTDFWa3VLTnp3VFJtS0M5bUwxUk5RdDBUMUZ3OFRyRjduSGpDRWxqcTVfaUZ5cWU5dm1WbG54M01NNHdJR2paVTJUTlJRcmFaZE4zaVpjZ09vWi1Zei1kY0VJa3NVRWZVR1hYWHRzdDZkYlNWY0dIbndxM28?oc=5",
-     "date": "2026-12-15T20:27:21Z",
+     "src": "BleepingComputer",
+     "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTF0SlhJTGNJOUFXVXlzRDhqREhEWEExRVhwUjZFQm1GbXQ4NjBsS1BJS19PczY4bDZKaEpSRUUwNWQtYUFnN2ZYNU40eDRLdkFQSjRqUEtLblo4cnNHbGhGNmZqQy1uMi0xTl9rQkU4OWZ6eTg3Z0dHdkRIeWlpT2RHcWRiQktZY1hVUndTWWZqSTNUOUtVSlFIVC1IeF9EcnRlQUdjWmUzXzlzd0xkeUFn0gG3AUFVX3lxTE9PeUlSbnMwR2FFRGl4TDlJcEVhSnVJZ0xIZ01Sb0JzLUx5OVBNTjU1SkVTMXJvXzdvMXN3a1d2V0xXRDVfWkc3MHQ5WHdwODVuUGhEMmtzLUszYUZOT1FqbHhvaFdBUmFXSndIcE1TbDUwMmQ1QncyTGRuR3NlR2doSTdWMUtodUxod1EwczdKOG4yc1dIaFlaek5hejB5cmVydHkwd191eFk5bXVQMzB3U0hRMXR1UQ?oc=5",
+     "date": "2026-12-16T08:29:14Z",
      "desc": "",
-     "cat": "power",
+     "cat": "cyber",
      "outage": true
     }
    ]
@@ -1049,19 +1094,19 @@
    "cat": "service",
    "headlines": [
     {
-     "src": "LiveChennai",
-     "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DQTlyRkVCWDlnYWhsQTNhOTN6cmFJREtxN1h0ME5uZ2pVeEtWUGJYTkZlOFRDaF9hV0tNOFJFM3VfZmtILW56ekZoYU1kU3JqSnBHcm5kMTZkMmlURVFrRVE4RWgyNzJMbUFqd09IMktrQQ?oc=5",
-     "date": "2026-12-16T11:16:08Z",
+     "src": "Axios",
+     "title": "Retirement plan outage tests trust",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaYk9iU0RxMTlBTk5lbzBsUV8xYjQtZDZPTkVmcng0RGQ3Z0xZQ2tFSkVYODVWZVlnT0RMR3h2UDlCUFNLdUZJUkt3NFJWUkxMSDM4cFpJeGJOZlFCVl9tckpXZy1tcHNweWxoODZoOWM?oc=5",
+     "date": "2026-12-16T11:55:33Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "Mashable",
-     "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-     "date": "2026-12-16T04:41:45Z",
+     "src": "The Des Moines Register",
+     "title": "Retirement account transactions back after 12-day Principal outage",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUFhxUkNiSXU3NjN2bG1OY0R2LXEyWkZDZWsxM0ZqUGF3QWVVc0d0MEZqSDl5WldxNWhjbVdHZFI4UkVGY21JNUlaaXVQcjdqTE9qZnFZOWVIb1pCcUxuV1ZvaUY1aE9nTkVMTVdFRXRfM1FEOXp2OWZNUjZZV1dEX3ozN2pQdWpteEJhdXcwUzJhb1BmS0Qzb3VvYnRpdUdsanZmSlRSSGVOTC1Yd0hNejQxVkNwaTRIaEJWTWVBU0FvdGVvVmZMWGJySUdXNW8xR2I1UGt3VQ?oc=5",
+     "date": "2026-12-15T22:56:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -1097,21 +1142,66 @@
    "cat": "service",
    "headlines": [
     {
-     "src": "The Des Moines Register",
-     "title": "Retirement account transactions back after 12-day Principal outage",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUFhxUkNiSXU3NjN2bG1OY0R2LXEyWkZDZWsxM0ZqUGF3QWVVc0d0MEZqSDl5WldxNWhjbVdHZFI4UkVGY21JNUlaaXVQcjdqTE9qZnFZOWVIb1pCcUxuV1ZvaUY1aE9nTkVMTVdFRXRfM1FEOXp2OWZNUjZZV1dEX3ozN2pQdWpteEJhdXcwUzJhb1BmS0Qzb3VvYnRpdUdsanZmSlRSSGVOTC1Yd0hNejQxVkNwaTRIaEJWTWVBU0FvdGVvVmZMWGJySUdXNW8xR2I1UGt3VQ?oc=5",
-     "date": "2026-12-15T22:56:00Z",
+     "src": "LiveChennai",
+     "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rcHdmcmNwUWdpZjY1WFlYWkdLQXJUakJLTjM2Wkx1dHJXblJ6My1RNHNwQUVTNDJZcnVUU09mcENQM3l5WGN2VmJpOVRXMmVKX0dhd2xZd1lTN3RoZW1kRVN5el9KWF9jc2JBNGhOaEdzQQ?oc=5",
+     "date": "2026-12-16T09:08:45Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "Inc.com",
-     "title": "Principal Says Its 401(k) Systems Are Back After a 12-Day Outage. That Hasn't Stopped 3 Proposed Lawsuits",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORllkamR1WGRaSHZqalJ6WXhoZUhXV0lkSDFhYXQySWY2ZXlqekZJTzBfNDRsX2lLbmpRMXgxUjFpajBsbXpCby1nbTIxRlF6cS16S0dJSGdfSmZINUZ3dldxUzBGemlMXzJNT1h0OWMtMnF3dDRtWURVN1dpbkdEdzBaX1BjeVdRcDVMTzgtd2wyVHdLUGpPc3FXOA?oc=5",
-     "date": "2026-12-15T19:37:40Z",
+     "src": "Mashable",
+     "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
+     "date": "2026-12-16T04:41:45Z",
      "desc": "",
      "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "WIBC 93.1 FM",
+     "title": "AI Outages Are The New Normal",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00WU1kTGg0UW1UUmhDVVU2cDI0aGV6Q1M0RHRpM04yM0RoVnNMRHA1TFdLM3VSOFdLSHFoRHZZcUx4WUNWcV8tbUMzYm5GUGlQc0NoMkdtbEZXOVJndkxfS0xPTHQ?oc=5",
+     "date": "2026-12-16T19:39:52Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Twin States News",
+     "title": "Concerns of online safety follow recent cyberattack investigations",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSlZReHBLaXRRN3NKSXE4Z1pVclR0V3ZHeThsRWtVSGNOUXRJMlBTRjdpWWp6dG41eEVrM21HNUJqVEhzRVVuZlBfRWdabUtqQWZ0Wkp6SGtrcm4wZmFjY3g2Y280UG95WTkzMHdqTm5leXJvWC1qN2JEazNDMlJBT191UG1IZjltWHByNTNUQmthWGZTUVo2d19PZTk0Z2N4YnZiQjBnV2xOdGVBbEZoenoxZHUzRk15QzdMRzRuUXlvdGFINDlmQ1VjUDMzb08yZG1LUHFLMzZ6cFRGNXZPQW1reGQzdzlI?oc=5",
+     "date": "2026-12-16T19:39:00Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "The Des Moines Register",
+     "title": "'Substantial number' of customers hit in cyberattack, Athene says",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNekpZTlhrck5XekVPM3pjY0JqOF9Nbl9NZUZ5dHVWeFFmUl9KZXphQmQxdnVNX2Y0blV3d3RjT09zX0hkWFBpM0VzSmlkaHFKNEJLQXlOZlF1cGc5a1BkamJKQnNfcEFyVGxWd2dPbEtTRmh5cHZWakVyWnFjMktLSzFYWVZEWUJVdEp6NkM1OUhWSDN2UnFZU2lneHpNYlNuZUt1bFl0MlFTbUJTalo3LV9oT2tEemRKVC02aGZ5azZxSFY4SGpYNXZB?oc=5",
+     "date": "2026-12-16T19:36:00Z",
+     "desc": "",
+     "cat": "cyber",
      "outage": true
     }
    ]
@@ -1133,23 +1223,17 @@
   },
   {
    "pubs": 1,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "The Columbus Dispatch",
-     "title": "USPS warns of holiday mail delays after power outage at Columbus hub",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMklqdmp3NnFJVlhPejFDWDFMbG42VHlSb3pXcFgyLXY0d2Z6eTNiOExHY21ETzN4VVFVZFRYSENXQjFUQWlaS1hrVEtaYnFHYzVyWWdjNjRmS0Y0MFdyQmUwNzhZRnZNcXRNcDFFYVRNNEFDOGFzYkdqSXMyZ2tCWGhUWTZxUVRxLUdodjRrOVpSZ2drM3daUFJ0bk1WcUpVcllMWjM4Uk4yN21HYUYwYkZVTUhJR20wNWVPbDNFT3NWM0hORk1iX05TT2liaE5x?oc=5",
-     "date": "2026-12-16T19:08:00Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
    "cat": "cyber",
    "headlines": [
+    {
+     "src": "CNBC",
+     "title": "Principal Financial CEO: There are signs that 'AI was involved' in the cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXdsUzVZelFFRlNUNFBOMDk4RGVCek5FeWFTdi1CYWNnRjdVb291NjFYSHE1VzhNbG9wMjM3MkYyQjhtUVEzVkVmTWpad1dEaTU3RUpkR251TG43bEcySnRlbkl5OUxSakZybW5oLTU4UlFRanNDOVZyOGU5Y1BVOXdOWnRobFNGMkNqVi1IRnZ0QzlYWGk2ZkVOSDRJNEMtbkFOYUs5NGU0MzFpLTlRbjl3?oc=5",
+     "date": "2026-12-16T19:11:13Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
     {
      "src": "CNBC",
      "title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
@@ -1160,85 +1244,11 @@
      "outage": true
     }
    ]
-  },
-  {
-   "pubs": 1,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "CT Insider",
-     "title": "Connecticut unemployment system is down before Christmas. What claimants should",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeVFLaDhBYVphSEFrVW1RcEZfbWxBaHJEMHh3aGNieHNNQXVWbTRIMWtWMXFaZmFjb2J3b3M4R0FMMUUyYUdOaTBXNWQtZG9qSXFSeUJYZXNXYTBXdVdja2FHUTg0Wkpka2xwNFJjb0ZDZXBPZjZ0eDVHek5MOUNFdFVtdnR0eFIxRWpscUlmTnlQQkszdUlGSE1vVDNHUQ?oc=5",
-     "date": "2026-12-16T19:06:42Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "RS Web Solutions",
-     "title": "Microsoft 365 Network Issues After Azure Service Interruption",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNXpvYkNwbDBVN1hKRTFfNm1aS0ZCaGlKa1RFQkhMenBsRXZzeExhV1UtQ1RtTVpucjEtLXRLaDJnajBPZWczODJHNEN1ZmlKWlRFVi1RMkhiOTVIajdNU3RRSWE5RTlvaGJSSzV6N2hnT1ZBZzZOdUV5LWZiMDN4Um5XUFBrSTh4VExuUGNOV0s2VDhqb3M2MkowZjBfU0pPZDNNR0NwdkkyR1FGUFE?oc=5",
-     "date": "2026-12-16T19:00:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "Inquirer.com",
-     "title": "Resy is down as the reservation platform investigates \u2018suspicious activity\u2019",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzI1M2VFdEJXLWY0MkQzUUFHRjBrWVA1Vm1YUXc3RDF3YTktMDBOa09wN3ZpSEJTMlpUZVpBdThQTk16YzlUSDlyZWx1ZGd0aGh4Q1NnSjEwYm9UOG9YNFJGajRLWGRZTmxRMGxkRVphNEFnV0JiOVJfTnFiZEdEUnV0M1hzQWk0Y0ZIeXp6N0dFbTV1ai12OE56aDl3Y2VkZkI0?oc=5",
-     "date": "2026-12-16T18:55:10Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "LADbible",
-     "title": "Canada issues emergency checklist urging citizens to stockpile cash in event of mass outages and blackouts",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclVoeDBPeldHTlMxeUNGYWM5S1VteDhfLW5ZV0c0dGlBZE94NWt3cXpERkFJTTlZczhaQ3NYTnIxX2VyMkJVZHA1c19MeTV3YmhtMWRQSzlvaTlPMm5tM0MtVDU0YXBRSjRRR29ka053Zm9CVzVtM21QS0FYcHgtbmptSnZWUUw0Wi1LN2RCS0YxRW1xYjhKT012d2tJWGc?oc=5",
-     "date": "2026-12-16T18:48:54Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "Computer Weekly",
-     "title": "UK must plan better to combat evolving ransomware threat",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDFjOHo0UjZwb1dZb19IS0MySFFxUDl4bncwRG9oeTUtZFU2RWEzcE5sZkZuZ2tCSTdpeFFMVmNiSlFfeVNaT1UtMExMLVRXeG1IeEhSWTlpYUtpMG82SWNiRGw5LXI5LUc5cEhHQi12VFlrS2hqbHRmdFQ3SnpoT1o4VExWVkNFSVdEc3VXZDlTV2MxRUM3UWhmUGM4S1FRbENNNg?oc=5",
-     "date": "2026-12-16T18:48:32Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
   }
  ],
  "failed_sources": [
   "ioda_country",
-  "ioda_region"
+  "ioda_region",
+  "nws"
  ]
 }
