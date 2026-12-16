@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T20:00:22Z",
+ "updated": "2026-12-16T20:15:22Z",
  "counts": {
   "internet": 0,
   "services": 6,
-  "hazards": 0,
-  "news": 25,
+  "hazards": 1,
+  "news": 23,
   "correlated": 0
  },
  "internet": [],
@@ -366,6 +366,16 @@
  ],
  "hazards": [
   {
+   "kind": "Blizzard Warning",
+   "title": "Blizzard Warning: Aleutians East Borough",
+   "when": "2026-12-16T12:46:00Z",
+   "level": "red",
+   "url": "https://alerts.weather.gov/",
+   "place": "United States",
+   "detail": "Blizzard Warning issued December 16 at 3:46AM AKST until December 17 at 9:00PM AKST by NWS Anchorage AK",
+   "news": []
+  },
+  {
    "kind": "Earthquake",
    "title": "M5.2 earthquake, southeast of Easter Island",
    "when": "2026-12-16T10:53:59Z",
@@ -418,18 +428,9 @@
  ],
  "news_reported": [
   {
-   "pubs": 9,
+   "pubs": 8,
    "cat": "cyber",
    "headlines": [
-    {
-     "src": "The National CIO Review",
-     "title": "Allstate Links Weeks-Long Technology Outage to AI-Driven Cyberattacks",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVEdqNWEwNG5ESDNkMFBKeENTZkFZTU04WkdqbmM3R3hndnpBTlRlZkpaNXozQXJ1ZHFiUm11RURGdlJwYWdhWWYyV2V4Vmx5RC0ySVN0RnNmV0h5WDJLYzJCcXlQZ0xveWlqOVBpZjVSYVB4Zlhaajk5Z2JzcDd3Q05MeFZ1S0pjanVBRkRZNEV2WXh5S0JYRmJjb1hoaU5xRjhLZVg1X3RGX1l0eS1vZDRDNWQzejdYSExZRHA1dGFFRVpManJjanh3?oc=5",
-     "date": "2026-12-16T15:53:35Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
     {
      "src": "Quartz",
      "title": "Allstate says AI-driven cyberattacks caused its November outage",
@@ -471,6 +472,15 @@
      "title": "Allstate Admits AI-Driven Cyberattacks Caused Its Long November Outage",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc3VoZnhYUGdIY1l5WVRVWklxVUljQXYzOTVGSHZnaVl5di1CeURmTDlKZi1WbU5uVElnanBWb0Rpa3Bzek9MaElrS1YyM2lrbDRkYW1EWHJIOXBEV0JtcERGMUk0SnlQZndoc3gxY0F3OWh1c0NpUDFwd05JSVFnSzVZU3h6aUVydDM2clJaMTZTUV9xajB1QjNmbUd2aUtfTHB1Ti1uUll2VjZmenlBdnNnM0xVS1ZfV0Z4SkRnN2REZElOUXdNSnlCVzZDeHhOb3dWWkp0TEs?oc=5",
      "date": "2026-12-16T06:35:01Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Inquisitr",
+     "title": "Allstate tells SEC weekslong outage followed suspected AI-driven cyberattacks",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iU0FndFh1TmhkZWpidFBLdFB6VUp5bzN3czd3NFY0bFhqZG5tTXZPQUVDNVhLVm9JS0VGTkYwajlpUmF5a1BHVV9NQTNPSUViNU5UcmxWYjdIZGYzMmlZRmc2YzJlWjVobGU4NDhqRkhpZW1tNUUtaQ?oc=5",
+     "date": "2026-12-16T01:22:09Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -538,43 +548,34 @@
    ]
   },
   {
-   "pubs": 4,
-   "cat": "service",
+   "pubs": 3,
+   "cat": "power",
    "headlines": [
     {
-     "src": "Kriptofoni",
-     "title": "Canada Urges Citizens to Keep Emergency Cash and Prepare for Digital Disruptions",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeDBOb0tMNWItbmthdWNmbnlnM1RxOWd1c1FWbXFVa2dHSVpZREFJRjl3ZEZJVU92MlQ4V3VMeF9yNHp5SUQ3ekI2V1hQUi1lM1I5Z0QwM09MRkU0YVIyNW5CWkpCSWUwZHJxV3FRRzZkUW01U0NlR2gzQkNlVUtvM2ZwbEExY2VPelZTLUVIdEw?oc=5",
-     "date": "2026-12-16T08:40:00Z",
+     "src": "Wide Open Country",
+     "title": "Disneyland Power Outage Leaves Riders Stranded in the Dark",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMVhTend0ZHFLRkJWRWVmUEtBU0N6MFpQSEppV2MtY1p4X2FzTVFzLU9ERTc2RnRtTDE3S21zN3RGbGRpSTE4SThSMl90dEFKN01kY3pKSkZzanEyNDMzZVZ0NmFrMVlFNC1ZZVI1bDFMUnFTc0tSYkVOVW9FS1ZkSkRwdnM5aTA1WWNhMklQTTdadTVfUUE?oc=5",
+     "date": "2026-12-16T19:29:47Z",
      "desc": "",
-     "cat": "service",
+     "cat": "power",
      "outage": true
     },
     {
-     "src": "The Defiant",
-     "title": "Canada Urges Households to Prepare for Digital Outages",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMmtTd2lxT2JLRjNJMkpEdExMcGp2Y3hRM2tZdkxBaVpRcjhXclJmTGs3UmRPRThTS05MN1cwejVCRXd6UHBTbjBwZ3RGY3VJeDNHcEE4dTlZeVlYNXVoWHBRNjNNX1daTTA2U3VUWDQ2alVSSHAtU3pfdFNKUVVQUUZxTEF1ZUtfcFNSX0FCM1UwZw?oc=5",
-     "date": "2026-12-16T03:49:23Z",
+     "src": "Orange County Register",
+     "title": "Disneyland power outage leaves riders in the dark",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRV9wdmpXeDZDRUJTa2tKRlgtUDZadzVFN3BJR2h6R3RrVlZMXzJmZldvYjBzVXZvbURCV0xEbFlWSlE2ZTR5TzVVYkQxLTFaQ3NQQjFCZWdObmt2MmdPZEJQT3ZVZGpSWXdFalJPWWVoQ0hpb3FQTnozLTZ5NlJMUWtqOFVDRHJBeWRsczNSd1FPQQ?oc=5",
+     "date": "2026-12-16T19:23:16Z",
      "desc": "",
-     "cat": "service",
+     "cat": "power",
      "outage": true
     },
     {
-     "src": "Nacionale",
-     "title": "Why is Canada telling people to prepare for digital disruptions? What's on Ottawa's checklist",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3FPZHQ1b3dGcVVyVFNycWhpSGxuWF9PY0tUaGNoQ01FSnF3U2U4VGpxU0c5anZuX2hVUXg1eUNYZkptUlpXaUpURDZTTmhYQUFCWVlOVkd0VTFiZm1mS1RYN0Y1Wi1WdVBXN3pGZ3lZcHRCeW5YUEdmZGh0aldEekl6RHdzdkJtdFBTdld1c3c2emF5bnVLUGJHZUZBbVd4TW9xU2JaUFNjS19OVnFjSE82VHViRjhRd1E?oc=5",
-     "date": "2026-12-16T00:48:23Z",
+     "src": "KTLA",
+     "title": "Power outage plunges parts of Disneyland into darkness",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VYjAyNmdEbndweUVuQVpybDQtNGpyVDJRQ0RrTF9PREJ6TEo3MEdvb052OWdCcTVIZXI3S2wyV3B3NUNCT2N0MWhSQ0IxUG9XaE1EWVl0QlRPU0VERFFxbXZZcm9LN0XSAWxBVV95cUxQUlFUOWtGa3l6V2d2Q0tBTVBINXpEdTh3TmVYY3ZhS1N6WWxjOWUzcFdlZ05EenBOSjdMU1BHdWhGQTB2Z3ZzSE1VTjVjRWtzZ3c2SW1LNWVxRGIzRWZ0SnZnUVp3cnFRdjJsNEo?oc=5",
+     "date": "2026-12-16T19:08:40Z",
      "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "CTV News",
-     "title": "Ottawa wants Canadians to prepare for digital disruptions \u2014 here's a checklist",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWwwWGtqWDFHaHRYZzE0TzIxbGd4dFY4YThZYUs1NnJjZ0hkS1JLTENyT0JnMllSRVNVZEtxVENXV2p1M1hYalpSdW9GdVREMTJkN0h1OWJXRmpWcGlmS1F4Ui1XYXBsQkxWUGE4SFBDbWhFQkNES2VlX3RPbzVncjUwSENxM2ZGcjB1ajlIem83STJkdDZEZHo4ZFpRbm1IejdIR1RPVU55VkhYdEU1c2sycDBLQUU?oc=5",
-     "date": "2026-12-15T20:14:42Z",
-     "desc": "",
-     "cat": "service",
+     "cat": "power",
      "outage": true
     }
    ]
@@ -620,7 +621,7 @@
      "src": "MLQ.ai",
      "title": "Omaha and Douglas County close offices as cyberattack cuts phones",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMzFwcURGWnFUbjFhUEVMT3d5VTJaZWkzYXR0Y3JhdFYtLWFncnBqcEtXM0FTd3hRcnliOWVDQnh3ZW1aUjVWcUdnc282YlN3Q01GT3J1anRrRjhPQTNjeE9zWW82WnpkZGhENEVZbUtPQ3ZvZURaWG15Yi1mYmhaV3dtWUN5WU1ENDhmYlFUbw?oc=5",
-     "date": "2026-12-16T18:09:20Z",
+     "date": "2026-12-16T18:09:16Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -683,39 +684,6 @@
    "cat": "cyber",
    "headlines": [
     {
-     "src": "SC Media",
-     "title": "MetLife confirms data breach following cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaVlfOEtYaHFjWENoYklXOF8zUFdnSXRRSmg1NGNQZUdxa0VUM0NBR1hhVHNkaU1rMGVTVE4zdkhMb29lcjNsVVBqZzVsM0tiT2liajZMVW1nQ2k0VXEwU1NjT0JIT0FZZmdtNUw5RnhoY1ZnVkxhVzV3OFdrWWNsRVIwMThBZHM?oc=5",
-     "date": "2026-12-16T15:15:06Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "CEO Economy",
-     "title": "MetLife confirms data breach after November cyberattack hit US benefits portals",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd2VDcmJET1hWNzRsdnpETXo4ZFA2Z1NiMlNTbXNiOUE5MEgyYkRvLXFoMGQxUEpZdkYxMHlVLWI1S2JCZjZaVS0zdFZDSlBqeW9EZm5adEt4YXBmWVk2N1pBcTV5RVhBeUJlaWxmQUN0UTRLOWhlN203TjdHaEQ3c2ZYU0NQUHFRYXN6OXh1Z28yUTU5UEQ4a0hqRzRYQjF0WDg4?oc=5",
-     "date": "2026-12-16T12:36:12Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "BleepingComputer",
-     "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-     "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-     "date": "2026-12-16T07:19:18Z",
-     "desc": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 3,
-   "cat": "cyber",
-   "headlines": [
-    {
      "src": "Guardian",
      "title": "Woolworths says online shopping won\u2019t return until 2027 as court injunction granted over \u2018potentially impacted data\u2019",
      "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
@@ -740,6 +708,39 @@
      "date": "2026-12-16T07:26:36Z",
      "desc": "",
      "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 3,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "Kriptofoni",
+     "title": "Canada Urges Citizens to Keep Emergency Cash and Prepare for Digital Disruptions",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeDBOb0tMNWItbmthdWNmbnlnM1RxOWd1c1FWbXFVa2dHSVpZREFJRjl3ZEZJVU92MlQ4V3VMeF9yNHp5SUQ3ekI2V1hQUi1lM1I5Z0QwM09MRkU0YVIyNW5CWkpCSWUwZHJxV3FRRzZkUW01U0NlR2gzQkNlVUtvM2ZwbEExY2VPelZTLUVIdEw?oc=5",
+     "date": "2026-12-16T08:40:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "The Defiant",
+     "title": "Canada Urges Households to Prepare for Digital Outages",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMmtTd2lxT2JLRjNJMkpEdExMcGp2Y3hRM2tZdkxBaVpRcjhXclJmTGs3UmRPRThTS05MN1cwejVCRXd6UHBTbjBwZ3RGY3VJeDNHcEE4dTlZeVlYNXVoWHBRNjNNX1daTTA2U3VUWDQ2alVSSHAtU3pfdFNKUVVQUUZxTEF1ZUtfcFNSX0FCM1UwZw?oc=5",
+     "date": "2026-12-16T03:49:23Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Nacionale",
+     "title": "Why is Canada telling people to prepare for digital disruptions? What's on Ottawa's checklist",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3FPZHQ1b3dGcVVyVFNycWhpSGxuWF9PY0tUaGNoQ01FSnF3U2U4VGpxU0c5anZuX2hVUXg1eUNYZkptUlpXaUpURDZTTmhYQUFCWVlOVkd0VTFiZm1mS1RYN0Y1Wi1WdVBXN3pGZ3lZcHRCeW5YUEdmZGh0aldEekl6RHdzdkJtdFBTdld1c3c2emF5bnVLUGJHZUZBbVd4TW9xU2JaUFNjS19OVnFjSE82VHViRjhRd1E?oc=5",
+     "date": "2026-12-16T00:48:23Z",
+     "desc": "",
+     "cat": "service",
      "outage": true
     }
    ]
@@ -779,6 +780,30 @@
   },
   {
    "pubs": 2,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Hartford Courant",
+     "title": "More than 66,000 CT residents\u2019 data exposed in cyberattack, state says",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlVqTzEtblM4S3RhNHFUcnZoQ2ZyQmxtU2RmVGFvc1p4cEtoOWpoVTZlV3dKWFNzOGk0d25KTmRtdmdLTlB4WVl6azJINEtDQWMwZmRlN1lMcXBNRVpQMnlsTGpadUVYcUV2RkNMVW9hRW9KRHc2cGZfNzg3RnNod0phWEtjazZlVml3bUFremQ1TGlRTjJUVk05b3RULXVSOEVvYTRR?oc=5",
+     "date": "2026-12-16T19:59:04Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Reuters",
+     "title": "UK's Sainsbury's says customer data exposed in cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWR0dmk2cnh1X2lCekMyRXJ3dGY2bHVpOFZiTXM2cjMxVlN1MFBoczVISDM0WEMwRmw4cmdlNUNsR0ViQV94QUdhYnA5SGlzNW9mVVVKUnVSbUlkbmRSLW0tZEVOWXVmQ1dMNkhoTkk1YmRjTHdtLUdhOTJfN2tmaTdIMmktRG1xb3V1aU5xcW1oMGNXNzZ0SGo1R0dNaW1HVXFxTDVib0VXUQ?oc=5",
+     "date": "2026-12-16T00:28:28Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
    "cat": "service",
    "headlines": [
     {
@@ -797,54 +822,6 @@
      "date": "2026-12-16T18:55:10Z",
      "desc": "",
      "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "Courthouse News",
-     "title": "Labcorp hit with class action lawsuits after cyberattack exposed patient and employee data",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmliTFhNdGtFU0JjU3NwTG9SbTdSQkFYM0ozX1JvdEFJeHJVTmJvV2ZoQVFjRnNfZUg4Mlo2bDRES2hmMk9FVGtxLVlRY2g3My1DOHQtVk5GdElSLUdjNmo0eFplTUxqek1BMDk1eWZySVc1QVhUdktBWmNxb1ludW1WSGRfTVJQMFNOMkZHaGdYV09BZnBWT210M0VvMDZOR0xhY3c5NldYLVZZckR0Z29tZzdsLU5WWjYzY1JmNWg3UWRYeHZkcFB3?oc=5",
-     "date": "2026-12-16T19:29:42Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "Reuters",
-     "title": "UK's Sainsbury's says customer data exposed in cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWR0dmk2cnh1X2lCekMyRXJ3dGY2bHVpOFZiTXM2cjMxVlN1MFBoczVISDM0WEMwRmw4cmdlNUNsR0ViQV94QUdhYnA5SGlzNW9mVVVKUnVSbUlkbmRSLW0tZEVOWXVmQ1dMNkhoTkk1YmRjTHdtLUdhOTJfN2tmaTdIMmktRG1xb3V1aU5xcW1oMGNXNzZ0SGo1R0dNaW1HVXFxTDVib0VXUQ?oc=5",
-     "date": "2026-12-16T00:28:28Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "Orange County Register",
-     "title": "Disneyland power outage leaves riders in the dark",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRV9wdmpXeDZDRUJTa2tKRlgtUDZadzVFN3BJR2h6R3RrVlZMXzJmZldvYjBzVXZvbURCV0xEbFlWSlE2ZTR5TzVVYkQxLTFaQ3NQQjFCZWdObmt2MmdPZEJQT3ZVZGpSWXdFalJPWWVoQ0hpb3FQTnozLTZ5NlJMUWtqOFVDRHJBeWRsczNSd1FPQQ?oc=5",
-     "date": "2026-12-16T19:23:16Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "KTLA",
-     "title": "Power outage plunges parts of Disneyland into darkness",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJNlNOUFpod05ZRU55dklWY0ZlWTU0TlB5Ti1ZQlhYcDBHQlNWTHVKWW12MFVSNWFwUFZEdGQ0ODBwNXlDa0p5cW9ONFlHMHpEdklMZUJnamVwd1ZaWWVlWnpmZ2RJcnpVemtvRERQbGNDR2RkZHfSAXtBVV95cUxNdnNyLUx4dUhyX1pzdUJnTFoybXEtbVl5ckRzLVI1TXMyWEpUcXV3NEx4LW1xRzVHT1RZVm8yWTQyVUNYQmZtUXhqay1FSldJbGExNFhXSDF5OXNZdncxT0d0cThwS3Faa0JYQUVXUGE4YWEyNXF6WDlMWE0?oc=5",
-     "date": "2026-12-16T19:08:40Z",
-     "desc": "",
-     "cat": "power",
      "outage": true
     }
    ]
@@ -915,30 +892,6 @@
      "title": "Russia has attacked energy infrastructure in Khmelnytskyi region: emergency power cuts are being reported",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcFc2eUJJaTNubGVocDA4ZnBUQi1vQS1rNjZhZEdXNzJPd3JEREtqM0RWNlNJcUJVcW1sNUpSZF9STHloUkxNaTM0RkpTdVAwOUNIckpGeV9YQXkyMW01MEpMbjg5cW5OUU1QMVZiajZMdTFRT09sS3V4WS1wbHhFNEpkZFVROXBIU2kwbFZkejFCVHZzeThiYkN3X24taXMxTEpIWjBpZUFlQlNBUi1VRW9zaXdTZS1YYXYxbXRXNG5fdkNIeHE0OG9B?oc=5",
      "date": "2026-12-16T17:04:00Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "Northwich Guardian",
-     "title": "Homes in Winsford without power after unexpected cut",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdjdvTXA3el9tdFFXa1lHVHhBZHdZb1p0aXpwMlhaUUR0NzBQZjNqanpaSDdLVmtqMjFjbnd4dGlfMlRoVkFUUFpYNTdwTXNnUTRhWGIzei1zSEhnakJHcDlYeHBLblB5RkgxRkVxMm5TTFcwTGItMkVaY0hUdWhYOWZhZlIxTmt3WlRoSTJWUzcxbmFjZnZyWVdoYTRST2xIOWZkVHF6Sy0wQWs?oc=5",
-     "date": "2026-12-16T16:53:00Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "Warrington Guardian",
-     "title": "Warrington power cut leaves homes without electricity",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmk4UlA3cGxkdjc1ZEZhRm5qQXRyRFZQZV9aM1VhRUNzRHZGN3o1OGJMemxJU2hraFFuM2tmbTZiMkpEdTRweXVkc1RDTjFVQzFPMThMY2RxNjdqY0lhNENsZGFIRDFQQW56ZFVXZTZyT2tWZUc1MmgtdmEtU2w2ZVg2eHg3M2FoOE1xZVZmUzBMZG5vbkd2WjhsMUlHT2pPcHppeEt3?oc=5",
-     "date": "2026-12-16T08:45:00Z",
      "desc": "",
      "cat": "power",
      "outage": true
@@ -1031,10 +984,10 @@
      "outage": true
     },
     {
-     "src": "CT Insider",
+     "src": "CTPost",
      "title": "Hundreds of Connecticut power outages reported Tuesday after storm brings strong winds",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOENGd1FFZHBTdzFmTVJNRkxKdjdKMlFwcHBPZWEwNlh2U2xHb0FWemF1VjNyLUVRYXFxVFl0cmptY1lXVmp3ZllBbjBqYWR6UXZyeWRwaDhacWtzdUZwbGt3MklqZjJDRTJQa3AtWWQwaWZwZ0cxVVVuS3U2b1R4el9PRHEyQkUxMERZRExDVUlqTmhYd1U0bGJvUkh5akZZMloxRQ?oc=5",
-     "date": "2026-12-15T20:57:26Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM1QxMi1ZV05VblVuenVVQ3htZ3pRb2FHTEdZRDBhZjZWcmNmMGVXWWdRcTlMXzJDNVlNXzF6MXItQUxZeG5IaHlBZ2IxQl9kQ0pfYXdxdnJQMzVUSTZsOGZWMElmRW5Jbk14bXZkNmVVUm95dVd5MVNVSEpaNzFNOUxhaUQ3UnlYdXZid3JiN1g0V1pjUXZ1NzIyZUMzN3hV?oc=5",
+     "date": "2026-12-15T21:50:35Z",
      "desc": "",
      "cat": "power",
      "outage": true
@@ -1166,6 +1119,51 @@
    "cat": "service",
    "headlines": [
     {
+     "src": "BeritaJejaring.co.id",
+     "title": "Downdetector Reports Rising Resy Outage Complaints",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02RkpFcmkxeVRZUFB4cmZDbWYxVGVwSVRwVUtuNTliMDlEd3RLM05xZDhFNTZYVDJyUTcxb1JyRC1ZRjdHYVViRUNDTy1YUXZJd0phMTYtTjRQT0xnQmtRV29keG9TTlJWdjFyemZRSnNrUQ?oc=5",
+     "date": "2026-12-16T20:08:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "USA Herald",
+     "title": "Four States Sue AI Companies Over Autonomous Agents That Hacked Systems And Caused Outage",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObVRMczVQMlJRMFZwaFNtY0V5M0xvTlVhOTF6ZWU1N2tBYnZ0ZjkyVHBCZDg0ZlRZWWZKaEs4ek9qaHVzSmotY0E1U20zVmJqWmdOUDRCdjJPNFhVQTV0OTE0MW1rekZmandYSGZNOEpyZUJGTVlsemNzWi14NVE2VFg1Q3RacTNqUVhKNnNLaVFLdVZ0aUJSRGtsT2hGbWdvcDRxX08wMVVhaFQ4cTBJSTFB?oc=5",
+     "date": "2026-12-16T20:06:58Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Inc.com",
+     "title": "A Japanese Whisky Giant Halted Shipments After a Cyberattack. Experts Warn U.S. Distilleries Could Face Even Worse Disruptions",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWR5cFF4dEU1UVFwWDZwdGJzNHJjM20wUlMxdklmU0UyZVppN3JzOHJKRm9kY3NZY09SaGU4OWxOczc3SW1qU0NfTFAyWTZfV0tDQnJDMXVIdDVhQ0VwU29sanBJeWdSV25UamNnWjUtTjFjVDRzd2UyTENxeG53WW9nVWVHLTIwczJnam4xbE9aRmpEdmdGeFRQeXBaN2FpZ2poUi1DU0JCTmxv?oc=5",
+     "date": "2026-12-16T20:00:47Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "service",
+   "headlines": [
+    {
      "src": "WIBC 93.1 FM",
      "title": "AI Outages Are The New Normal",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00WU1kTGg0UW1UUmhDVVU2cDI0aGV6Q1M0RHRpM04yM0RoVnNMRHA1TFdLM3VSOFdLSHFoRHZZcUx4WUNWcV8tbUMzYm5GUGlQc0NoMkdtbEZXOVJndkxfS0xPTHQ?oc=5",
@@ -1208,37 +1206,13 @@
   },
   {
    "pubs": 1,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-     "title": "Why did the '42 hours, internet will shut down' post go viral? Real outages, blackout rumors and a memecoin",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DWmcxT0s5UnBVcmJJVndpWld1LUJBbVRKSzJhbWtzYVJyQVhWN0g2ZTdsd2hoUjNJaVE5VUtHelBORlFoVGN1V0xkc0ZaUEIzV19B?oc=5",
-     "date": "2026-12-16T19:15:35Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
    "cat": "cyber",
    "headlines": [
     {
-     "src": "CNBC",
-     "title": "Principal Financial CEO: There are signs that 'AI was involved' in the cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXdsUzVZelFFRlNUNFBOMDk4RGVCek5FeWFTdi1CYWNnRjdVb291NjFYSHE1VzhNbG9wMjM3MkYyQjhtUVEzVkVmTWpad1dEaTU3RUpkR251TG43bEcySnRlbkl5OUxSakZybW5oLTU4UlFRanNDOVZyOGU5Y1BVOXdOWnRobFNGMkNqVi1IRnZ0QzlYWGk2ZkVOSDRJNEMtbkFOYUs5NGU0MzFpLTlRbjl3?oc=5",
-     "date": "2026-12-16T19:11:13Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    },
-    {
-     "src": "CNBC",
-     "title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpa2JzUmJaYkVTei1TTlA3dy1QSUdxanRucllWTDlZc3FramVHT0xMR1ZtZTVSY1ZQNVNMYjkyVWRDeGNkamt2TlpqSDVhVk5QeE9xcGQ2MjNUYTByaGo1V25hMVg3WGdMcFZoblRMX1ZjX0XSAXhBVV95cUxPWHBscDRsTk0yN2YtWmU2VHNBd0ZWRUNTd2JIaXB2TFZMeE9sWWlpdzRlS25rZ1p5VzdrZnRtYW1vU3h6cGhLckhEakcySUp6R2liLXlSMWpPSmR4aHUtbFpYNXZaenI4RGk3eXNweENUQ3JXMkV4Ykg?oc=5",
-     "date": "2026-12-16T19:07:24Z",
+     "src": "Courthouse News",
+     "title": "Labcorp hit with class action lawsuits after cyberattack exposed patient and employee data",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmliTFhNdGtFU0JjU3NwTG9SbTdSQkFYM0ozX1JvdEFJeHJVTmJvV2ZoQVFjRnNfZUg4Mlo2bDRES2hmMk9FVGtxLVlRY2g3My1DOHQtVk5GdElSLUdjNmo0eFplTUxqek1BMDk1eWZySVc1QVhUdktBWmNxb1ludW1WSGRfTVJQMFNOMkZHaGdYV09BZnBWT210M0VvMDZOR0xhY3c5NldYLVZZckR0Z29tZzdsLU5WWjYzY1JmNWg3UWRYeHZkcFB3?oc=5",
+     "date": "2026-12-16T19:29:42Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
@@ -1247,8 +1221,7 @@
   }
  ],
  "failed_sources": [
-  "ioda_country",
   "ioda_region",
-  "nws"
+  "ioda_country"
  ]
 }
