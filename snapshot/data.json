@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-17T14:01:43Z",
+ "updated": "2026-12-17T14:15:22Z",
  "counts": {
-  "internet": 9,
+  "internet": 10,
   "services": 5,
   "hazards": 1,
-  "news": 21,
+  "news": 27,
   "correlated": 1
  },
  "internet": [
   {
    "loc": "country/PF",
    "name": "French Polynesia",
-   "score": 507736.48648648645,
+   "score": 508121.6216216216,
    "sources": [
     "Active probing"
    ],
    "start": "2026-12-03T20:30:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "PF",
@@ -26,13 +26,13 @@
   {
    "loc": "country/TN",
    "name": "Tunisia",
-   "score": 401332.2036700281,
+   "score": 401817.49049429654,
    "sources": [
     "Active probing",
     "Routing (BGP)"
    ],
    "start": "2026-12-08T23:20:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "TN",
@@ -42,12 +42,12 @@
   {
    "loc": "country/GE",
    "name": "Georgia",
-   "score": 109296,
+   "score": 110616,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-16T17:23:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "GE",
@@ -57,12 +57,12 @@
   {
    "loc": "country/TZ",
    "name": "Tanzania",
-   "score": 63021.33712660029,
+   "score": 63089.6159317212,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T23:20:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "TZ",
@@ -76,8 +76,8 @@
    "sources": [
     "Network telescope"
    ],
-   "start": "2026-12-16T13:38:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "start": "2026-12-16T14:12:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "IL",
@@ -87,12 +87,12 @@
   {
    "loc": "country/BW",
    "name": "Botswana",
-   "score": 35053.097345132745,
+   "score": 35079.64601769912,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-03T20:00:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "BW",
@@ -102,12 +102,12 @@
   {
    "loc": "country/BR",
    "name": "Brazil",
-   "score": 9606.639557937477,
+   "score": 9622.64173376969,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T08:00:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "BR",
@@ -115,14 +115,29 @@
    "news": []
   },
   {
+   "loc": "country/DE",
+   "name": "Germany",
+   "score": 2400,
+   "sources": [
+    "Network telescope"
+   ],
+   "start": "2026-12-16T20:14:00Z",
+   "end": "2026-12-17T13:50:00Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "DE",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/DE",
+   "news": []
+  },
+  {
    "loc": "country/MV",
    "name": "Maldives",
-   "score": 2291.8781725888325,
+   "score": 2314.720812182741,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-16T13:00:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "MV",
@@ -132,12 +147,12 @@
   {
    "loc": "country/MN",
    "name": "Mongolia",
-   "score": 1348.0662983425414,
+   "score": 1364.6408839779003,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-16T13:00:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "MN",
@@ -168,21 +183,6 @@
      "outage": true
     }
    ]
-  },
-  {
-   "loc": "country/DE",
-   "name": "Germany",
-   "score": 2400,
-   "sources": [
-    "Network telescope"
-   ],
-   "start": "2026-12-16T20:14:00Z",
-   "end": "2026-12-17T11:03:00Z",
-   "ongoing": false,
-   "kind": "country",
-   "code": "DE",
-   "url": "https://ioda.inetintel.cc.gatech.edu/country/DE",
-   "news": []
   },
   {
    "loc": "country/KP",
@@ -624,12 +624,12 @@
   {
    "loc": "region/1883",
    "name": "HaZafon",
-   "score": 955266.6666666667,
+   "score": 956433.3333333335,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-09T01:23:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1883",
@@ -638,12 +638,12 @@
   {
    "loc": "region/972",
    "name": "Al Isma`iliyah",
-   "score": 636303.1914893617,
+   "score": 636765.9574468085,
    "sources": [
     "Active probing"
    ],
    "start": "2026-12-03T06:20:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "972",
@@ -652,12 +652,12 @@
   {
    "loc": "region/1547",
    "name": "Voreio Aigaio",
-   "score": 550138.8888888889,
+   "score": 550555.5555555556,
    "sources": [
     "Active probing"
    ],
    "start": "2026-12-03T20:00:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1547",
@@ -666,12 +666,12 @@
   {
    "loc": "region/978",
    "name": "Ad Daqahliyah",
-   "score": 537500,
+   "score": 537894.7368421053,
    "sources": [
     "Active probing"
    ],
    "start": "2026-12-03T09:40:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "978",
@@ -680,12 +680,12 @@
   {
    "loc": "region/3355",
    "name": "Windward Islands",
-   "score": 517052.75229357794,
+   "score": 517444.95412844035,
    "sources": [
     "Active probing"
    ],
    "start": "2026-12-03T20:30:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "3355",
@@ -694,12 +694,12 @@
   {
    "loc": "region/4706",
    "name": "Unknown Region in Dominican Republic",
-   "score": 494620.91503267974,
+   "score": 494993.46405228757,
    "sources": [
     "Active probing"
    ],
    "start": "2026-12-03T18:10:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "4706",
@@ -708,12 +708,12 @@
   {
    "loc": "region/4501",
    "name": "Gu\u00e1rico",
-   "score": 491716.2162162163,
+   "score": 492081.0810810811,
    "sources": [
     "Active probing"
    ],
    "start": "2026-12-03T13:10:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "4501",
@@ -722,12 +722,12 @@
   {
    "loc": "region/3624",
    "name": "Borski",
-   "score": 453622.0472440945,
+   "score": 453952.7559055118,
    "sources": [
     "Active probing"
    ],
    "start": "2026-12-03T07:10:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "3624",
@@ -736,12 +736,12 @@
   {
    "loc": "region/1885",
    "name": "Jerusalem",
-   "score": 426487.0967741935,
+   "score": 427890.32258064515,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-14T10:06:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1885",
@@ -750,13 +750,13 @@
   {
    "loc": "region/4089",
    "name": "Tunis",
-   "score": 416549.30543646024,
+   "score": 417052.9926256217,
    "sources": [
     "Active probing",
     "Routing (BGP)"
    ],
    "start": "2026-12-08T23:20:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "4089",
@@ -765,12 +765,12 @@
   {
    "loc": "region/1467",
    "name": "Tbilisi",
-   "score": 389714.2857142857,
+   "score": 390892.85714285716,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-14T03:25:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1467",
@@ -779,12 +779,12 @@
   {
    "loc": "region/585",
    "name": "Prince Edward Island",
-   "score": 177076.61558960692,
+   "score": 177204.5303131246,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-03T04:00:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "585",
@@ -793,12 +793,12 @@
   {
    "loc": "region/3243",
    "name": "Makati",
-   "score": 152152.77777777775,
+   "score": 153611.1111111111,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-16T12:00:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "3243",
@@ -807,12 +807,12 @@
   {
    "loc": "region/617",
    "name": "Atacama",
-   "score": 127126.05042016807,
+   "score": 127327.73109243698,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T00:30:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "617",
@@ -821,12 +821,12 @@
   {
    "loc": "region/4219",
    "name": "Dar-Es-Salaam",
-   "score": 86615.83577712609,
+   "score": 86709.67741935483,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T23:20:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "4219",
@@ -835,12 +835,12 @@
   {
    "loc": "region/384",
    "name": "Ruse",
-   "score": 85756.09756097561,
+   "score": 85818.81533101045,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-03T08:15:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "384",
@@ -849,12 +849,12 @@
   {
    "loc": "region/543",
    "name": "Central",
-   "score": 83830.68783068782,
+   "score": 83894.17989417989,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-03T20:00:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "543",
@@ -863,12 +863,12 @@
   {
    "loc": "region/1881",
    "name": "Haifa",
-   "score": 76521.73913043478,
+   "score": 77956.52173913043,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-16T13:29:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1881",
@@ -877,12 +877,12 @@
   {
    "loc": "region/618",
    "name": "Coquimbo",
-   "score": 73835.14099783081,
+   "score": 73952.27765726681,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T00:30:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "618",
@@ -891,12 +891,12 @@
   {
    "loc": "region/1846",
    "name": "Kordestan",
-   "score": 68277.22772277228,
+   "score": 68356.43564356436,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1846",
@@ -905,12 +905,12 @@
   {
    "loc": "region/3375",
    "name": "Giurgiu",
-   "score": 55356.6552901024,
+   "score": 55412.969283276456,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T08:20:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "3375",
@@ -919,12 +919,12 @@
   {
    "loc": "region/495",
    "name": "Alagoas",
-   "score": 54012.715930902115,
+   "score": 54102.687140115166,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T08:00:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "495",
@@ -933,12 +933,12 @@
   {
    "loc": "region/4372",
    "name": "Donets'k",
-   "score": 51449.72239358421,
+   "score": 51486.73658235657,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-03T02:35:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "4372",
@@ -947,13 +947,13 @@
   {
    "loc": "region/1850",
    "name": "Sistan and Baluchestan",
-   "score": 51207.92079207921,
+   "score": 51267.32673267327,
    "sources": [
     "Active probing",
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1850",
@@ -962,12 +962,12 @@
   {
    "loc": "region/2940",
    "name": "Osun",
-   "score": 41829.78723404255,
+   "score": 41893.617021276594,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-10T18:15:00Z",
-   "end": "2026-12-17T14:05:00Z",
+   "end": "2026-12-17T14:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "2940",
@@ -1079,7 +1079,7 @@
     "Bangalore, India - (BLR)",
     "Belo Horizonte, Brazil - (CNF)"
    ],
-   "n_components": 65,
+   "n_components": 64,
    "news": []
   },
   {
@@ -1359,9 +1359,45 @@
  ],
  "news_reported": [
   {
-   "pubs": 14,
+   "pubs": 19,
    "cat": "service",
    "headlines": [
+    {
+     "src": "NDTV Profit",
+     "title": "Microsoft 365 Services Fully Restored After Hours-Long Sign-In Outage, Says Company",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWgxZHRaU3VQWU45YmZTMlNCMElyQ0UxVHJWRFZtSHUyODV2ZkJ1aTVtaEF6aG52bU9fWmUyRmt6ZDR6dkthTk1TYTVudkhfNzN4ekdCX1kxWmMzcF9JTEZDWWY0UHRnMk1ZQkp3XzFKWkdsRW51YjlXbU1tQUpqUnZIV2JLVG1hZVdUcWpiczV5OUlMWFhjOFphTXQ3SGFLWERrOUZkUThONW5IWlJPekNyOHJCelltZXZjTzlrWGVFdHo3em1xSA?oc=5",
+     "date": "2026-12-17T13:45:46Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Kursiv Media \u0423\u0437\u0431\u0435\u043a\u0438\u0441\u0442\u0430\u043d",
+     "title": "Microsoft 365 outage leaves users struggling to sign in",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OSUVSYm1kV1lqeUk1cHZYTjJmbE85M0JmVHBZZWNwNkhXVG51U3ZpZmQ1bGswdHJhYUJYalBuSkwwQ0pmazNhcDBBNzVkN0VOZ0FYcThlQWlKWWlESk1ma0JyemJQdTgtc3dmcHVXVy1pWEplcWZXVHlROHU?oc=5",
+     "date": "2026-12-17T12:29:29Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "The Hans India",
+     "title": "Microsoft 365 Outage: Outlook and Teams users face sign-in problems",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1pOVmpNN0JMN3F0SkZhTDNybGF5S2lDazJxZkwwY3lxVXZXX1dvYnlpR3ljTXpBZEF6b2hyTWtyWXFqLVQ0NU1OdWtHekVVWTRXVXZsdXBSSzlJWFN0UVA2NTlXYTZFVXJaaUl1QkJXRDJVd1BVYm9JZHJ6YU5EamtDdnpzUDN3U0tsT3liNFR3czNpNk5kX2NuSk9feXpWdnlJMDZqdE9SM1ZK0gGyAUFVX3lxTE9QbGMxYTRMLWoyc1c5SGZ1UFFpaUZqUjF6eHZUXzVZSHRGVEpjSWkzYzl4UldtVU82RzlaaHkwWnpuMHU3M1lXRXRpSFhKbU9CTWNCS1g0X1VPUlgxdGw3ZkxXMGdhYlU3N0trbFBIa24xY1ZXY3RaYlBhRlNBSWVDQWxSbHhRQ1R6OEo0OGstaHBGWDFNSXpmeGFjTHYxd2twQ3Bhelc3cURZNzJKQUE2UkE?oc=5",
+     "date": "2026-12-17T12:19:54Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "The Economic Times",
+     "title": "Microsoft 365 hit by fresh outage days after global disruption; users report sign-in problems across India",
+     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQWk5qVkM4eldxLWxiWVYyNk12ZVo2YW8tSkt0ODc4YmM1TXJqdVV1cjVPM2hPeHVTWWQwbXprYkRaVjJYYm1QTkdsUmxYVnV5aEZaa3VRcV9uUHRWSTR5cGVKc3gzcDQ0MEw5RXlqcFd2djByLTdRM25nRmFEeEJWOUJxYU1UVVB1RHE2aUVfT3dHM1hYYkdxODRDVEVJb1VuV25OSElYdEpITGFvNGFNZldSNm1jUlVrNl9YZm1YNXBoSDhPU0JxdGV1NzdKcXA4cFBsVnRlVENDYzlybmsta2ZZN0ZBdGo4SWxHTkRrSGhFa3R6RXFrR0NjN2pXQXhKYVdzcFpwRHpXQzg3bkIyX0dHbzUwREZa0gGeAkFVX3lxTE84VlVjcUt1ZmpkZlBIR3AzMkl5ZklPaTJDc2hQSFpCSUpNOXI1bUJBZ3VFWThqa3RvN05wODVrQUUwWEQ3VUNGQktPOGhsLTE5dEVEd2x5RnhkV3o1ek10VFIyR2ZzbU1lZ25uWF9FVTJTM3kwR0xSd1ZyYTEyT0djbFdheFl0VkNWZFB0WUIwV3JGNEY2ZUhtcmN3RXRMTFZkUHhHbTRnOFg1M1BoS2k1OVRidUdqOWFKdkFOQ3BmUkJxRFpDYnc1SjJPcFcwTkFOemgzelg4WFVpdjRxd3JBWHl6SEJ1TEdPSlpPUWo3c1otUXVwbVpUSXFxc0ZXUjVETGd2SkZYdHNZRURFLVhUZkYtaHdXX3RWRkNwckE?oc=5",
+     "date": "2026-12-17T11:06:57Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
     {
      "src": "Free Press Journal",
      "title": "Microsoft 365 Outage Disrupts Access To Multiple Applications Days After Major Azure Storage Failure Affected",
@@ -1379,39 +1415,63 @@
      "desc": "",
      "cat": "service",
      "outage": true
-    },
+    }
+   ]
+  },
+  {
+   "pubs": 9,
+   "cat": "service",
+   "headlines": [
     {
-     "src": "Deccan Herald",
-     "title": "Microsoft 365 outage: Global login errors hit users; service restoration underway",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX2ZOV25XcHJESWQwc3NxVWFvSmoydlB6emhZZnh2cDhPS21nLVA3ZGVfc2pOTnZtTnlDZmd4NXhQOEt2SjRvanpNSTNJYzFFTkQxRlI4Y0pYb3RVdVJ5YlJXdW1xdklBTy1TLUtEY25QWWhSeHRCRS1rNjRVR0s0SmJZLUdUWm0xWlFZTnI0bFoySjktcTNRRldxVjctdjRoLW1CdW1XZllJdlNFUUxMMk0tUlJCZXNRcW83UnRGQ1VzYWRqclE?oc=5",
-     "date": "2026-12-17T12:18:03Z",
+     "src": "Investor's Business Daily",
+     "title": "Charles Schwab's Thinkorswim Trading Platform Suffers First Major Outage",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcVN3WHhUWDVDekdZZnJqN2RJSmVpbDBuVXBmbzR4ZkRJZF8zWUF6MEZjOW5aN2RFZ0FQVkR6RHpYTWxjbTF0RlNLa3ZZa1RON3Nmb01QWWpQd2ZJcERaQS1BdnBFNEhCMjN2c2l2cHVUbUZFZktoUzFSNkdDaW54RWNVbWJ6RzRNdU5aMHkyVUJHYTdwT1RvMw?oc=5",
+     "date": "2026-12-17T13:53:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "The Live Nagpur",
-     "title": "Microsoft 365, Outlook Users Report Login Errors, Service Disruptions",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbHBDUFYxUnF6YmRpS2Zyd3ZYRDZmcUN1X095RjlselRqWHRncUFHa05NMjJvMnNHakZ5Z3VhVHZjR2JWSnNiamlJb1UzM3FiUExlN04zLUxtY2lsS0puYlg4ZkdLSXB2NXotX0dPYzlSeHNxZVR1MTRyeFBOM0pSOFdqWTRiNUVBbXg3NkhvcVBsbGp4cjBZUGxNenJ2QlBkVjYyZUtSUjE?oc=5",
-     "date": "2026-12-17T12:11:25Z",
+     "src": "Yahoo Finance",
+     "title": "Charles Schwab\u2019s Thinkorswim Platform Faces Outage \u2013 Company Says Other Trading Platforms Available, Retail Flags Hacking Concerns",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZmhnOXdfVG5QOVhyXzFjdHdpNHEwM09jZXRXTEdlWWZOUWxJdVlfY3ZHNnZrRTJqLWRIcTFtN0VyRVBvZFA4ZVZNZ181QWNNdlFieGRaRFREdVRzUGFaNVZYU2pwRGlHNVk3Vy1hTlRKR25kYXpaVzRGRjlCcWlYY3llTFlpdkJWeENXaHlQRVcwZ1hsU01LUGw4blRQZkxYaXlEY3pfblJ1Zw?oc=5",
+     "date": "2026-12-17T04:14:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "Firstpost",
-     "title": "Microsoft 365 users report login failures and HTTP 503 errors across India amid fresh outage",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYXJqOUFJTnlCRHFibGFrNlNNX051QjBwV05Xaml5a21TRS1JVUlTWk1LZFcwZHhOOUFOX0hJSGpjT1g0U0VQeXZFLVJTZ2VLMHk3NWtGWUl6cmxiMC1QeWozeXlrWE81RjhkNFNUMHV0a0V3cVZUbXZwbzJpNnlOOTNUUVBLYVJIcW0xQ0RhSnFlZVZTTVo2MXB3OF9UbWI5eHBiUTlzcDhPUGdKbGVybEF6TUViYmtSdlVVRVpSaEhzaEU0M0hrWnNHM1Biemw2cUlB0gHYAUFVX3lxTE9Md2ZzMU1McjRMdDl1SHpjOVFGLUZsdlRLUHhfcjVQcWxPd05Ua245TWFWMzRsSVV3cnZ6MWk0amkxeEZrcjFQbVN6TURjc3pzVUZLMXViQmtWbzYwYnRYaHhNeHgyc0xJZlVKSlJGQXctNTBhMENfYVVMZkp0ZHdnX3hGWWYtckpEMTNPQzI1akk3SkJ2TEFlTjltTUZPSzlHZ0U1aW5USzRFdTZYQ1lxbHA2OU9FTFptZEQxeEdOT0VwS1hBQ0c3aG1NbVVNSjlvWjhaV3BGZg?oc=5",
-     "date": "2026-12-17T11:10:04Z",
+     "src": "CNBC",
+     "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDhnNUZrR1YyeW44b2dKaUpVNEh6Y0VHc3dsNm9kcWcyYlFxQXpIb21fd2NJYUluM1d5UjRTVVpPU29PTzdTOC1UUEtXWDhsNXhRR3NKeGpkYWhrekZ5OC1MQ1E5YThqekNRLUxsbDNDQVQtUUpyZTJmbWtSY1JLTWJNTG5rUXlZejA2UGpaUdIBlAFBVV95cUxOYjdpWTRubVlvb2JtT2ZXQ0NKbUtwa0EwOEQ4bDJ6V01wUDN5YmdWOXNUZjdpdnhoRlBYTF9lMFNrOGhxY2JBWGc4czFGT2xmLVRiVC1rQXNkZXdMczIxTkJ3RDZETVI5bHJIYmZGRHdjaXdJY2JmZlpoNnEzeFFQX0plbFVLWVRhbnRLenhMM0xyLTFh?oc=5",
+     "date": "2026-12-16T21:06:02Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "India TV News",
-     "title": "Microsoft 365 down again: Users in India face login issues, HTTP 503 errors and more",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNE5hbjVKZENwMUFaSE44TTU5TXJDaXpSMVFSY3F2bWlQdEdjcmxiWm9xdHpSQjJOYXhhdDRIOXd0S1cxSUpvbUxzX2VXVzhET18wVWtRazFhV0wyeWF3NjVtVkdSRlZXTjgtQm1qRDRHeFFpbjFLU1Y1SFVlcnZOeXd6cVl3dE44Q09lc01fUG90Q2RYNWQxQ2hJckktblllQWM0c0VvX3k3VklQUzVWRjRZMmswWG9WNjJXczNPQnhuNWo1YXhsVmZqeHRrMzc4dEFTRDBsLWEyWVdQTmfSAeMBQVVfeXFMUEE1czhQczlFQlNUMkJzNVhNTllaajJqRE5TRlVZMXZseEdkWUlWaVBZUElzWXdiRGptLVliUkZKUGR4M25RM0U1d2pGV1dUeGV2dk82c2g1ck40NnhwcnJhSGhYWlQ0cVNuUk1nSmQxNHJMcTNRT2lDSU9Dc0JpOVJjWDI4VExMdVhuWnV1WkhTMENPWnd3amJvV1I5SjJWcmF6QUhYRDlxLWdjRWxacGRoRm0wTFdIR0IxUHFqY3Nhd2ZWOU1jbkhkQ1B5T0lyd0ZtTTRGX1hwdlREU0J0US1rOTQ?oc=5",
-     "date": "2026-12-17T11:09:40Z",
+     "src": "Neowin",
+     "title": "Charles Schwab confirms outage as thinkorswim still down after hours [Update]",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaV8zajAwUmpLUVMtaGdPZnpfNkY2dnk3REVVRE1YSTZxVlRoMzhhcHF0UEU3SXdjbmxCYUhEbGNqSzBDMWFHdm5JdFRVdG4xSElXQ09qa0FjYWFTZHNtREVuY0FEUFdQOWZ2RGV1bU00ZzFaUHotMnpkSmlFYWs1VF9qUUc1d2l0R195cDVyZjRha3R6TkF0Z21Hc1l0dw?oc=5",
+     "date": "2026-12-16T15:55:59Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Peradaban.id",
+     "title": "Schwab Confirms Thinkorswim Desktop Outage as Users Report Problems",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pcEpYR0RLcWZnZ2xNSVhwUVN5WnFFeXVuLUFwODY1SWhINmg5ZGE1dW12S1dXNkF3WndyUHBFcnRJNlpOYTdaNm4zVlZSN2NsSHB4LWtaN1V3WEpHUWg2TERHRWFXMXpxYW9IUGFTQ0pELXNI?oc=5",
+     "date": "2026-12-16T15:43:47Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Nacionale",
+     "title": "What caused the thinkorswim outage? Schwab hasn't said, but the fault looks limited to the desktop app",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOazJzZnN2SHhVYnpuOWhIZHo1RGE2YmxnOVNQdTJsR0NScGxGRjlJZ0tObHJFZ1pMTTQybjdSUFZaaVNsYThsbkZpY3h6UDRqYmZWMEZ3SC1USzg4YlNpRUhZMk91UGl4eE1mb0s5MDRlYnozcFpHbDZELWhoN0hPYi0yVGw2ajFkY09fU2V1Um5xekJaZWthMEhEWkRzM1dEY0YzTW5pYnFGTmlZeVg0?oc=5",
+     "date": "2026-12-17T13:33:55Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -1441,6 +1501,15 @@
      "outage": true
     },
     {
+     "src": "PhoneArena",
+     "title": "T-Mobile is down for many users around Washington, D.C.",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMzNkVEN0YldNN2VQQWJuS3ZMdnc5VngwYzZJUEF5V2JCc0lYbHpsbkp1VGt6enZ1TjJwd1FiajJjSERsaF9OSVRhLVZLbXpRN19FWVQ0OW1scGMyWDBBcnZOVzZHREJJNGhCb091U0Nvb2hzTm0wVklRS3dhT3BqZkFDQ3hTUTJUd1NNcjYwME5MSkFKajNEaE55VQ?oc=5",
+     "date": "2026-12-17T07:48:49Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
      "src": "International Business Times Australia",
      "title": "Mint Mobile Down Tonight? Phones Stuck In SOS Mode As T-Mobile Network Outage Hits Washington, D.C. Region",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSFFLd3l6NGtpdXZqTGhrYzZ4OExQWU9CU2xaLVZFY0hEZmNMcVJPWjRFNFd0RWZOU1YweWtPUW00Wm9VdWg2UXAyR2gtc0liY1MweWpjcl9wM043Smx5NER4Wk9fd2hpMkltYm45cV9OUmdCXzdsRE13R1NLbTl3Nzc4Vm1oNDg?oc=5",
@@ -1450,28 +1519,19 @@
      "outage": true
     },
     {
+     "src": "Nacionale",
+     "title": "Is T-Mobile still down? Outage easing around D.C. as service returns for many",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU5OT1M4MVhQYW5lY1pEZE03RkR1ZXJBRWJFS0JBcEk1VzlUYlRkLUtLTXQ5Q3NKMTNTVTJVUjFETndmd1VHT0N6NFRYN2x2cUZzeHRDaklCcEZ4REMtTVcxVUVRNXVvNnlVV0REVlFNdlp6YTVjY3FVdk51alpWeTBTb1FaamNUSnVBdFlEWGxWSElTbno2UHNMSm1aZw?oc=5",
+     "date": "2026-12-17T06:30:20Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
      "src": "Limapagi",
      "title": "T-Mobile Faces Network Outage Across Washington DC Region",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NSlQxcHpzMXdXelg1bWFtbEVUdWtjbGxpNzQzbU9pdTljbUt0MHZpV1Z6VERrYzU0V091Wnc0b1pnVWRPM3hON0NxWU5UdWlqNjY2SlkzWFQ4cnpMaWExTkNqRzNTMWIyREt5aTVn?oc=5",
      "date": "2026-12-17T06:17:53Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "Peradaban.id",
-     "title": "T-Mobile Outage Disrupts Mobile Service Across Washington Region",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95ajF0aEFTVlAzbG9Wcm5ab1hxYjJDbjVOUl9iR284X3B3TU5sazBEcEMzNmZIdmFjNXlhZlcyS19Kd3VEUzdXSFp3MlhqSlludWE1RVAzR0g0cVhpZE1lYTZsMkI4T3l2?oc=5",
-     "date": "2026-12-17T06:16:45Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "BeritaJejaring.co.id",
-     "title": "T-Mobile Customers Report Widespread Outage Around Washington DC",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02aTlVVkczN1JRbjJhTkpVN2VZMWk0NzVaYWNUendTUzdSNHBxZjljUElyb2tkbzN2a09wcXFDd1hTY3FQYnk4aGVzNU5wVmUtZnVSUS1YR2xTYUd1clhQOHVzbk1xWTRaa01OUGJB?oc=5",
-     "date": "2026-12-17T06:13:44Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -1609,6 +1669,48 @@
    "cat": "service",
    "headlines": [
     {
+     "src": "Beinsure",
+     "title": "T-Mobile outage today: Is Metro and Mint Mobile down? Latest network status",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PT2tYUTZJSWNOWjAwS2NBeEdZUk11MmF1WlJMTUs1ZEVBLVlFUmdKVGxubmtMQlR4VWNibjRaQnF1b09BVndPZTVBa1JoY3h1Z2pxYU02X1c4N285dTMzOTI5SnJwdE5jY0hPdUVGTEF4UQ?oc=5",
+     "date": "2026-12-17T12:01:59Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "The Sunday Guardian",
+     "title": "Royal Mail Outage Today: Is Royal Mail Down In UK? Users Report Tracking, Website & App Issues Amid Sudden Spike In Complaints | Check Latest Downdetector Status",
+     "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQTzBOb0N5S0EzLVllRzhfTmtYVFpzQ1RncGdkckJOWVFkeWpFaUwzNjZDUk9uYm00cldXdEpRMDUtVnFzQ3VEZC05ZElRcVItQnBTdDFZclZ2N1JSaHp5aVFZMnZTQWlqVmY0blIzc2Q4aDg2d0FYeWxsTTFuOC15ZlFGWkJ6OEVVWElDbUxMODJxa0VIT2lpZTVNNy1hQk96WVVib3RfRzlxX1VoSkN5TlUtZW42RlkwRjIzRHk1bHhNcEd2MGpNMFJKN24ybTVfemVxamVxcHBsNWwzcG5aeGpGakJKODNoZ1RYN3dVdnE4WC1qNlVWTHZ4TUhmalpIM29lMllLamFkdk5oY3NJN09WODk0dThNSXhIekhnT0JveEFlNnfSAasCQVVfeXFMTU5zb1pHRjBqTFlxVGVnb0Y5VWEwaXp3OUJfVUJPYlh1NkdIY01wR0dMS0l6NEtoVnZ0Q3JFQWJwMkgxY01MWGFKOEE1VGo0aUJmTXdkVVRqZDlZOFhCZTNDbkQ2VDdHbWRrc0t6U3dIYzBscXVuZU1zSEQ5UzVPMnpjZHIwYVFIbHFWOXo3a0N5RWNiVUtTQ0JuaVF3Z0J1RXJZOEg3Y2VET0lXZDJ1ZnV0SXIzNXQ4T0FhNE9zU3EtTW8wcGlVSm1iNEplWkdRUk9CMHJ5enFJYUVleEpSRWpfVW1BZzBXQy1jRzN6R1NsRUJ6MXZUNGJ5VklVQ25qREpUc2lQT0dJR2VuZ0NRX0NiNjNWQUswUi1CbEtJdGI3UzkyaDJGVGFCMFk?oc=5",
+     "date": "2026-12-17T10:49:32Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Nacionale",
+     "title": "Is Mint Mobile down? The D.C.-area T-Mobile outage hit Mint and Metro customers too",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb1NNQkNvUnRwQzR1ZTdTSGJoYVlBZGdNaldnWGxTeG1COURoTW9HWW5UdU5rQmppS29FVXJfbkFNQmlSVnV1c2J1d1BNeGdFV2NRNDBPaUljaUI2X2FYU3BIcVdNNHNHa08tVUR5Q1hsbHRDd0FIVHVTWFltbWRLdDY5RXd3UDl4cTNSdUIwWklCVEVOUjdNbXV6dlJtVHJaU3YzbV8zMHBsUQ?oc=5",
+     "date": "2026-12-17T08:34:48Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "The Sunday Guardian",
+     "title": "Thinkorswim Outage Today: Is Thinkorswim Down in the US? Users Report Trading Platform Issues, App Login Problems, Account Access and Trading Disruptions | Check Latest Downdetector Status",
+     "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPOE9Eel9pNUk2Z0pWcDRBb0V2ZmQxU1NnTGdObXZLQWRYWlJqaEdaWXJPQzRGRFh3WUw1Mkl1bFFOX3NkU20wc2FDc1p4MktzemUybW5FbWhhNlhpcHZDWk5ucUktSWFlM19NdzJmSEVYQ1BtcC1iWE1kbTRiaHV4WlQ2dERVNUE1REoxVlVvMGFDaFBrMWl6X1hudkpUZURjbm56bHZCbUxJdXJUVGJRMTJPWW5maENBUXZGQzhrUHl4WnpuZG5qYlNFM1o2bVcxOTR1WWhrUFU4MmF3SnhxbmRLSXRYTkhyUTFlSTdwdXpjcWVQVXJ1aW42VlFkNUpRWURSQnk1U0ZiaUZUdExnSXlmRDliTTFCZTJWTUFJdFdnSzB0LXhwZ05mcGlYZ0ktSGdGQklBaTFuelRTcDJ2WGlIcmhnaDZsZndvQTg2QdIB1AJBVV95cUxNRXBaNlhmdUhLWmplbHdSU2tkSmRuTVhfN2QtRnlKRDJBdXlrbkQ5YmdzME1qUWg4Q2taREdxU3hZOV9hODh2aFVBQ3RNR2k1LWt3UjcyUEQxaXpmM3hCbzR6cUpzV0dvWU1UN0pQMU8xTnB3MTBoZG42MEN5cTV3VUJvbTduQ3N0VFVCUDdQZWQwa1JoeDVhNmM5R21UZS0yNnM0a3h6LWxIUlM0UGU4ZjVZT3R4S1hUTzN6WmZOZmdObWIta19VMWttS3AtTzBqa1JHMDJKRmExakU2OVVjMEJDdXFWNTZJVjQ5a3lxRHRQNUZ4T0d5bHRnVkNScXFFR25qUktsSE01Rk5nSGtZb09RRWFFeTVzRk51MnNRUWZERV82WkwtOERYZExJbEp2NUVvSUNDYWd5eDloSHhjWDE5ZnMwbjVfUk5UNE51Vlk3c1hK?oc=5",
+     "date": "2026-12-16T17:07:35Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 3,
+   "cat": "service",
+   "headlines": [
+    {
      "src": "Livemint",
      "title": "Bank of Baroda services down? Customers flag net banking disruptions, app glitches; bank suggests alternative channels",
      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUnJvMmRnX01QTjhHVjVDM28yckc2WnByamdxdU1xQTBiWllYeVMtbWFDVV9qNHdVcHM2UkUwME9CUkQyWDlhNVBuc09uVVlqcV9SaVpNN09tZDB0dF9HajZ0M3dzelhQUUNYVTNlVkRvSUh6OThXX21DVHQzV3cyVVBPTnlDcWVMQ0xTX3R0LUlvMUtFZ2ktZWZWZWFXRHpRSWtsX1BiXzFsQ3BmM2FZaWVkWllJdHh3VEMzZHVZZmQ3SHlnU1lvN3VhT1B4UU1BaGc5bVJIbGQtQTZrbnpPN3BZOE1NNkdqZUtMTm4zR05pY3U1ejlPMlBqYkdCNzN00gGGAkFVX3lxTE9kMHpMRVZibGhhekhYd004bTRhNmxZZ29MMEJfUkdITWUydmJCMy1VVFR4cjA3ZXlFem5jU3ZWSGkxUzV0bUE4WjdfNTB6TjZaZ2FKUUU2TVAzV0JuU2t4YTYxN2FrZ1VnRGNteG00RWhVU2FhS1Bxc2xIQUVDd0lQLVJiQVM2bXBpWXhUdG5sWUZfRHQ1OEcyWjJ3NEt4ajJQeE9RSVBRckVtVVZISDlwSVV5UGJjZnhVTzM1Nm92Vi1NNFJkYzRZQ1lmTnIyc0FrejhiS1l1OG9Sd0VhWkZMRExaeTliY2dscUcwWFRUbDItTTV2RkQxaTV0QjBEVzVSeG1Ic1E?oc=5",
@@ -1631,39 +1733,6 @@
      "title": "Bank of Baroda outage reported, netbanking and other services down for some users",
      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbk80dDQ5QnhWRGpYdmdselV4OWxKX0dmd2c5bHNfYmZzQkh2eW9JYzdTbklpTUVJckh2WXJBTjB6aUhTUUhFR0Z1TFFQdEJkcGI5Vl9saHhvNldKWnBiaTN2eGk1WTF0OXo0Qk44bnU1Nzc1MFUwbTdCUk5TSXcwRHVCR2RYLWJyNHJ6SzA1VGJwb20wb2FVeFVpbFlPNmNLU2trQXpQZGFVWHRWLXFDd2Rwb2tkYXVpanNPZDBSZEs5Vk5ZcEJNTmlpaDlVM211OVp0OTQzMmdFNTBieEhIN0NPUGYtR25W0gHuAUFVX3lxTE92d1NWTzU3RFk4dzRSd3g0Wmh0ZlBtcDl5VWJhQ1pEeFlJU0FMMjBLeG8xWXB5eEtBUnBMTGNlYVJEQ2tjaFFldFkyRlJSX3NGS0M2VFFLcFJEcHlRd1hpMS1HWl9IRmJLQXV4a0FwQ19iTG5GbFB4bXZOa2FjSmktcW13ejZIbkd0WUR4TExBZHVESzNyRU1BQlBCazZfYkY2VUVZQmg0endQNGx6R3NpYlFmTThyNWFOZDdYdGFsVUg2ei1JTkI1enJlRFZCaFpuUFYwWl9ERzY3cExOeVRBVlJCVXRxWERoRllZbHc?oc=5",
      "date": "2026-12-17T07:20:30Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 3,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "TradingView",
-     "title": "Charles Schwab\u2019s Thinkorswim Platform Faces Outage \u2013 Company Says Other Trading Platforms Available, Retail Flags Hacking Concerns",
-     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOdEhDcEd5dkpmdVlXWHdPRGI1MFEteGZWT3g2ZUVSYms3ZDNHRUk3eEU1NFRSdjBJZHJ2NzJ2VEotMTktYjI4bTkxYzN2eXBRV2c0cVN1RzJvNHllbHgxdE9raUI2LW12elBTd0Y5a21DLXo5VzdRYnFWVGdtZXhXZlAxSGdXWmQ3UDN1a1pFb0xQYmx2RWhiMWhKY0FRMExXb2ZLVThJMUNXZldQdW1IUTNTYXpMYU9XeGxzS01vMjRtZW5UZVZEZm1vYXUwRXVTOElRdlJpbktYYlA3MU9NcmtkNzZIMVRsb1QwWVFReUtsSV9TMmZRdmRsZ0VrT0JUTm5zYlhWZV9SalNhVmVaM2NMOVc4UEk?oc=5",
-     "date": "2026-12-17T04:14:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "CNBC",
-     "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDhnNUZrR1YyeW44b2dKaUpVNEh6Y0VHc3dsNm9kcWcyYlFxQXpIb21fd2NJYUluM1d5UjRTVVpPU29PTzdTOC1UUEtXWDhsNXhRR3NKeGpkYWhrekZ5OC1MQ1E5YThqekNRLUxsbDNDQVQtUUpyZTJmbWtSY1JLTWJNTG5rUXlZejA2UGpaUdIBlAFBVV95cUxOYjdpWTRubVlvb2JtT2ZXQ0NKbUtwa0EwOEQ4bDJ6V01wUDN5YmdWOXNUZjdpdnhoRlBYTF9lMFNrOGhxY2JBWGc4czFGT2xmLVRiVC1rQXNkZXdMczIxTkJ3RDZETVI5bHJIYmZGRHdjaXdJY2JmZlpoNnEzeFFQX0plbFVLWVRhbnRLenhMM0xyLTFh?oc=5",
-     "date": "2026-12-16T21:06:02Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "Neowin",
-     "title": "Charles Schwab confirms outage as thinkorswim still down after hours [Update]",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaV8zajAwUmpLUVMtaGdPZnpfNkY2dnk3REVVRE1YSTZxVlRoMzhhcHF0UEU3SXdjbmxCYUhEbGNqSzBDMWFHdm5JdFRVdG4xSElXQ09qa0FjYWFTZHNtREVuY0FEUFdQOWZ2RGV1bU00ZzFaUHotMnpkSmlFYWs1VF9qUUc1d2l0R195cDVyZjRha3R6TkF0Z21Hc1l0dw?oc=5",
-     "date": "2026-12-16T15:55:59Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -1699,6 +1768,30 @@
    "cat": "power",
    "headlines": [
     {
+     "src": "Iredell Free News",
+     "title": "Power outage scheduled for December 20 limited to small area in Downtown Statesville",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOEpCclBqMGpNUmxrb1YzMWVCd01YbzAyNFh4R2Q2Sy1KLWhpWk13aXlvUzBPXzBpVGxORE10N0d6SFdmVGFzajdhM2l0MkxtdW1IWkFsZDBOa0tHcjVFbFA5d2trc3JpLUtGT1poblFJN2t0RHQ3MkRDclRZa19xZ0syc3dLS1JJeWhJWGFJVVV6cEJ6a3hsMDkzTmYwRmpERmp5alA0MHNmMEVhMXAydnQwbXZrV2VWek9YMHN6M1lWenJiOGwwS3Y3UDIzWkVRbFE?oc=5",
+     "date": "2026-12-17T13:49:15Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "City of Statesville",
+     "title": "Planned Power Outage Limited to Select Downtown Statesville Properties",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjaTdORFlkaF9hLTAwN0ZEWHRLTlBQcHdEcWFWTGR2VzhNWmZWTGZsZmlEazBtQ1h2aGVkNlVTRnV1Q3dOQXN4cTFUVkR2cEpieGYzRA?oc=5",
+     "date": "2026-12-16T20:15:51Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
      "src": "Philenews",
      "title": "Power cuts hit nine areas in Nicosia, Larnaca and Limassol",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMlFuWWFXV0c4TUI2czdNd0pTSGdJakJENE1LV0NOOGYwZ290ck1rVU43R0JfU2NZd3JFUWZiU3ZOeGNaRjgwRm55Zlh3Uzl0djhjV0REcXlDcm5HekRSVE5DamI0Mlh5Ql9xNEVMX2ZnV0dEclItZHRCclI1Zm81VFlIUFQ?oc=5",
@@ -1723,19 +1816,19 @@
    "cat": "service",
    "headlines": [
     {
-     "src": "Nacionale",
-     "title": "What caused the thinkorswim outage? Schwab hasn't said, but the fault looks limited to the desktop app",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOazJzZnN2SHhVYnpuOWhIZHo1RGE2YmxnOVNQdTJsR0NScGxGRjlJZ0tObHJFZ1pMTTQybjdSUFZaaVNsYThsbkZpY3h6UDRqYmZWMEZ3SC1USzg4YlNpRUhZMk91UGl4eE1mb0s5MDRlYnozcFpHbDZELWhoN0hPYi0yVGw2ajFkY09fU2V1Um5xekJaZWthMEhEWkRzM1dEY0YzTW5pYnFGTmlZeVg0?oc=5",
-     "date": "2026-12-17T13:33:55Z",
+     "src": "UC Today",
+     "title": "Microsoft Ties Azure Storage Outage to Its Own Security Scan",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14dFpvY1pkT0E2NnJyeXc4VlNGZThqQ0EyTVg1VjJ0cWlmVHR2QTI0cWI4d1IzYVlua1RyYS1oRzNYX09RVkcyNU84ZzFLSGJ4YjNhZjVZSGh5RWRvSjY0dTZwMlNtVmFGYlpBSERRcC01ZU0?oc=5",
+     "date": "2026-12-17T13:31:54Z",
      "desc": "",
      "cat": "service",
      "outage": true
     },
     {
-     "src": "Peradaban.id",
-     "title": "Schwab Confirms Thinkorswim Desktop Outage as Users Report Problems",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pcEpYR0RLcWZnZ2xNSVhwUVN5WnFFeXVuLUFwODY1SWhINmg5ZGE1dW12S1dXNkF3WndyUHBFcnRJNlpOYTdaNm4zVlZSN2NsSHB4LWtaN1V3WEpHUWg2TERHRWFXMXpxYW9IUGFTQ0pELXNI?oc=5",
-     "date": "2026-12-16T15:43:47Z",
+     "src": "GeekWire",
+     "title": "Microsoft says its own security scan set off Sunday\u2019s Azure storage outage",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXM2RVl0RnFwUzhHaXBhMXB6OFMwaEZDYUE1Y1FvdHB5WnVWUk1iaDhNZDlZQ3FnVlg3NnRjMUMyMDMyTlFfNWQ5N0xxRllfSFVMTHV1SERuTGVZNVlkYXlUak0yQkpXSy1NZzZIU1loUVJuTklpN0FES2w3bGFWcW04OUFTU0hEQW5tQUpiMzlsMERWM0hUN29heGFBeFZaRVhwU044RQ?oc=5",
+     "date": "2026-12-17T02:28:43Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -1795,6 +1888,30 @@
    "cat": "power",
    "headlines": [
     {
+     "src": "Juno News",
+     "title": "\ud83d\udfe2 Canadians told to prepare for total internet blackout",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44ajRfZGhrYWRQdXNYbmhCVnRiV1VMUWhBc0FfZktKUTMzNnY0cmJjQ3ptTDRxTjlsLVlTYUZ4c19tMExJZkloOHFJTlNQYUJWRmkwQk1lWHZQTDdka2cxeGZmdWFjS2MzRUtNVmE2RQ?oc=5",
+     "date": "2026-12-17T12:05:18Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "UNILAD",
+     "title": "Canadian government publishes emergency guide urging citizens to take steps to prepare for digital blackout",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVdYTDc3NHFsbEZ6dXNkcVBKdGs3Uk80Nmc4Vnp4Qy11TGNQbURTalNuRnZyT3oycG1NUWhjdU9zbGlWTEl5NVpwZFR4aWFhTGxnWUNQM3hRQXBXYnlLQVRPTGRPelRnWC1YdWstZ1ZqbTJCX1dRS3B2NVRCYlhUcFpQWlZqM0NHV244enZuVEFpTjBnWmUyNXRtbTkxQQ?oc=5",
+     "date": "2026-12-16T20:19:18Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
      "src": "PA Environment Digest Blog",
      "title": "Associated Press: Cutting Power To A.I. Data Centers May Be The Only Way To Prevent Rolling Power Outages This Summer PJM Says",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZnlOU3ZjaTBva2NnTEswQ0p5LU95VmNnNi1SbU81ekVXMHJhNF9yN0FLY0k2enlReWd1R29hcXdjdUFBNnlWMHJ1VVc1X2tqY2xKd3FtVWdqWmNhNElucDNNQXZ5RFJ0LThocW0zTnAyQkxJYlNZVXZhd0U4YXVKRjNFUjdMaXFLd3QyTG5laUJ5QQ?oc=5",
@@ -1834,39 +1951,6 @@
      "date": "2026-12-17T04:18:08Z",
      "desc": "",
      "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "The Sunday Guardian",
-     "title": "Royal Mail Outage Today: Is Royal Mail Down In UK? Users Report Tracking, Website & App Issues Amid Sudden Spike In Complaints | Check Latest Downdetector Status",
-     "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQTzBOb0N5S0EzLVllRzhfTmtYVFpzQ1RncGdkckJOWVFkeWpFaUwzNjZDUk9uYm00cldXdEpRMDUtVnFzQ3VEZC05ZElRcVItQnBTdDFZclZ2N1JSaHp5aVFZMnZTQWlqVmY0blIzc2Q4aDg2d0FYeWxsTTFuOC15ZlFGWkJ6OEVVWElDbUxMODJxa0VIT2lpZTVNNy1hQk96WVVib3RfRzlxX1VoSkN5TlUtZW42RlkwRjIzRHk1bHhNcEd2MGpNMFJKN24ybTVfemVxamVxcHBsNWwzcG5aeGpGakJKODNoZ1RYN3dVdnE4WC1qNlVWTHZ4TUhmalpIM29lMllLamFkdk5oY3NJN09WODk0dThNSXhIekhnT0JveEFlNnfSAasCQVVfeXFMTU5zb1pHRjBqTFlxVGVnb0Y5VWEwaXp3OUJfVUJPYlh1NkdIY01wR0dMS0l6NEtoVnZ0Q3JFQWJwMkgxY01MWGFKOEE1VGo0aUJmTXdkVVRqZDlZOFhCZTNDbkQ2VDdHbWRrc0t6U3dIYzBscXVuZU1zSEQ5UzVPMnpjZHIwYVFIbHFWOXo3a0N5RWNiVUtTQ0JuaVF3Z0J1RXJZOEg3Y2VET0lXZDJ1ZnV0SXIzNXQ4T0FhNE9zU3EtTW8wcGlVSm1iNEplWkdRUk9CMHJ5enFJYUVleEpSRWpfVW1BZzBXQy1jRzN6R1NsRUJ6MXZUNGJ5VklVQ25qREpUc2lQT0dJR2VuZ0NRX0NiNjNWQUswUi1CbEtJdGI3UzkyaDJGVGFCMFk?oc=5",
-     "date": "2026-12-17T10:49:32Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "BeritaJejaring.co.id",
-     "title": "Downdetector Reports Rising Resy Outage Complaints",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02RkpFcmkxeVRZUFB4cmZDbWYxVGVwSVRwVUtuNTliMDlEd3RLM05xZDhFNTZYVDJyUTcxb1JyRC1ZRjdHYVViRUNDTy1YUXZJd0phMTYtTjRQT0xnQmtRV29keG9TTlJWdjFyemZRSnNrUQ?oc=5",
-     "date": "2026-12-16T20:08:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "The Sunday Guardian",
-     "title": "Thinkorswim Outage Today: Is Thinkorswim Down in the US? Users Report Trading Platform Issues, App Login Problems, Account Access and Trading Disruptions | Check Latest Downdetector Status",
-     "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPOE9Eel9pNUk2Z0pWcDRBb0V2ZmQxU1NnTGdObXZLQWRYWlJqaEdaWXJPQzRGRFh3WUw1Mkl1bFFOX3NkU20wc2FDc1p4MktzemUybW5FbWhhNlhpcHZDWk5ucUktSWFlM19NdzJmSEVYQ1BtcC1iWE1kbTRiaHV4WlQ2dERVNUE1REoxVlVvMGFDaFBrMWl6X1hudkpUZURjbm56bHZCbUxJdXJUVGJRMTJPWW5maENBUXZGQzhrUHl4WnpuZG5qYlNFM1o2bVcxOTR1WWhrUFU4MmF3SnhxbmRLSXRYTkhyUTFlSTdwdXpjcWVQVXJ1aW42VlFkNUpRWURSQnk1U0ZiaUZUdExnSXlmRDliTTFCZTJWTUFJdFdnSzB0LXhwZ05mcGlYZ0ktSGdGQklBaTFuelRTcDJ2WGlIcmhnaDZsZndvQTg2QdIB1AJBVV95cUxNRXBaNlhmdUhLWmplbHdSU2tkSmRuTVhfN2QtRnlKRDJBdXlrbkQ5YmdzME1qUWg4Q2taREdxU3hZOV9hODh2aFVBQ3RNR2k1LWt3UjcyUEQxaXpmM3hCbzR6cUpzV0dvWU1UN0pQMU8xTnB3MTBoZG42MEN5cTV3VUJvbTduQ3N0VFVCUDdQZWQwa1JoeDVhNmM5R21UZS0yNnM0a3h6LWxIUlM0UGU4ZjVZT3R4S1hUTzN6WmZOZmdObWIta19VMWttS3AtTzBqa1JHMDJKRmExakU2OVVjMEJDdXFWNTZJVjQ5a3lxRHRQNUZ4T0d5bHRnVkNScXFFR25qUktsSE01Rk5nSGtZb09RRWFFeTVzRk51MnNRUWZERV82WkwtOERYZExJbEp2NUVvSUNDYWd5eDloSHhjWDE5ZnMwbjVfUk5UNE51Vlk3c1hK?oc=5",
-     "date": "2026-12-16T17:07:35Z",
-     "desc": "",
-     "cat": "service",
      "outage": true
     }
    ]
@@ -1954,6 +2038,54 @@
   },
   {
    "pubs": 2,
+   "cat": "internet",
+   "headlines": [
+    {
+     "src": "BeritaJejaring.co.id",
+     "title": "Knox County Libraries Lose Internet Access During Outage",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ed1Zmd0tEcU9Vdk5QTUsxN3Mwdm40MmU4c2gtVEEtdW91MXVWR0UtVFdrSUREVVE1dXYtUk56OFpMRy1uNTR0MEZlNF82bFhaUTA4VWpuNnNrWHd0aDBocWoyRENJMzBwVmc?oc=5",
+     "date": "2026-12-17T09:38:34Z",
+     "desc": "",
+     "cat": "internet",
+     "outage": true
+    },
+    {
+     "src": "WVLT",
+     "title": "Internet outage affecting operations at McGhee Tyson Airport, Knox County libraries",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd0QzUmhnS3dBMGwxU255a2EycVNMQ0NTQ1JubE9ZR2p0SklKOW9pOWhNYW5PWnRsZEpQa3U3VUdidzNsUm5ucTVtYy1xWk9BVlQyMUtPdDZqbUZCLVlpYnRXeGR6bm9NVTZQTkMzeWlTNWFzQ3NNcmZadTYyby11VHJwb0IwTnhnQTNWSS01UGpMWGxKb1BqVVpidGdjMllEME93NVFGV3F1SUdhdlhZRGRmYWpkZlRo?oc=5",
+     "date": "2026-12-17T04:16:00Z",
+     "desc": "",
+     "cat": "internet",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "CoastTV",
+     "title": "Route 1 reopens after power line fire; outages remain near Rehoboth Beach",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZzRrS1RpcUZkR1kzaGtHQ09jbjhPNUJTMk5ES1dmemZiTklaWkdGSHhwc2NZNDBTREZ1SkRvcGx3cXQ5UmJLd0ZCbGx4UTR3VWhGM0FHeVJzOW9FZ2l0bGprczJyN2lKRGJSWTFZQ1hmdnY0TF9tYVk5dTdGN2s4RzdHUEgwRUZWbmlZMTZOQzNRMldrUHk1X2FqcGhSRFN0WExUUmF1LWFzakoxeU11LUlhSk9EcW9sa280VEtVNjVHVTJtTXFzdWREeWNyU1cwbHg0R1k0MmU5YVVQNTlLbG1oS2NfQQ?oc=5",
+     "date": "2026-12-17T08:45:03Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "WMDT",
+     "title": "Downed power line sparks fire, causes major power outage in Rehoboth Beach",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa3JBV0pSRXpoN2RaOEdLYkRzbnhoRjVyQXpTb2VsMlA2VGpFSlR3V3lrVzFXQnRqZ0NpS0hWaGdYdEIzZkFaV0FQY3VrTjRqWl81UHByMWd1QnBTZ0RJOFMtLVgxODcyeWM1d2NaYkhScXBsMFh4a1ZxeVdRVjZ5MEhpNzROamhQWEh5V29aMVFDeGprOFhNcFZMRmZHZ1FUUmZsc2cyVjN5NUh5SVF4NEpURlBuMnlxdGM0OG5CN0ZsdjhsejJYMzBWWEpZYjhfWGF1ZmstaVY5bHE5X0Roc0E2SQ?oc=5",
+     "date": "2026-12-17T00:46:00Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
    "cat": "power",
    "headlines": [
     {
@@ -1970,6 +2102,54 @@
      "title": "Iran announces winter power cuts to address energy crisis",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWHdlbGJGTnczSlpBWGtTVG54bmRnOThBdlBjNkVXUDNCRzA1VHVFMnZnOWdsRGtscE5PdlFyUHhtRXJoQXZCNVBpWGd3QWFvZDlfSFB5NXhXbVMzaVhTZmxvZDUzOENaSmFScmQ3WXJnZ3lfVmV5SXpCYmVobnlJYkZOWS1NNW1lcEgtWnk2UVB4aEo2OTlXUFdnOXJiWExTYnh6LWlKbmpLQ0lhOFhqdA?oc=5",
      "date": "2026-12-16T20:22:00Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "NBC Los Angeles",
+     "title": "Power outage leaves part of Disneyland in the dark",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmS3Z0Y21hWmhPX1FGWVZyY0FJU3hmRk9iQWpyLWN0M1Z3LVd0U2tYdFhicVMwZVdBZTFyeWdZV004TTBZSHNUTlV0bVhiYklLTkpjQ2M2ak9DT1ZqUUxPMjdWU2gyMDkwbzYyOGgyRXlUMmdsdlhTNEJMYkU2Z9IBhgFBVV95cUxPZ3A1YlFKd2ZwV1U5Y1FNcU1kY2locjdyZmxLSDlhRUYzVkdjMXB6QlR6V1ZsMUlwZ2ctaXRIYUZSamVpMFo4SlBXclBHLXd2SmtORU1feEh0Tzh0VEg1MFVObW05Ukc2R3lKWEt0SUQyVVZHYkg1T2dCWGVEb3R2MHpta2dPQQ?oc=5",
+     "date": "2026-12-16T21:39:07Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "KTLA",
+     "title": "Power outage plunges parts of Disneyland into darkness",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJNlNOUFpod05ZRU55dklWY0ZlWTU0TlB5Ti1ZQlhYcDBHQlNWTHVKWW12MFVSNWFwUFZEdGQ0ODBwNXlDa0p5cW9ONFlHMHpEdklMZUJnamVwd1ZaWWVlWnpmZ2RJcnpVemtvRERQbGNDR2RkZHfSAXtBVV95cUxNdnNyLUx4dUhyX1pzdUJnTFoybXEtbVl5ckRzLVI1TXMyWEpUcXV3NEx4LW1xRzVHT1RZVm8yWTQyVUNYQmZtUXhqay1FSldJbGExNFhXSDF5OXNZdncxT0d0cThwS3Faa0JYQUVXUGE4YWEyNXF6WDlMWE0?oc=5",
+     "date": "2026-12-16T19:08:40Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "LADbible",
+     "title": "Canada issues emergency checklist urging citizens to stockpile cash in event of mass outages and blackouts",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclVoeDBPeldHTlMxeUNGYWM5S1VteDhfLW5ZV0c0dGlBZE94NWt3cXpERkFJTTlZczhaQ3NYTnIxX2VyMkJVZHA1c19MeTV3YmhtMWRQSzlvaTlPMm5tM0MtVDU0YXBRSjRRR29ka053Zm9CVzVtM21QS0FYcHgtbmptSnZWUUw0Wi1LN2RCS0YxRW1xYjhKT012d2tJWGc?oc=5",
+     "date": "2026-12-16T18:48:54Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "De \u00daltimo Minuto",
+     "title": "Canada recommends keeping cash and printed maps in case of potential digital blackouts",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOHpqV2ZEdzkwMWMxbjhUZzlESmNwWjVLVWdLZzVCTVlXc2lyOGs3dTJWVWYwZmZaanhETVcyV3FpM2dhNk9UWjBOMlg0RE9ibTUxMy1neVBxd0FCenFBbzZxeTdZSmlYdlpzSWQ1c2lJWTUtUkxiU1pKN2wwRXE4OWUwRy1odEFJWkgwQi01SkdNUFl0VlJHb1JWRldPQ01faHcxUXZpZFZTbzkwMXROZURVLUpNaXJwcmVaMm1yT28?oc=5",
+     "date": "2026-12-16T15:23:14Z",
      "desc": "",
      "cat": "power",
      "outage": true
@@ -2029,71 +2209,11 @@
    "cat": "cyber",
    "headlines": [
     {
-     "src": "Anadolu Ajans\u0131",
-     "title": "Booking.com warns users of potential identity data exposure following cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVMzMWxNM3o1aU1zT3lnZFlFSTZqcWJHdFV5TTJ6alR2a0wyNEY2blBkeFQ3TXlySFRjMXU5UnowVWU2RlptcU9sa2RHMWMzYnhKYkNxX1VfRmRuazQzS18tblFyM1dTbEhnS2M3VURScWQ4SWl2NnhuaW9MbFc2NGV5aTF2dUxBNjQwWDczVEVaLVpXS2NLZWpWWHluT1lmenBMY2xEWDJ4ZWdGbUQ4RERFUEJTZElSUTNadk53?oc=5",
-     "date": "2026-12-17T13:55:01Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "CNBC",
-     "title": "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-     "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-     "date": "2026-12-17T13:53:21Z",
-     "desc": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "CNBC",
-     "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-     "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-     "date": "2026-12-17T13:51:23Z",
-     "desc": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "CT.GOV-Connecticut's Official State Website (.gov)",
-     "title": "ReEmployCT Cyberattack Recovery - CT.GOV-Connecticut's Official State Website (.gov)",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejNCeXRGQXpVU3BQVFNVd0JsZDU4Y0JRdjBZX21GTks2bTVpMmh0cGc1eHcwU2lIMF8waFEzUEVYUS1DTnFkczdqeWZhcVNEdEVDaG9ROElNbERvV0VFU0IxTWpxYV9IZWtTc0ttY0ZocE5Xb0dqTGV0ak1xdEZPeVNoakpfNWVE?oc=5",
-     "date": "2026-12-17T13:46:10Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "andovermanews.com",
-     "title": "Andover Says Cyberattack Notices Could Go Out By Month\u2019s End",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd052SU42dDRobmIza0NxZjhtbExxVmRkXy1udXp0M3JUdzNkbS1PVHRSTDhlb09fWXVDS3JrNVZ2MlZjOXVEMXZJQ2p4TGZjWjYyNXBvSF9KVTdFMjFrS1hqWHpNb3ZqeFd2aDg1Sk92eDR4SjVGcTM0QXJlSGtlN3JaQ2UzcUQxUXNYLU1VOA?oc=5",
-     "date": "2026-12-17T13:41:00Z",
-     "desc": "",
+     "src": "The Record",
+     "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+     "link": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+     "date": "2026-12-17T14:15:00Z",
+     "desc": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined\u2026",
      "cat": "cyber",
      "outage": true
     }
@@ -2104,40 +2224,10 @@
    "cat": "service",
    "headlines": [
     {
-     "src": "Frontline Magazine",
-     "title": "IndiGo and Microsoft's Disruption Exposes Risks of Cloud Dependence",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRlI3MXRQTWRaTDlXUm1LSkk4UElSQTl1TzVZQmctNWhtdmxub2Y0djF0RW9MYWduQ2RBQjBEYkhlSUNzM3ZCNlAyTTJudnZ5VEpMT213cEljRjViVElRTDFPeHYzRnpZelhSblJfTC16aDVpV2JQUG9DeWFyTXBoRzZENmp1aEgxRUZhLXIwcFFpU0NEcnNnSGxJLTNjbkZM0gGnAUFVX3lxTE0wWXJ4ZC13Q0dyVTZfNlBXRHpsa2Y2WDFhY3dfZ2NMNjluTGtSU3NmUU1zbENVaThpaHFmaFVTaUNqd3RQM2JJTG0zRVRlUXZ4X0lGRlRId3BKLTdRbWtnMUFGaGRBVWR5V1dmZWxTSkdDX2lwSDlUU2lfSGozX3VjQ01CMlBkX3d6OGZ0bXoySnc1UUtjTGhueGNUSGZIeE9VeTBfeGlv?oc=5",
-     "date": "2026-12-17T13:02:54Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "power",
-   "headlines": [
-    {
-     "src": "WMUR",
-     "title": "Thousands in New Hampshire wake up without power after heavy wind and snow",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWlFsX0ZwWDh6a3hyNXFlMTQyQ0VaSGt2NlpneG5iOUxKWTNhV2dXVW9ZUkdieGhnWEk4R1paNWV0UzRkOWk5ZzgtcEJ1cXZhOVZkWENvelhRZEc3Wmd2ckhVSFAyc2pmS01ySGtFTjhyR0I4MWFRdE95MVhFTFhpSlZ3?oc=5",
-     "date": "2026-12-17T12:24:00Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "The Hans India",
-     "title": "Microsoft 365 Outage: Outlook and Teams users face sign-in problems",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1pOVmpNN0JMN3F0SkZhTDNybGF5S2lDazJxZkwwY3lxVXZXX1dvYnlpR3ljTXpBZEF6b2hyTWtyWXFqLVQ0NU1OdWtHekVVWTRXVXZsdXBSSzlJWFN0UVA2NTlXYTZFVXJaaUl1QkJXRDJVd1BVYm9JZHJ6YU5EamtDdnpzUDN3U0tsT3liNFR3czNpNk5kX2NuSk9feXpWdnlJMDZqdE9SM1ZK0gGyAUFVX3lxTE9QbGMxYTRMLWoyc1c5SGZ1UFFpaUZqUjF6eHZUXzVZSHRGVEpjSWkzYzl4UldtVU82RzlaaHkwWnpuMHU3M1lXRXRpSFhKbU9CTWNCS1g0X1VPUlgxdGw3ZkxXMGdhYlU3N0trbFBIa24xY1ZXY3RaYlBhRlNBSWVDQWxSbHhRQ1R6OEo0OGstaHBGWDFNSXpmeGFjTHYxd2twQ3Bhelc3cURZNzJKQUE2UkE?oc=5",
-     "date": "2026-12-17T12:19:54Z",
+     "src": "The Southeast Asia Desk",
+     "title": "\ud83d\udcbb Southeast Asia leads global AI adoption, but pays $1.6M per outage: New Relic report",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeFBwWW1vb1ZWY0ZDUkRzZkR4UGIybmpOSXJOb0lHc2xoejlvM0czV2ctVUt5YlZuXzNpMlBnbFZCcGRhaVdUNWVJSXdtWml0OU5LQ1ZjRmpwU0JwWm5GeTJuSE1ROWtHR3NiSU8wNkpuZHNWOEhVZV9UWDI1X0ZySjhoVktYaDNWbHctb25HOEhxUjlWYTlTVk51UEk?oc=5",
+     "date": "2026-12-17T14:00:43Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -2149,19 +2239,16 @@
    "cat": "cyber",
    "headlines": [
     {
-     "src": "WECT",
-     "title": "When Connecticut will reveal its unemployment cyberattack precautions",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmFjemtCYXpmZTdPT3dmV0xIdmVoT3d0VGhjd3FUNjBfNDZtWkF0THJJcDduT3h5SW9jTjV0REh5UGFLazhxLU8yS1hoYTAtd3JZakNlbXk2WmFSeDlvZ1FHVWF6RHJ0MVExR0p2cGtsR01yTnRrWmhPYjAxdGo3YkVjZDJzZTZibEo3cnFGWVY5VjE2OGMxZkdWSVBGVDUwTExEd3R0LVVaQ2RM?oc=5",
-     "date": "2026-12-17T12:17:43Z",
-     "desc": "",
+     "src": "Guardian",
+     "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn\u2019t Australia doing the same?",
+     "link": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
+     "date": "2026-12-17T14:00:42Z",
+     "desc": "If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn\u2019t better warn them Get our daily political email , free app or daily news podcast At a\u2026",
      "cat": "cyber",
      "outage": true
     }
    ]
   }
  ],
- "failed_sources": [
-  "gnews:2",
-  "gnews:0"
- ]
+ "failed_sources": []
 }
