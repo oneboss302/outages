@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-18T21:00:29Z",
+ "updated": "2026-12-18T21:15:22Z",
  "counts": {
-  "internet": 6,
+  "internet": 7,
   "services": 4,
   "hazards": 0,
-  "news": 26,
+  "news": 27,
   "correlated": 2
  },
  "internet": [
   {
    "loc": "country/TN",
    "name": "Tunisia",
-   "score": 461507.7698793189,
+   "score": 461993.05670358735,
    "sources": [
     "Active probing",
     "Routing (BGP)"
    ],
    "start": "2026-12-08T23:20:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "TN",
@@ -27,12 +27,12 @@
   {
    "loc": "country/GE",
    "name": "Georgia",
-   "score": 272976,
+   "score": 274296,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-16T17:23:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "GE",
@@ -61,12 +61,12 @@
   {
    "loc": "country/TZ",
    "name": "Tanzania",
-   "score": 71487.90896159317,
+   "score": 71556.1877667141,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T23:20:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "TZ",
@@ -76,12 +76,12 @@
   {
    "loc": "country/BR",
    "name": "Brazil",
-   "score": 11590.909361131671,
+   "score": 11606.911536963882,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T08:00:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "BR",
@@ -91,12 +91,12 @@
   {
    "loc": "country/MV",
    "name": "Maldives",
-   "score": 5124.365482233503,
+   "score": 5147.208121827412,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-16T13:00:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "MV",
@@ -104,14 +104,39 @@
    "news": []
   },
   {
+   "loc": "country/DE",
+   "name": "Germany",
+   "score": 2035.8090185676392,
+   "sources": [
+    "Network telescope"
+   ],
+   "start": "2026-12-18T02:37:00Z",
+   "end": "2026-12-18T20:50:00Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "DE",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/DE",
+   "news": [
+    {
+     "src": "DW.com",
+     "title": "Blackout in Germany: a village prepares for the worst",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1JMY0R4MGlHcnlxZUxESzZMV0VKM1VyZHJwT2prazRaRlA5V1M4Si1INFJLQmlfVVd3YmtfS0RvcXpSYVFNMmpoRk1oV0w3UU5CaFRGYTJZZ2RoVGMzaDNhQUQ4VnJQdWw5WTBsRWY5c0k0SjlhZDZ4MDVZdDUtOE9BRENrVkNDSFhwNGI3WmNDajg?oc=5",
+     "date": "2026-12-18T10:29:14Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
    "loc": "country/TD",
    "name": "Chad",
-   "score": 260.8695652173913,
+   "score": 326.0869565217391,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-18T20:05:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "TD",
@@ -164,31 +189,6 @@
    "news": []
   },
   {
-   "loc": "country/DE",
-   "name": "Germany",
-   "score": 2035.8090185676392,
-   "sources": [
-    "Network telescope"
-   ],
-   "start": "2026-12-18T02:37:00Z",
-   "end": "2026-12-18T15:29:00Z",
-   "ongoing": false,
-   "kind": "country",
-   "code": "DE",
-   "url": "https://ioda.inetintel.cc.gatech.edu/country/DE",
-   "news": [
-    {
-     "src": "DW.com",
-     "title": "Blackout in Germany: a village prepares for the worst",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1JMY0R4MGlHcnlxZUxESzZMV0VKM1VyZHJwT2prazRaRlA5V1M4Si1INFJLQmlfVVd3YmtfS0RvcXpSYVFNMmpoRk1oV0w3UU5CaFRGYTJZZ2RoVGMzaDNhQUQ4VnJQdWw5WTBsRWY5c0k0SjlhZDZ4MDVZdDUtOE9BRENrVkNDSFhwNGI3WmNDajg?oc=5",
-     "date": "2026-12-18T10:29:14Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
    "loc": "country/MY",
    "name": "Malaysia",
    "score": 76.71069323184837,
@@ -223,12 +223,12 @@
   {
    "loc": "region/1883",
    "name": "HaZafon",
-   "score": 1099933.3333333335,
+   "score": 1101100,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-09T01:23:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1883",
@@ -237,12 +237,12 @@
   {
    "loc": "region/1885",
    "name": "Jerusalem",
-   "score": 600487.0967741936,
+   "score": 601890.3225806452,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-14T10:06:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1885",
@@ -251,12 +251,12 @@
   {
    "loc": "region/1467",
    "name": "Tbilisi",
-   "score": 535857.1428571428,
+   "score": 537035.7142857143,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-14T03:25:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1467",
@@ -265,13 +265,13 @@
   {
    "loc": "region/4089",
    "name": "Tunis",
-   "score": 479006.51689247123,
+   "score": 479510.2040816326,
    "sources": [
     "Active probing",
     "Routing (BGP)"
    ],
    "start": "2026-12-08T23:20:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "4089",
@@ -280,12 +280,12 @@
   {
    "loc": "region/3243",
    "name": "Makati",
-   "score": 332986.11111111107,
+   "score": 334444.44444444444,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-16T12:00:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "3243",
@@ -294,12 +294,12 @@
   {
    "loc": "region/1881",
    "name": "Haifa",
-   "score": 254434.78260869568,
+   "score": 255869.56521739133,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-17T00:45:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1881",
@@ -308,12 +308,12 @@
   {
    "loc": "region/617",
    "name": "Atacama",
-   "score": 152134.4537815126,
+   "score": 152336.1344537815,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T00:30:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "617",
@@ -322,12 +322,12 @@
   {
    "loc": "region/4219",
    "name": "Dar-Es-Salaam",
-   "score": 98252.19941348974,
+   "score": 98346.04105571847,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T23:20:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "4219",
@@ -336,12 +336,12 @@
   {
    "loc": "region/618",
    "name": "Coquimbo",
-   "score": 88360.08676789587,
+   "score": 88477.22342733189,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T00:30:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "618",
@@ -350,12 +350,12 @@
   {
    "loc": "region/1846",
    "name": "Kordestan",
-   "score": 78099.0099009901,
+   "score": 78178.21782178218,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1846",
@@ -364,12 +364,12 @@
   {
    "loc": "region/495",
    "name": "Alagoas",
-   "score": 65169.145873320536,
+   "score": 65259.117082533594,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T08:00:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "495",
@@ -378,12 +378,12 @@
   {
    "loc": "region/3375",
    "name": "Giurgiu",
-   "score": 62339.590443686015,
+   "score": 62395.90443686007,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T08:20:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "3375",
@@ -392,12 +392,12 @@
   {
    "loc": "region/1850",
    "name": "Sistan and Baluchestan",
-   "score": 58574.25742574257,
+   "score": 58633.66336633663,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1850",
@@ -406,12 +406,12 @@
   {
    "loc": "region/2940",
    "name": "Osun",
-   "score": 49744.68085106383,
+   "score": 49808.51063829787,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-10T18:15:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "2940",
@@ -420,12 +420,12 @@
   {
    "loc": "region/1827",
    "name": "Mazandaran",
-   "score": 44733.45935727788,
+   "score": 44778.82797731569,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1827",
@@ -434,12 +434,12 @@
   {
    "loc": "region/491",
    "name": "Paran\u00e1",
-   "score": 41492.99934877663,
+   "score": 41550.28374732533,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T08:00:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "491",
@@ -448,12 +448,12 @@
   {
    "loc": "region/1835",
    "name": "Hormozgan",
-   "score": 39819.23076923077,
+   "score": 39859.61538461539,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1835",
@@ -462,12 +462,12 @@
   {
    "loc": "region/2218",
    "name": "North Lebanon",
-   "score": 39493.82716049383,
+   "score": 39530.864197530864,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T18:30:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "2218",
@@ -476,12 +476,12 @@
   {
    "loc": "region/492",
    "name": "Santa Catarina",
-   "score": 38842.168392721316,
+   "score": 38895.79310748347,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T08:00:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "492",
@@ -490,12 +490,12 @@
   {
    "loc": "region/2004",
    "name": "Portland",
-   "score": 37222.22222222222,
+   "score": 37333.33333333333,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-15T09:20:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "2004",
@@ -504,12 +504,12 @@
   {
    "loc": "region/4358",
    "name": "Ivano-Frankivs'k",
-   "score": 36626.77725118484,
+   "score": 36660.545023696686,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T13:55:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "4358",
@@ -518,12 +518,12 @@
   {
    "loc": "region/1840",
    "name": "Zanjan",
-   "score": 35898.05825242718,
+   "score": 35934.46601941747,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1840",
@@ -532,12 +532,12 @@
   {
    "loc": "region/1838",
    "name": "Qom",
-   "score": 33111.94029850746,
+   "score": 33145.5223880597,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1838",
@@ -546,12 +546,12 @@
   {
    "loc": "region/1830",
    "name": "Yazd",
-   "score": 31844.4976076555,
+   "score": 31876.794258373204,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1830",
@@ -560,12 +560,12 @@
   {
    "loc": "region/2128",
    "name": "Svay Rieng",
-   "score": 29023.529411764706,
+   "score": 29058.823529411766,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-10T07:30:00Z",
-   "end": "2026-12-18T21:05:00Z",
+   "end": "2026-12-18T21:20:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "2128",
@@ -635,7 +635,7 @@
     "Belo Horizonte, Brazil - (CNF)",
     "Hagatna, Guam - (GUM)"
    ],
-   "n_components": 52,
+   "n_components": 50,
    "news": []
   },
   {
@@ -945,9 +945,9 @@
    "cat": "power",
    "headlines": [
     {
-     "src": "NewsRadio 600 WMT",
+     "src": "WBZ NewsRadio 1030",
      "title": "Data Centers Face Power Cuts To Prevent Blackouts",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUxaQ0R1TGM4SWhvTkprbHRsY1lhcldIakRVZ2IyMDhndUYwb214SEptSDlCNFdfcmh0c0huc0ZfdmZxZHBuWHlPZFB5VzFHUTRLWUlEMTV2Tzl2eFBVbjlKWUc0MXRpRy0tc3lFZFlpOHJoa3hEQ3FmMXVYTFo1OEk1RjcyOHJGTkFoaXFfcnVpY0twLTJUaXBGcVBEX2E1bHc?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd09QRUV1cjJHbWc4OVBlU05wMUlXd1lQS1pyQjNiTnZ0d3l2RFJoUWVsaHUxdXg0NG9ZOVVsZlItVWtsR0UzR0RwcXpDTjR2N2NuVkVtY193UEtRZ3JiZmVMcVl3eGZMYnBGVmJYNE5BRThnaHo2OENZdHpYSEp6SVE5RTVkRE1YZUhUU3BXRmR2M3RLQTNlVC00d0tJSWVnY2x3?oc=5",
      "date": "2026-12-18T20:52:00Z",
      "desc": "",
      "cat": "power",
@@ -1140,6 +1140,39 @@
    "cat": "service",
    "headlines": [
     {
+     "src": "BleepingComputer",
+     "title": "FreshBooks takes accounting platform offline after security threat",
+     "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+     "date": "2026-12-18T21:11:31Z",
+     "desc": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "MLQ.ai",
+     "title": "AdvancedMD takes EHR platform used by 65,000 U.S. providers offline over 'security concern'",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd1hCbk9CbFB1aEtXNG9LRnJ0cS12Q0dZSzdLTnl1RV9EN2JYeHZVWHdBakh4NVlWWm5nYVR1YW5xUDZxMEFMV21FcFNTZlhEMU5ERXdCMzNXZEFYWm1EMzlHQnRKdHlWX1R0TFpYS1o1NWp3ZDBCZHlZcFdZUWZrc19nMjc4anM2d1hiUjUzY3pENC05YnJZU2tFMjU2TjFEcUl1NVpxSko4a2s?oc=5",
+     "date": "2026-12-18T17:21:18Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "TechCrunch",
+     "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a 'security concern'",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDVVOXQ5VEUtOHJKOGhTcFROeGk1VGR4Q3lhUGJOQlU3WWdORGVPNko4aUtEd180b25HYWE4eEpDZjNuSnZkV3BHSHZWVW1ydTNWLUQ3eTFpdjltcG9VRFB6V0xycEFYY3NlVnZMV2RQQXctTHgwXzhTdUY3aF9RQXVucVlROU8zSVF2OTlLamhGRFllRER3SHVyRlI4QkpuOE10bTUwaWZVLTRmTEhUQlZzaGVyQ2tPZjFxbFlqd3NCRVRGc1E?oc=5",
+     "date": "2026-12-18T17:04:15Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 3,
+   "cat": "service",
+   "headlines": [
+    {
      "src": "TheTravel",
      "title": "Miami International Airport Hit With Sudden Baggage Outage As Long Lines Loom Amid FAA Departure Delays",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUW15TlNKMVhUcDg0LTF1NmxSbnBWRU5SWDQ4bDhoRno1S1FPcWx3SXlBS0ZnVTRjVnIzU0FMUE9sNkwwVnBMQURNSGFFaEJKQXZKV0NSeFVyZUhvb2hOaXdxRXVBOS1sU2hybGlibkM0MWotb2o4QTd4RjRHcWtaX1hRczhzZnd2UXNQN3FHQzhWY3lfYWFva1pPaVdVWjBmU19mRlZxM3NXQ1czWmhjeER4cWF6MlZTU2ZvRjI2U0xhalpSTjNHX1dn?oc=5",
@@ -1206,39 +1239,6 @@
    "cat": "power",
    "headlines": [
     {
-     "src": "Ukrinform",
-     "title": "Power outage schedules to be in effect in most Ukrainian regions on Saturday",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUnZVR2JmWmdRT2VFUzBPaVVhZmkwaGdoWVdaVVJlNFU4RWk3R1EyeGpmd0RoNUpQeXZzSUFadEw0b1lMUm5YLWNkbjFtVm85SXNJYVZjcUJhMHRBandsYS10X2ViQmlyLUE3LXZrSWRVTVpmb0VtdkdhOFhjUlJyRmdYQXlNeHYyQ0VQVHBvbXJyYmdGRzJVdnhJUklMVW5VVEJpTzZiLUNib1RWRUp1dXBYbmlvYTJMUXN1bW9MQW56Ykc2ZnBxcUln0gHPAUFVX3lxTE5FNXdlVEFHQldXYUhTX29USnNjbDV6M1FKSGlIWjVTTE1kM2piQ0xZYzA3N29Pa0duNUJHTUdDUEFIZEFmR0N0UUxmYVhvNVFfdXNRRUtFYVpjNHlQUy1hNU05TlZHUDljQW5qWEVybm81enpRa3NXdFZmbW5halVsSGV0UFNuRU00R3gwSlhtVUx0R1NTUktIc1l0VVJ0eHA2S01KOUQtZEt1WGpYb1hTNm41TmZsMXd6dXo3TXlBQkxtdEYtMm9QZEQzN3hsTQ?oc=5",
-     "date": "2026-12-18T19:54:00Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "Operativ M\u0259lumat M\u0259rk\u0259zi",
-     "title": "Power outages reported in six Ukrainian regions",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTk9MRTE0UGRBOXpWRjBkY0w3dU9oT20yZDZjaGEzUUc5QkJET1RaUHV5SjBfQlZkUjRnQ0JaZnhCT0pkMDItWTh1RlpjNzBvSHF3YnlBMVNXSHFHVC1DTFVJNk9OcHNRaVU3WEhWaTZlS29GLU5QS094RURsNFJpUlA4aGhLbFZYX0k4?oc=5",
-     "date": "2026-12-18T08:50:39Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-     "title": "On December 19, schedules will be in effect in Ukraine \u2014 how long Ukrainians will have to sit without electricity",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYjZ4T1lEOGdGSGxYbE1neFpnRS1KLURhWmkzRF9ySkZJZEVZUGVmOGNZMmJjVDZlaWxKWEUteFF6MEtSVHZVXzNSRXl0NDhOLW5JZU02TFpZMHlnVjJWUWVjeWRiTnVCUzZhY1dTNHQ5dFJoSU9oSVNuTjFGU2wxUGY0NGZIS2lGRVRuS29jMUJUbVNEenJ3NmNmSjh6YWxybnBoT2dydmdrMWR6Q05Kd3NYVE5oaGVkY1U2RmtiQTlkUEVWTnpSRTJHTEhkZ0RFZl8xUWNFc9IB1gFBVV95cUxPTHdFbUFYaDFRMVlyU19mc2puaDB3aXFISG1PR3pFOUE0YTUwZFBBdjk4UGQwUjZQTm8wTHVNMjBkcEdGUWlKU1E0bHZxellqR3pubi1pSkcxWFdLS2J0ZmhXSmI4cGw1Tm1rLU1NcWltanRVTWJPUVBsR0U3Vmx4S3A3VjJQN054RnpFb0FDQWVSS2F4elJXQ0hOU2I5WTV3WVlyZ1Q2ZWp1WHd5amloZVFlalVkN0s2a3RxRWtadU1ZZXFueGh1MTk0QjNRM2tocjl2cmN3?oc=5",
-     "date": "2026-12-18T17:53:05Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 3,
-   "cat": "power",
-   "headlines": [
-    {
      "src": "The Hill",
      "title": "Rolling blackouts possible across DC region next summer as data center demand grows",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXBQRU5jeVJNakp0TUQxTWhfbWhrR2hVZkRCWTlnczdBcW1oZ3NxWVVQd09QTGlSSmdKWWZhcmhYZ1dfSEdrcWFyZnJhQ0QtdXdKMVl6S09PZE55V0trQWZPd1hkcGFkUmRHSUtWNmdBV0Vxekdoc1JzNlFzdTY2dUlEVWltVXJIS0xwTEFScWUycTVrTzVBZ1dkYWRfS1hGeUJhU2ZtcV9hSVpDMXfSAbMBQVVfeXFMTmhlcm4zRXU1N096ajBiOTRVb3gtbEVUaEVUekZKNUlHMk1UQ1YzMDZfdUhXcEZNcVpCRFoxMlJub1FPN21SdzEtaG8xUDZWN1hRZ195SGxhckR3RXNxQmsxd0JTSU84VEJmWElhc3FDUGFFNjZwdnFvR1otdC15Z1c1UTFGZHV1emtMeHU0cF8xcTNwQ3UzcXJ4VjV3NjdEaUlzZENsRzNfaGRKZHVBR0pEdEE?oc=5",
@@ -1272,6 +1272,30 @@
    "cat": "power",
    "headlines": [
     {
+     "src": "KSDK",
+     "title": "Ameren giving out $150 in grocery vouchers after Thanksgiving power outages. Here's how to get yours",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc0UxY3E4OVpYTUxFQ3ZmLWRVSG5UVW1SdGFxdWNuRUZWci1iWkVHSUplbGtkMDRDUXhKSXFpSWFPUnhsZ2Rac214TXFIaFNiTl96OVU2QkxsV2tpZnRXd1cybzBwWkd1cWJsN090WmFhUmhiRDhwMXAtZGxLVEZWSTg0by1qenllV0NpUzdfVkJDZG8yTHhWQ3JCS2ZyOENSZkwyNHVyeHdjc2lBMVlhSG1remphTFpidUFFQmdqQ2hyZVRGcEdFRVo2U3EwRURzRUVldUJhWDUxenpGUVh4OU50TnJqTHRzWVVGaW9n?oc=5",
+     "date": "2026-12-18T21:08:46Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "FOX 2",
+     "title": "Ameren offers $150 Schnucks vouchers after Thanksgiving power outages: Do you qualify?",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0ZTNkNpLUI2Y3RObm85djB3WWFKRjYtQlhpM0NqTzNmYkR1WHpCOFp3ZTVMMllfMEM5dE9teXZOSTJJM3dnUmtfWmtGS2lpTFdMYmZLdHlxbEpxelBLMmN0VHpSNE9rbmtPalI3VkRPRTNCRzlaTzdEaXNWV3AzV3JUWmRHTHBYRzFkUFFJM3VlNklzdTVfeGdYczFEZ1hGbDAtczBnY0RPek1tY2RZUlpsdlRLanRxckHSAb8BQVVfeXFMTzJ0UEdKUElJQmd3SktsSU44NENkSkpRZmR6MGlqZG5QM2UxMUR3UEpseWRILURCZ25VcWJBUkxPSkVzMmliNmNzbzR6LS1URWtMZnl1YkU0NGFzRzNHdmZoUkJ0bUk0dW1obllnSHZpel9RazRvSEtRVC05UUJVUXRycmhCSVJDbXZWOVA3Wm1FeUs3Z2tKZDcteGJXUjc0ZnJSMzBPTGhBaHJmU1ZGaTBaOWNrVnNYUmtwLWJrQlU?oc=5",
+     "date": "2026-12-18T20:29:46Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
      "src": "Daily Beirut",
      "title": "Power Outages Hit Crimea and Russian-Controlled Areas in Kherson and Zaporizhzhia",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMEpycXlYNG50cmpwOVRfcjRMZ3AwTVRpTE5FOV96VGk1U0JfWFE1X3VodE5WMktMMTRlQ1hvY0lFNnY3WjI0aHVyTWVlN3FkTjNBbEFySkJrUWY0YkgxdlVlTkF4a18tYmRwUzREaHFWTXVCRkpMeGd4SlVPVV9wcg?oc=5",
@@ -1281,10 +1305,10 @@
      "outage": true
     },
     {
-     "src": "Reuters",
+     "src": "ThePrint",
      "title": "Power cuts hit Russian-annexed Crimea, Russian-held Kherson, Zaporizhzhia, officials say",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDhrelhVM0UyUzZFbU9mcUNHazhqUDdJNzV5dXdRbThPTU1CclpqV3FxcHBwcjlJdE90OE9mQU9WZWV3ZUpXN1VobHRiWV92cDNrZkRNRndUdXdLbVRSWHp3U2dIUU1JTm4tZGpYaHdMVkh5anE5OXBxY3UtOGRkNnUxSTdSQnpnWkNBNUpOaDJPeE9IaU1kTE1iTHR3Q0VNWGtJMGxNZDVkaG1aMWhjdUEzYw?oc=5",
-     "date": "2026-12-18T19:28:26Z",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMEFPTkhwM0U0SVBwcnlRWTFHeTlOa0ZLWGpNYkJhTEpPLWFzNWNLbmtRQ0dRcmdwYXNQclhPbzJiWGI5UHBzX3VGSFNyN3dncGJRdWJ1Y2E1dFB3WE9oNGNLOF9vRmxtUTZLUElkd2ltSGtYOFdjMmpnTzMyVmtuVHo0QWtaM1B4LXhsaHpZUG1yYnhpa1d3Vk1kbDRISzFzTGNDRWpXN0lOOTVqRE92WEhvN3NZeGRRaUF2MtIBwgFBVV95cUxPUEZodFQ5enVlV2FJVkEwV1hFMS1TN2ZVcUtHWmM1MXBNdk9OZVRNd3FGU0NNbm5DU2xxMWFIZDd4ZTdvYmtUaEVnaUEyVXEwRzFCbHpJcXZGWThZUGluSnplYUJVSnBYMlBIN2ZvQkR5NDkwVjRfVXcyMTBYR3FzdndRdGxxdXNhcmhaMzZnZzAxOXYyZzV6TDJLTW05blJYSVdocjNla05FMDhEZXVqZldLN2V3aUMzNnpteGd0UTc2dw?oc=5",
+     "date": "2026-12-18T19:00:04Z",
      "desc": "",
      "cat": "power",
      "outage": true
@@ -1365,6 +1389,30 @@
   },
   {
    "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "Ukrinform",
+     "title": "Power outage schedules to be in effect in most Ukrainian regions on Saturday",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUnZVR2JmWmdRT2VFUzBPaVVhZmkwaGdoWVdaVVJlNFU4RWk3R1EyeGpmd0RoNUpQeXZzSUFadEw0b1lMUm5YLWNkbjFtVm85SXNJYVZjcUJhMHRBandsYS10X2ViQmlyLUE3LXZrSWRVTVpmb0VtdkdhOFhjUlJyRmdYQXlNeHYyQ0VQVHBvbXJyYmdGRzJVdnhJUklMVW5VVEJpTzZiLUNib1RWRUp1dXBYbmlvYTJMUXN1bW9MQW56Ykc2ZnBxcUln0gHPAUFVX3lxTE5FNXdlVEFHQldXYUhTX29USnNjbDV6M1FKSGlIWjVTTE1kM2piQ0xZYzA3N29Pa0duNUJHTUdDUEFIZEFmR0N0UUxmYVhvNVFfdXNRRUtFYVpjNHlQUy1hNU05TlZHUDljQW5qWEVybm81enpRa3NXdFZmbW5halVsSGV0UFNuRU00R3gwSlhtVUx0R1NTUktIc1l0VVJ0eHA2S01KOUQtZEt1WGpYb1hTNm41TmZsMXd6dXo3TXlBQkxtdEYtMm9QZEQzN3hsTQ?oc=5",
+     "date": "2026-12-18T19:54:00Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "Operativ M\u0259lumat M\u0259rk\u0259zi",
+     "title": "Power outages reported in six Ukrainian regions",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTk9MRTE0UGRBOXpWRjBkY0w3dU9oT20yZDZjaGEzUUc5QkJET1RaUHV5SjBfQlZkUjRnQ0JaZnhCT0pkMDItWTh1RlpjNzBvSHF3YnlBMVNXSHFHVC1DTFVJNk9OcHNRaVU3WEhWaTZlS29GLU5QS094RURsNFJpUlA4aGhLbFZYX0k4?oc=5",
+     "date": "2026-12-18T08:50:39Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
    "cat": "cyber",
    "headlines": [
     {
@@ -1431,30 +1479,6 @@
      "date": "2026-12-18T16:10:34Z",
      "desc": "",
      "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "MLQ.ai",
-     "title": "AdvancedMD takes EHR platform used by 65,000 U.S. providers offline over 'security concern'",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd1hCbk9CbFB1aEtXNG9LRnJ0cS12Q0dZSzdLTnl1RV9EN2JYeHZVWHdBakh4NVlWWm5nYVR1YW5xUDZxMEFMV21FcFNTZlhEMU5ERXdCMzNXZEFYWm1EMzlHQnRKdHlWX1R0TFpYS1o1NWp3ZDBCZHlZcFdZUWZrc19nMjc4anM2d1hiUjUzY3pENC05YnJZU2tFMjU2TjFEcUl1NVpxSko4a2s?oc=5",
-     "date": "2026-12-18T17:21:18Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "TechCrunch",
-     "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a 'security concern'",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDVVOXQ5VEUtOHJKOGhTcFROeGk1VGR4Q3lhUGJOQlU3WWdORGVPNko4aUtEd180b25HYWE4eEpDZjNuSnZkV3BHSHZWVW1ydTNWLUQ3eTFpdjltcG9VRFB6V0xycEFYY3NlVnZMV2RQQXctTHgwXzhTdUY3aF9RQXVucVlROU8zSVF2OTlLamhGRFllRER3SHVyRlI4QkpuOE10bTUwaWZVLTRmTEhUQlZzaGVyQ2tPZjFxbFlqd3NCRVRGc1E?oc=5",
-     "date": "2026-12-18T17:04:15Z",
-     "desc": "",
-     "cat": "service",
      "outage": true
     }
    ]
@@ -1701,45 +1725,15 @@
   },
   {
    "pubs": 1,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "MyJoyOnline",
-     "title": "This Saturday on Newsfile: Anti-LGBTQ+ Bill, Jema tanker explosion and MTN outage",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDhqdWd5aTd4YUlxbjRHTWZGR3VLaUdjUkF3V2hwZVVMNEdlYjIzc1ZoTzdMeEZuQ2I0RmkxRnhUU0hVSXRhekJBajVyVzE3dUtkTm1FaG1SZ016STZUS0EtdkNSd2tlZm1NcXA3ellUVDVwSm5Ra1VkeG9IeTM2WGNyTU9OampQT0VWR0dNdDdnZlJiV1ZpWGhlalNRY1RPRXJmd001cDRjXzg?oc=5",
-     "date": "2026-12-18T20:54:42Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
    "cat": "cyber",
    "headlines": [
     {
-     "src": "Benzinga",
-     "title": "QUICK SPARK: Ardian Hit By Major Cyberattack as Hackers Claim to Have Stolen 500GB of Data",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUWlTYi11aGhkZldRUUxNWC1rNkZPcGNHU2RwOHpfaWQ3ZDNqb2lVc29OMzRZOGZDU3FXcjR2X1loM05nWW1UZHBrV2llOV9BbmdhTXVpZ01zU3RpZW1VdTBWTm5FUnJ2RTF6RE9EWEdVRXhia2pWTE9keXRab3RVemg5eTRQZUJYd3hrWFNBaXA5dVNPMWNqTkt4RHJxQ0RZRDlTcnR4NkF5cFNTTWMwZmx0akZaeWRZeGp4LTNZX0dFWlVqN0N1RDRnSTNsM0RfRzdOV1QwZjhiSThVUERCendSTWtpUlZo?oc=5",
-     "date": "2026-12-18T20:45:56Z",
+     "src": "Your Valley",
+     "title": "Customer data in 2 state health exchanges was 'exposed' after cyberattack hit tech vendor",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUDJZVFNpRnJ6cE03RERnWmFkZ196bF9RS0QtYTNsRVRQbEI1QkdWc1QzYWQ3V2N6TkVtSEN2Z0FlbUNVRTlVcmgyZWdGcDJMdVllNmw1ZDY1VjNEd00xbnFZWVVDQkpiUjNDQ05tZHRIaGxSY0U4azg1U3RGY0tadzB5UjdBWFBjMktndzhFYUptMVkxWjdrZGZfOEd5THI1cVR2cVVGQzJZZTg3dkU3WFFhVHh6a01GVEt0MTlUYUs2V2FLT011WA?oc=5",
+     "date": "2026-12-18T21:08:20Z",
      "desc": "",
      "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "internet",
-   "headlines": [
-    {
-     "src": "CBS7",
-     "title": "Permian High School closes Friday, Dec. 18, due to an internet and phone outage",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLUlyb1lEY1Y5dFpYRE44VjZLZ0hiUHYwclVxWXliVjc3c1M1ZXpNb2QxX0dDTkFqZ00yY2hUeTFyNGp6ckpnX3RXRzgwaDFSeTc5cVFDMUdwbzI4ejl5azhzejlDU0d4X3JVYTVqeUdLOXpZMXlpZlc4Yy1KbmZJM3Z2UF9xWjc2YmYtTXhpc0ptLThhMHdnNXVWbEJmTG9CQ1BYOWxUYXZmQ2U5QmfSAcIBQVVfeXFMTUQ0a2pMcHZFVDNGcjNxNFo1ZjRJTHc3Tl8wazVoNHpYZ3czVUQ2djhkUU1RRjdydzFRRE04ZHJwSF94VFhyZzNZTW8tVWJPNmo4elA2emlwMklaRkJZdmh1S2tnZ1RlS3VUNkNFLXZ1M1h5cng5dDFYWnlwbElQc3RLcnlJbGtoQmZtZGJKVVh5VUMwRm1venlreEVPeGRLMXcwaVBLa3lrTk1iRDA1LXgwRnh4RDNtLWswUktIcFhqQkE?oc=5",
-     "date": "2026-12-18T20:34:00Z",
-     "desc": "",
-     "cat": "internet",
      "outage": true
     }
    ]
@@ -1749,12 +1743,27 @@
    "cat": "power",
    "headlines": [
     {
-     "src": "FOX 2",
-     "title": "Ameren offers $150 Schnucks vouchers after Thanksgiving power outages: Do you qualify?",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0ZTNkNpLUI2Y3RObm85djB3WWFKRjYtQlhpM0NqTzNmYkR1WHpCOFp3ZTVMMllfMEM5dE9teXZOSTJJM3dnUmtfWmtGS2lpTFdMYmZLdHlxbEpxelBLMmN0VHpSNE9rbmtPalI3VkRPRTNCRzlaTzdEaXNWV3AzV3JUWmRHTHBYRzFkUFFJM3VlNklzdTVfeGdYczFEZ1hGbDAtczBnY0RPek1tY2RZUlpsdlRLanRxckHSAb8BQVVfeXFMTzJ0UEdKUElJQmd3SktsSU44NENkSkpRZmR6MGlqZG5QM2UxMUR3UEpseWRILURCZ25VcWJBUkxPSkVzMmliNmNzbzR6LS1URWtMZnl1YkU0NGFzRzNHdmZoUkJ0bUk0dW1obllnSHZpel9RazRvSEtRVC05UUJVUXRycmhCSVJDbXZWOVA3Wm1FeUs3Z2tKZDcteGJXUjc0ZnJSMzBPTGhBaHJmU1ZGaTBaOWNrVnNYUmtwLWJrQlU?oc=5",
-     "date": "2026-12-18T20:29:46Z",
+     "src": "The Baltimore Banner",
+     "title": "Pleasant View Gardens property manager promises changes after power outage",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNanRmQi1LWWJTRWVVNTRNaUVlYkZBdVM3a29MRVJtVFlwNGdzWDJFYUV4ckJfUFpKQmU1VGJYc1JmcFZuNnRoTzVIaFVMQ3lBNV9DYlI0UFFlRUN6Snl1UGVtQnpBWExDWi1kRW9hU1VpVzBXaTJmQnNKd0NCRFRXQWhqQTQxT211czRfTlNHZExrTGs1dW9sXzlRWlB1Y09EQXZwWEpvZmNzbDVheXlxakJ3RQ?oc=5",
+     "date": "2026-12-18T21:02:00Z",
      "desc": "",
      "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "MyJoyOnline",
+     "title": "This Saturday on Newsfile: Anti-LGBTQ+ Bill, Jema tanker explosion and MTN outage",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDhqdWd5aTd4YUlxbjRHTWZGR3VLaUdjUkF3V2hwZVVMNEdlYjIzc1ZoTzdMeEZuQ2I0RmkxRnhUU0hVSXRhekJBajVyVzE3dUtkTm1FaG1SZ016STZUS0EtdkNSd2tlZm1NcXA3ellUVDVwSm5Ra1VkeG9IeTM2WGNyTU9OampQT0VWR0dNdDdnZlJiV1ZpWGhlalNRY1RPRXJmd001cDRjXzg?oc=5",
+     "date": "2026-12-18T20:54:42Z",
+     "desc": "",
+     "cat": "service",
      "outage": true
     }
    ]
