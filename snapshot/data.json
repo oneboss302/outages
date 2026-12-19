@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-19T19:45:36Z",
+ "updated": "2026-12-19T21:00:25Z",
  "counts": {
-  "internet": 5,
+  "internet": 6,
   "services": 4,
   "hazards": 0,
-  "news": 0,
-  "correlated": 0
+  "news": 18,
+  "correlated": 2
  },
  "internet": [
   {
    "loc": "country/TN",
    "name": "Tunisia",
-   "score": 505668.87088775,
+   "score": 508095.3050090924,
    "sources": [
     "Active probing",
     "Routing (BGP)"
    ],
    "start": "2026-12-08T23:20:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "TN",
@@ -27,27 +27,37 @@
   {
    "loc": "country/GE",
    "name": "Georgia",
-   "score": 393096,
+   "score": 399696,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-16T17:23:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "GE",
    "url": "https://ioda.inetintel.cc.gatech.edu/country/GE",
-   "news": []
+   "news": [
+    {
+     "src": "Wiregrass Daily News",
+     "title": "Georgia Pauses Unemployment Payments During Outage",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMW1xa0llU2l0RXF5NjRVc3UyMllrTlZ2RnJBTlp2aW5QOFVXWGZ5T3NzQlNVZVlrMWU0N3o4cHk5RTdxT3UtbHFwMlR6Z1ltemJ1am9NSHFhNjRfZlI5MzdfS0E0LUE5MmtXOVM4V1M2X1hlWWU4Vy01NEx3OTRCbks1NzdYUFcxTDB3V2xCOE95VWYxSzVtdV9qLXYxWThGcmxOR1dFQ2JJdw?oc=5",
+     "date": "2026-12-19T19:37:35Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
   },
   {
    "loc": "country/TZ",
    "name": "Tanzania",
-   "score": 77701.28022759603,
+   "score": 78042.67425320057,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T23:20:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "TZ",
@@ -57,12 +67,12 @@
   {
    "loc": "country/BR",
    "name": "Brazil",
-   "score": 13047.107361862893,
+   "score": 13127.118241023949,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T08:00:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "BR",
@@ -72,17 +82,42 @@
   {
    "loc": "country/MV",
    "name": "Maldives",
-   "score": 7203.045685279189,
+   "score": 7317.258883248732,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-16T13:00:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "MV",
    "url": "https://ioda.inetintel.cc.gatech.edu/country/MV",
    "news": []
+  },
+  {
+   "loc": "country/VE",
+   "name": "Venezuela",
+   "score": 96.31395848805847,
+   "sources": [
+    "Routing (BGP)"
+   ],
+   "start": "2026-12-19T00:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
+   "ongoing": true,
+   "kind": "country",
+   "code": "VE",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/VE",
+   "news": [
+    {
+     "src": "EnergyNow.com",
+     "title": "Power Outage Forces Venezuela\u2019s Largest Refinery to Shut Down, Sources Say",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRm9qYWtSbnJCaTYta0hjQlJSUk1Pd05CaDFRMW9WS3VJMGMzbWRtZ0VPVkZCY25rZjhwcUI1YTc3dURCYWFiSDZ0ME9CWG4yaTRlQTJpT2h3YjQ4aGc1cnIzbFpocVN1d2xldzZ5eFpHbjRUNDlmTFlBdGNwZndqM2FROTY3Vy10dEhTV1hQUEtNdWZBeHl5SnVueUhoRWNGLW1MZnNB?oc=5",
+     "date": "2026-12-18T22:12:42Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
   },
   {
    "loc": "country/DE",
@@ -91,7 +126,7 @@
    "sources": [
     "Network telescope"
    ],
-   "start": "2026-12-18T20:44:00Z",
+   "start": "2026-12-18T23:42:00Z",
    "end": "2026-12-19T14:09:00Z",
    "ongoing": false,
    "kind": "country",
@@ -145,21 +180,6 @@
    "news": []
   },
   {
-   "loc": "country/VE",
-   "name": "Venezuela",
-   "score": 87.56156672660465,
-   "sources": [
-    "Routing (BGP)"
-   ],
-   "start": "2026-12-19T00:50:00Z",
-   "end": "2026-12-19T08:30:00Z",
-   "ongoing": false,
-   "kind": "country",
-   "code": "VE",
-   "url": "https://ioda.inetintel.cc.gatech.edu/country/VE",
-   "news": []
-  },
-  {
    "loc": "country/ZW",
    "name": "Zimbabwe",
    "score": 61.02564102564103,
@@ -179,12 +199,12 @@
   {
    "loc": "region/1883",
    "name": "HaZafon",
-   "score": 1206100.0000000002,
+   "score": 1211933.3333333335,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-09T01:23:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1883",
@@ -193,12 +213,12 @@
   {
    "loc": "region/1885",
    "name": "Jerusalem",
-   "score": 728180.6451612903,
+   "score": 735196.7741935484,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-14T10:06:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1885",
@@ -207,12 +227,12 @@
   {
    "loc": "region/1467",
    "name": "Tbilisi",
-   "score": 643107.1428571428,
+   "score": 649000,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-14T03:25:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1467",
@@ -221,13 +241,13 @@
   {
    "loc": "region/4089",
    "name": "Tunis",
-   "score": 524842.0511061567,
+   "score": 527360.4870519636,
    "sources": [
     "Active probing",
     "Routing (BGP)"
    ],
    "start": "2026-12-08T23:20:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "4089",
@@ -236,12 +256,12 @@
   {
    "loc": "region/3243",
    "name": "Makati",
-   "score": 465694.4444444444,
+   "score": 472986.11111111107,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-16T12:00:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "3243",
@@ -250,12 +270,12 @@
   {
    "loc": "region/1881",
    "name": "Haifa",
-   "score": 385000,
+   "score": 392173.9130434783,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-17T00:45:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1881",
@@ -264,12 +284,12 @@
   {
    "loc": "region/617",
    "name": "Atacama",
-   "score": 170487.3949579832,
+   "score": 171495.79831932773,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T00:30:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "617",
@@ -278,12 +298,12 @@
   {
    "loc": "region/4219",
    "name": "Dar-Es-Salaam",
-   "score": 106791.78885630498,
+   "score": 107260.99706744868,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T23:20:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "4219",
@@ -292,12 +312,12 @@
   {
    "loc": "region/618",
    "name": "Coquimbo",
-   "score": 99019.52277657266,
+   "score": 99605.2060737527,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T00:30:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "618",
@@ -306,12 +326,12 @@
   {
    "loc": "region/1846",
    "name": "Kordestan",
-   "score": 85306.93069306931,
+   "score": 85702.97029702971,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1846",
@@ -320,12 +340,12 @@
   {
    "loc": "region/495",
    "name": "Alagoas",
-   "score": 73356.52591170826,
+   "score": 73806.38195777351,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T08:00:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "495",
@@ -334,12 +354,12 @@
   {
    "loc": "region/3375",
    "name": "Giurgiu",
-   "score": 67464.1638225256,
+   "score": 67745.73378839591,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T08:20:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "3375",
@@ -348,12 +368,12 @@
   {
    "loc": "region/1850",
    "name": "Sistan and Baluchestan",
-   "score": 63980.19801980198,
+   "score": 64277.22772277227,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1850",
@@ -362,12 +382,12 @@
   {
    "loc": "region/2940",
    "name": "Osun",
-   "score": 55553.1914893617,
+   "score": 55872.34042553191,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-10T18:15:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "2940",
@@ -376,12 +396,12 @@
   {
    "loc": "region/1827",
    "name": "Mazandaran",
-   "score": 48862.00378071834,
+   "score": 49088.846880907375,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1827",
@@ -390,12 +410,12 @@
   {
    "loc": "region/2004",
    "name": "Portland",
-   "score": 47333.33333333333,
+   "score": 47888.88888888888,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-15T09:20:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "2004",
@@ -404,12 +424,12 @@
   {
    "loc": "region/491",
    "name": "Paran\u00e1",
-   "score": 46705.87961670853,
+   "score": 46992.30160945204,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T08:00:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "491",
@@ -418,12 +438,12 @@
   {
    "loc": "region/492",
    "name": "Santa Catarina",
-   "score": 43722.01743607747,
+   "score": 43990.14100988824,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T08:00:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "492",
@@ -432,12 +452,12 @@
   {
    "loc": "region/1835",
    "name": "Hormozgan",
-   "score": 43494.23076923077,
+   "score": 43696.15384615385,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1835",
@@ -446,12 +466,12 @@
   {
    "loc": "region/2218",
    "name": "North Lebanon",
-   "score": 42864.19753086419,
+   "score": 43049.38271604938,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T18:30:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "2218",
@@ -460,12 +480,12 @@
   {
    "loc": "region/4358",
    "name": "Ivano-Frankivs'k",
-   "score": 39699.644549763034,
+   "score": 39868.483412322275,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T13:55:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "4358",
@@ -474,13 +494,13 @@
   {
    "loc": "region/1840",
    "name": "Zanjan",
-   "score": 39211.165048543684,
+   "score": 39393.203883495145,
    "sources": [
     "Active probing",
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1840",
@@ -489,12 +509,12 @@
   {
    "loc": "region/1838",
    "name": "Qom",
-   "score": 36167.91044776119,
+   "score": 36335.82089552238,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1838",
@@ -503,12 +523,12 @@
   {
    "loc": "region/1830",
    "name": "Yazd",
-   "score": 34783.49282296651,
+   "score": 34944.97607655502,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1830",
@@ -517,12 +537,12 @@
   {
    "loc": "region/2128",
    "name": "Svay Rieng",
-   "score": 32235.29411764706,
+   "score": 32411.764705882353,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-10T07:30:00Z",
-   "end": "2026-12-19T19:50:00Z",
+   "end": "2026-12-19T21:05:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "2128",
@@ -601,7 +621,7 @@
     "Hagatna, Guam - (GUM)",
     "Sydney, Australia - (SYD)"
    ],
-   "n_components": 52,
+   "n_components": 53,
    "news": []
   },
   {
@@ -651,8 +671,8 @@
      "impact": "minor",
      "status": "investigating",
      "start": "2026-12-19T17:55:43Z",
-     "updated": "2026-12-19T17:55:43Z",
-     "detail": "We are investigating an issue with Sign in with Apple on the Claude iOS app, which is causing some sign-in attempts to fail. Sign in with Apple on claude.ai in a web browser is not affected. We will provide an update as soon as possible.",
+     "updated": "2026-12-19T19:56:07Z",
+     "detail": "We are continuing to investigate an issue with Sign in with Apple on the Claude iOS app. Some sign-in attempts are still failing, and trying again often works. We will provide an update as soon as possible.",
      "url": "https://stspg.io/l42xrw8rf59h"
     }
    ],
@@ -947,54 +967,483 @@
  ],
  "news_reported": [
   {
-   "pubs": 1,
+   "pubs": 10,
    "cat": "service",
    "headlines": [
     {
-     "src": "NPR",
-     "title": "High fuel costs are eating into city budgets, which has a domino effect",
-     "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-     "date": "2026-12-19T11:00:00Z",
-     "desc": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
+     "src": "KFI AM 640",
+     "title": "Radar Outage Prompts Brief Ground Stop at LAX",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR253d1o4Rkd1OF9BMmtRT0tSWEFDR2dnWlJGUG5EOWVFN0tybkZPUFdqb1FnOHhNQWdlUnJaUjBuSVl6WUx3M25KYm1tT2RfcGVwTlY2MXpndlc0S244S2VDWGpmQ3RpNmxhWW82MXluQmlIQ3JTM2hzMjJQRTR2WmtmWURNNE8ySm5FYUUwd3l3aWZKY1FwbdIBoAFBVV95cUxPSkZWNEVLUklxNHZDNjNZaDBaSjlFR0RnNnNuLXFHeGpMTGFTSlA3M0VVaVhqQ1Jfb29ubm5NZUpZNHlmb0pSUFZXVEJOWjNPT3BCaHlHcTM4NTJVbkVRZ1k2RjlUZGN0Nk9hR0I5Y1N5TGVMbnpPSXNrQVpkcE43RUJ3b0RWVUxnaE5qS3d3Z2t4aFJjaVJMT3A2Y2hmMk9o?oc=5",
+     "date": "2026-12-19T16:00:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Travel Pulse",
+     "title": "Radar Outage Prompts Brief Ground Stop at Los Angeles Airport",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0ZZYXJOYUFXNjFLTEJpMGNaYWIzUFQ1SkJDSF93YjJmRmVZdmswbDE2bEF6LTNuWGVsM0ozRjJRNEVGSFpRRkd1eHByUVBmVlFuYkxld3FKTzk4eDBRX2Q1WG90cFVqREdydDI2dWUwbDBjNlZVTzJYUFU2ZjN5X0RPUW5KZVE2SVpBNU0zVzZ5MHhiNWI2ZzN2NlhhVUxPT2FGbnB5dEhsWURJZTExclZR?oc=5",
+     "date": "2026-12-19T14:30:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "shattered.io",
+     "title": "LAX Ground Stop: 1 Radar Outage, Cause Still Unknown",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSnFLbHJUY25XRXh0RUk0cnRjZ3lMZTRDOHgxd09VLTlYNHZ6b0xETHVIdXZUYktISWlqX0d2NUx2ZjMxYm9kbVo2M3lFVGdXcFh5NXJDdzUyRU00OXpuamJYZnRMbkV3eXZJVmZTZzdEYUtYVzlEQzFjWEZuTkxHemNmYmZ0ZGRTd0Zj?oc=5",
+     "date": "2026-12-19T10:48:13Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "ABC7 Los Angeles",
+     "title": "LAX ground stop: Partial radar outage prompts FAA to issue brief ground stop at Los Angeles International Airport",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3RFN3M1cVBMVnNrV1dBMDJaWUVZdXBRWmxPVnd4NlpFZVhUdVpheGxfbXpYYnExTElDakgwY0NwbW9kSmtNdGltemd6TjRNdHFYMHo1T2hWaG0xWWpMZ2xSd085eExEUE9qOTF4U1R6ME1TbjJ1OVZQZm1SQWVvMXN0QTNFaVMwX1hrZ3VIOS1CV1JrUnIyM2s2Q2JjeXhPX2ZWWTVMR3FjcEpJVVdLZTNZQVAyZ0xSQnhBRtIBwgFBVV95cUxNTnc2TDNJUVd4UUN6YWl1Y1I3ejJqU3Y3aExicDRVN2NqZXNmRXNDSzJTNUJHeUFyYVl4WlJyTkdhRjAxV3B1bmpueEdYekVQSnBRQ1Zta05PekJSdEoyclhnSzA1eXRxQk5tdkl4OEtldkpSMUVUOG9TOFR3RDcxVlFoM1RZSlRSOXlvNEh6NmZKOXRWMHVCeDEyV2JlSV9VWmQ5RGFlNTgzTEcwZDFHZTZxN2JhZWcyX3ltM3MwZm83QQ?oc=5",
+     "date": "2026-12-19T05:42:34Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Nacionale",
+     "title": "What is SoCal TRACON, the radar center behind the LAX ground stop? It has failed before",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaWtSZGd6ZmgzNWVJS2phQkVaQTFqSDd3bWRmRl9GMkN1OThLU3RWQzJabUxvTGF1TlZZTm5vMjM0ZHkxOFlsYmNDU0QtQ1NxX0MyQW1sS0I0aHZhX3BKaHBSdEhFUXlHcFY1NGRfRUZUOGdUaFhsUUtRUmxheWgzUDFya1E2ckI3Tmk0aG5UQV83QjVhYVl6RUZpUldnQ29IWTQza3FxVDJ6RFQ1V1E?oc=5",
+     "date": "2026-12-19T05:31:46Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Daijiworld",
+     "title": "Radar outage prompts ground stop at Los Angeles Airport",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84SmI2bWhaR0M2anZrR3RNQWhLQWdYOXoxYzkyQUNnNVRBWk13Ui1Nc0R4ZTdTNlc1N08ta3d5NEl0Uzg2RjRHTnhuTDVSQXNOZGdkTEJSSGdBSHBneUlQczl1UHQ?oc=5",
+     "date": "2026-12-19T03:38:32Z",
+     "desc": "",
      "cat": "service",
      "outage": true
     }
    ]
   },
   {
-   "pubs": 1,
+   "pubs": 4,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "Al Jazeera",
+     "title": "Spain\u2019s rail operator hit by cyberattack, compromising personal data",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXhXV2FCSTdBVW40NnR4NFIxSm1RV1BaeUt3cmU4RnlwMnJpeFM3cmtHNDNCNXZwOHF2QXpLVUhoY0FnQjNBS001WDRJcWl6Z1ExVEVYaWpWbFJUMjZWY25vVXFCRHZNTzQ1dFJudG9xamlsLXU1N002UFlzRTRaMThBcWxpMTB5bDYyd2VoY1R2dGZHV1YxbnZ1Mkp0dXA3cEcyTFE5cmhGUU9J0gGyAUFVX3lxTFBMZS0xR0l0Z19WekF2VWVCSWpNbVljbkxNNFlhLVVacUJwbzNGM3BRYnNWc3ZzODZQcU8zWGpHb0VtVHJjVkFSM2lIT05ac2w0WVBueDRmaUt5MkRNLWR6TnNHZFI3N1lFb3E0Rm84LVhadDNIbGtYcGQwLTVLdDVBV0J0eTJUaVFIaVV2VlN0REFhdnBKM2dlVDMyejFhdjFtb0c0R19uamplbWwwLXRNWWc?oc=5",
+     "date": "2026-12-19T20:26:15Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Times of Malta",
+     "title": "Spain's rail operator hit by cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDE2UlkteUJuRzlpNGk3djVjblpSemtGdkRZb0Fsam0tbjh0NzgzcTNpdTJPSTJvbUx4REFBazVLY2xyT05rSE40YlZSZlFnT2tEeWVDVzFkV2NQc284TlhqenJjNDgya1FqUU9XZWZBNU1RX3l3MENsYVBQTUQ2SGRR?oc=5",
+     "date": "2026-12-19T17:45:00Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "\u8054\u5408\u65e9\u62a5",
+     "title": "Cyberattack on Spain\u2019s state-owned rail operator exposes customers\u2019 personal data",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM2ZibEhLVGFmZzFXSDR4VE9rbHlsWUM4RlM5ZUpJNW01VTJ6R3ZtU09TbUFLV182cXoxWmdCeXFoLUZBaXVqd192Y2dtRU5hNzZvVTVtWlVHMmR4akluT0k1LURpdDJtMXpPc01WbExDekNuM09tdFhOMElnbjhmc3dMUHJBOEpLUmdFU0RaemtrVXBoTURnbVpBbWtRWF9wcU5nUi1VeEJiYzJremRBNVRsc1YyQ00?oc=5",
+     "date": "2026-12-19T16:05:40Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "The Straits Times",
+     "title": "Spain\u2019s rail operator Renfe hit by cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSXZ5YzI3Q2NhaXNLamRZaDFSVjhPb3Jld1F4UmxuR1oyQjFWd3N6VEVNQ3hMc1JwV0p2VzJQRGJwM01RS0VCdUx5cVloUGgwdFJiVlFvV3NJczc5WnJqZXlkQklpM2dvMEYzYVFJNGFPc1JRU1poYUh5SnBZXzJrbW43cWNUS29WZEpoSEtoU04?oc=5",
+     "date": "2026-12-19T14:34:00Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 3,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "T\u00fcrkiye Today",
+     "title": "Spanish state railway Renfe hit by cyberattack that exposed customers' personal data",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRVpjbC1kWFk1cnloajBkNHNkaEp0SW5YVnBKRWFxb1ZoVExIYlJmLVlEYkViVGtLbFBta2pyVk1lWHBfMkNDNWZTSVp3VmxrQ2FQaWNzV0xnMEVkelFYXzZjM0FSUExETGxYTW11WjlqUGI3RzhUUjNUR3dxLUhnN0NNQUhzUHpEazNUS3VnNzNNX0NkcTBuM3NLZVBMWGNiUjA4OG9sOXV1R0Vjb2xpY2ViZ1ZmeWw4SWhEZ2J1ME1GWmJqYnc?oc=5",
+     "date": "2026-12-19T17:10:09Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "El Constitucional",
+     "title": "Personal data of Renfe customers stolen after cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSDFYTTRwbks2ZFJjaHJGbU9JMDVGZVNDcC1LWGtmZVFYS1Y4ZzFZMnZud3FsZGwzaFZuajY3clcwNC1JdGFiT2lDMVY2a19DQ29pUlJZOTlZdFdIcWpBVnU5UkFnNkZ5X0pZVDN4eEo4UGNTbTlYSDEtUU9Ha1Y5S3pDSnMwNFFneHdHdXp3S05nRU9salZ4UUg2SjdNamR1US1qY3RrVHR6YW1zVFRJbkhDTWhSMHM?oc=5",
+     "date": "2026-12-19T10:35:00Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "U.S. News & World Report",
+     "title": "Customer Data in 2 State Health Exchanges Was 'Exposed' After Cyberattack Hit Tech Vendor",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSnh6eUdWdkZNdHpfMnByQ29KQUtrZEhTUU9tb0ZQbUJlNi1PQlM3ZDRtUGdvVzFUYUJUUVotZnhYa3RDeldJSzQwbzhyLVBOZmo5LU9GVll5VDEtaTFvbFNHVDRidG9mdlFuTTJ2OElOMDJCbjRlYlJ5anNlWjBlRTUwenlwMndVQmFPLUJQWlJnTm9LSm0ybjhJQ2t6M2V0em1VUlNFT0pXdEpZQnZ6dEVQT2pab1ZETXR4Uks4WHFKRHoxemVRSWU5UnVzRlBwUDhjUg?oc=5",
+     "date": "2026-12-18T21:08:00Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 3,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "Hoodline",
+     "title": "Ameren Hands Out $150 Grocery Vouchers After Thanksgiving Outage Left 230,000 in the Dark",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYmZpM0dPSkZzVVo4eHR2Z0FpQUVCZFdSUEJWUm5MQWhnSTROanRndDMzUEVJUF93RHhmdjlsd3laVkd6eWlJdVp1dDdPOTFaWVFPWU1LdFlmTU41X3VzdGt5R0FNLTBvR0NtcDBiWDRnbklkVEtGZ1RLb3VvR1lWSXhzWkxLS0JmLUhZTEtKX29KTFB3UUFnay1yUGRPTUR0SmZkV2ZsT25FUndUQm1vWmM3ZUVZVk5iMmc?oc=5",
+     "date": "2026-12-19T16:41:15Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Yahoo",
+     "title": "Ameren offers $150 Schnucks vouchers after Thanksgiving power outages: Do you qualify?",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNekZfZGFETVQtTXNtaVpZUWRkemhLSktQcTc5QkFQeHVTSUM1T3BLc0FoeUNkcmdHYkZKZVo5aTFDRmt4X0syUTFFT1QwakpaVjZ3T3ZSWV9DVXBVLTB0S0pRb0JETExpN1hWZmFmRHRVLWI2NFJmekJJbXIzNUhCMVVmNHZrZWZmOTZ6cg?oc=5",
+     "date": "2026-12-19T00:15:00Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "Leader Publications",
+     "title": "Ameren, Schnucks partner to help customers affected by Thanksgiving power outage",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZmFTMTBBaElnR0dKcWJMUDQta1pLenZlZk5GeEk2dFRGbDluTHpiTnY1T0l3aFlSTWMyYzA1MTdmN0I4UGpXTXF5TVdZUGNiNlBCWDdiZ28xaG1sbGRRUVp6SlpOSy1kdXZVcGFNTWItSlE5STdDQndoWmI0LTR3RE1falIzQTZ2QzNLVVB3T2g2MEFlallyS3BtYS1mZlRCUjFDNGFwNk1pbHJCQmdpNHNOTmtKb3RYc1phWHNLQ3JmeFVRRXJXdTdJLUVJamxzaWFWdUgxbHc?oc=5",
+     "date": "2026-12-18T23:15:00Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 3,
    "cat": "service",
    "headlines": [
     {
-     "src": "BleepingComputer",
-     "title": "FreshBooks takes accounting platform offline after security threat",
-     "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-     "date": "2026-12-18T21:11:31Z",
-     "desc": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+     "src": "CBS News",
+     "title": "Miami International Airport travelers navigate cancellations and delays after network outage",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObGFWd2Rhd2U3Vk8zcWwteXF0WVc1Y0RnTjQzRHZBcUhDUE5aZzZFMUdCLUVTcXM2bWN5dlhtdHVQenpnd3NBbWxUalhWNWVpM3pNX01RRUlmQ0xudW92b2pESDVxOGgzVU52em1RYjJVVVo3QVZkUFF4b1VodG1ZVEFUS25fa0JwclBMZ3FNWWRub1BtVUMyZkQzMmtrOEhmMk9UUUNFV1JKSlRxSmpMR2ZFLWozQkYxTDVkQVJ1cXdBT0pkeU05VA?oc=5",
+     "date": "2026-12-19T00:38:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "WSVN",
+     "title": "Miami International Airport experiences baggage check-in, claim system outage",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWEtramFtOFNPOWJ0Q09SNHhGMW1WaVdYTktRTVMxMXkzd0lYZ2NfVWVncVlYanIwUEdpTXhmQTRveUJwbUV4dDk5YU9SS3YzUktwQlZlendNMDFfWVVNZ1MtNjZsY3puZlgtMTdTdVRJLVNfRUtRbm1pVlN5UTQ1VmdMNW5xVjBTRF9oaWRLNEVkNFgzWlBkWFlfNGNmakpsUl9sMkE1dVdwbDNBLUd0ODBRNF9WY00?oc=5",
+     "date": "2026-12-18T21:53:41Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Facebook",
+     "title": "NBC 6. . Miami airport outage causes long lines, baggage delays amid holiday travel rush. A network outage at Miami International Airport (MIA) is disrupting operations, including baggage handling, leaving travelers facing longer lines and delays during the busy holiday travel season. American Airlines confirmed its baggage claim system was also affected but restored around noon. Airport officials are urging passengers to allow extra time. #Miami #AmericanAirlines #Airport #Delays #Travel",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUVZCYVhCU2YycmN6eklCRzdiU2sxaFMxNDdNOTd3RHJuMWp6UGNSQ1JLeURheXU2ckI5bUl6ak90SUp6alNHc2I2VHRiMThXX2MzaEgtclk5T1VmUTJBSU9UNkNiOEtzaVZDdmZIdEdNSElOLWxnQzJvYkhHWTk2SkM2ejlSbXZ6N096QUhrUmZYaXlIdW54Wm5sZWJwUkhWUjIwTjQ4bFF2NTVPSTdYei1ra3Jyb1NoUy1DdEF3ekNRbmlhOGRraGU5NnMxYldhY2NKY1J2VFVZbzd2dTRBOA?oc=5",
+     "date": "2026-12-18T21:38:21Z",
+     "desc": "",
      "cat": "service",
      "outage": true
     }
    ]
   },
   {
-   "pubs": 1,
+   "pubs": 2,
    "cat": "service",
    "headlines": [
     {
-     "src": "Ars Technica",
-     "title": "State Department takes systems offline amid cybersecurity investigation",
-     "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-     "date": "2026-12-18T20:48:59Z",
-     "desc": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+     "src": "Raleigh News & Observer",
+     "title": "\u2018Security concern\u2019 causes healthcare technology outage across NC, US",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HSy13Ml9WMmF5MzBhYTVxUHVYaGpDSFRhblBBWFlsdXd6czk4eDRPSThmMGZiN0o5Wnl0Z2YtRzhjbHk5XzhKR0JteDdVTWZBR0E4STlBekZRT0twM0FoM0xvY3EycTctTDFaMW96UHlxZ9IBckFVX3lxTE9rdF94N2JLanl4ME93RTgwX2tRdWlwWjctd0NtNUdVaGgzdVN1dzhock9ZNGxSSWxkOGRhQk9XQUxWZHhhLUlvNzM4MFlzUVhyemstRTh3SEdzd1VlN0VkV2JxcnFwYXNlR3VkTFVVTUdYQQ?oc=5",
+     "date": "2026-12-19T20:45:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "UrduPoint",
+     "title": "AdvancedMD Takes Healthcare Software Offline Over Security Concern",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXBIV2ZzYU45VjVmbFRweVRndF9YRi04RmRSZlJVOTNiZmc5b0hoY05ycWt3VnF5NXlFeks3bHZ0YS1XMEROdTJBTkxmMTI5QzJDVF9pUVBzX2RKNmZDVlpwREhkX3k5eDRldGVGRDVlYXJtTU5TSXNlaWQxQ0tpNFhtek4wMFVEZUtBdm5zTkVKMm1VUE0xRnNTNkF3c3F1ajZqVVBnbnVqV0cwQ1JFX29KYjVoSEhuNHJwdS1LWHFkdG41REJqcE9IRzhlT0E2UWV3?oc=5",
+     "date": "2026-12-19T13:22:01Z",
+     "desc": "",
      "cat": "service",
      "outage": true
     }
    ]
   },
   {
-   "pubs": 1,
+   "pubs": 2,
    "cat": "service",
    "headlines": [
+    {
+     "src": "RG.org",
+     "title": "Update: NFL Memo Explains Week 14 Coach-Headset Outage",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRjNvdDJQNGcySDVHdWllR3Y4eU1vc0dBUGhOMVBvTm9FTXVDdlBBYWZjNzJUbjNFTXViS2xHeE5XQkpIdUh2aGlUa3NuZEo3R0ZhOEc4NlBYeXdZMmdmaXhqaWkyV2U4UzhabjBSVXp6NW92WnVEOG1ldlhQbWk3NTFUWW42a1Vtd1FTSEJfRVcxeHJaQnVKOGVpTU9qcTQ?oc=5",
+     "date": "2026-12-19T19:31:39Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Bleacher Report",
+     "title": "NFL Reportedly Explains Cause of League-Wide Headset Issues in Memo After Week 14 Outage",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSEJRMlFLbVZ5TFZjVUtXbm9ya0VZMGpETVJ6dERqbXplTm85Y1dvdWczZmgzczJhbjVaQWFTeVd2aUZnVUN0aU12cXY2RWJxSkVjcWFKRWVKYVo2blA0NUUwU3VUREdzb0ozM1ZwMWZZc0QtRmFrYzh5TjZxOTNZdWUzZkpUWUp5WEtGdC0weUlOOWRSb3NOR09vV2dJUmxMU3Y2a2tfMWxXMTVUTkhuVjM2VE1NTUVmWmV5SWc5WFFQQnFSV2c?oc=5",
+     "date": "2026-12-19T16:49:35Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "UA.NEWS",
+     "title": "Round-the-clock power outage schedules will be in effect in Ukraine on December 20",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjE0NmU0NDA4VHhpajhHZ21peWk4OTJlTEhtNmFMVkc2aHVhQUs2bzN3RktyaW1LTEVacUZNUmtzMFJKeDF3bmQ2dllZYkhQV0paWm1CckJNcU1aY1NYZjJYWWNIV2xsQzU3ZHJva0t5VGZlTVlrY3FtbXVvOGd5TjE4NS1id2hmNmROcTk1Rk1mWEd4b1Jac2NIcTZTNVFJM3c?oc=5",
+     "date": "2026-12-19T17:58:52Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+     "title": "On December 20, outage schedules will be in effect in Ukraine \u2014 how long Ukrainians will have to sit without power",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV0dNX2ZaaDBLY2drVkpMa01selVUaWxXYXFtSk5yaGtLQ29WVjJZUWJoOVhiU0pDVFJ1Yk1tQ3NkdExRaklqOXJma2RBdUd1bXV6TFBtSWl2c2NuTm41aWltS2JjVmNETF82QjFlYUdJM1pPR3ZxRHhUVXA3bmtYMmY2RE8wWjB0QTRDLUFVN0c1aVRGcFhxSjNVdmNVUHFNNUZ6Q0lLMHIxc2JsYUZSM3pqTXdOclhjRk02ZkdBTWhQNXNDSGs4Y1hTdmlkNkHSAc4BQVVfeXFMT3dUNFdGTURkMlJ3XzExYWszSzcwLVY0YWxhWmF0VEVJT3EtUERpWjdxUmRPaFVrME4ySTBPYWhtQXI2eWdseHVSa3h0V3JZSTRERFZUbFFHcV8zcDUwNWNoOWtzbEJlTlhNWnpRR2RKa0tNdmM1UHFEajROaFJ1WE5RMWlLRng5RzJkNXN5WDBNMU5yLUVmTzV1Q05LdFJwT2toUHZCSkw5Nl9nbUFfSGpCeFNpdGg0LUtUTjVseFM1Tm8yTnlDYlloYU9zUmc?oc=5",
+     "date": "2026-12-19T17:10:44Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "Social News XYZ",
+     "title": "Power cuts hit Crimea and Russian-held Kherson and Zaporizhzhia as grid fails",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjhnTy03VmJKV2FySjBNNlRDbV9HZXUxSlBUdDV1REIxVTJ5a01iUWl1S05TVjRVN1lWYlVzNXZ6VUhMejBxMElPWGtvZnJRSjNIUnlnbzJnakF3aWt3dmRoNnF2SmNtRkU3UVpiN2VyZmE1S29zR2g5Y1FUOWw4X0VyOUZmLW5LbkZOLUxJWVBRWkZ2V0c0WkxpV2dmQ0lSV1ZHQmhOeGpoNnlZZWF3QS12cElRQmfSAbcBQVVfeXFMTUY4Z08tN1ZiSldhckowTTZUQ21fR2V1MUpQVHQ1dURCMVUyeWtNYlFpdUtOU1Y0VTdZVmJVczV2elVITHowcTBJT1hrb2ZyUUozSFJ5Z28yZ2pBd2lrd3ZkaDZxdkpjbUZFN1FaYjdlcmZhNUtvc0doOWNRVDlsOF9FcjlGZi1uS25GTi1MSVlQUVpGdldHNFpMaVdnZkNJUldWR0JoTnhqaDZ5WWVhd0EtdnBJUUJn?oc=5",
+     "date": "2026-12-19T16:37:35Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "Antigua News",
+     "title": "Power cuts hit Crimea and Russian-held areas of southern Ukraine",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSGNfRUduMmJTRXoxYlRNUEJHR3BZb2lWU21LdGowdmFtUEVYdE1ITGs0QU9fT2ZEYWZDNjkwUzRYczNob1FUd2lTSk1BY3RYR1BQMG84ZkUzeVZLa1hwWGxrYUZPRFR4ZEh1Z3RWYi0tRmVwSTYwRlNHZ2FEdklJT3ZndjJXMUtNb0xhTS04SQ?oc=5",
+     "date": "2026-12-19T10:59:50Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "Oneindia",
+     "title": "Hyderabad Power Cut Today",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LdFNGaUJqdzhrbm4xY1pkUlA0WHhtVHozeFBQQ2lYVEI4XzJ3VTVUMFBEeU51Tkl6bjh0WWU1TWthVVdkdnIyNE9uZEplSGJfRDYzRVlJV2xxWUNtRjVlUlN4TQ?oc=5",
+     "date": "2026-12-19T14:27:29Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "North Wales Chronicle",
+     "title": "Power cut affecting part of Anglesey today, Scottish Power says",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWRjaEV6Q19XbUcwdUFJNzA0WGZsM2VuUFlFUXdWQm5kbnYwckRFRlM3X3dTemY5NDdBSXdzZ3ZDU21DOTJYRXk2elNUb1V2RnJXRVJqTFRMWDd3MjVyR2VqWHF0WXozSy1ZMTVoT1B2RTFPYjR4MXZfWElZcmZXamxSS1A5Z2w4X3k1dEluUE1neXVsWFRRNjBmbjgxeWd3TXJqVw?oc=5",
+     "date": "2026-12-19T11:49:37Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "Yahoo Tech",
+     "title": "Tech outages are only getting worse",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOGhoRHJLdDJVbFd0WlJHWXpfclI5WHV0NTQxb0tJUmx3T3hUdUxMa2FyVTNORlRMSW1fUFBsWUdiY2xGX1F4Z2FhOV9HWlNVSDlMVnNWYlluTG9EYl9YUlJlWnN1OEhfeHF6emcxc2s1ZXdpNFNtTXhJNktHZDRpUFFaWUhGZjRDcWxpZ0dNSkM5c2JQdUsw?oc=5",
+     "date": "2026-12-19T13:00:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "SFGATE",
+     "title": "New report shows that tech outages are only getting worse",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rYThHRUJFRlZ3UnFocjFBOUI0Yk0xVzZQakJHZHhHNjJIZlVuZ2JlQ19rN25DTGJ2RlFyVEVpRnJXWGRrdkN4WEh3enQtLXQ2VVZSSTRtX3duQ2tCMlA0NkFCbHhybnl0QnV6cWFfazItWGhX?oc=5",
+     "date": "2026-12-19T12:13:45Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "The MoCo Show -",
+     "title": "Maryland Launches Alternative Unemployment Filing Process Following Cyberattack - The MoCo Show -",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3JPdGlpME0yamFIa19MRk5qVVNjWDNKUDc4dGFta3JGaGtVS2lJd0dUdmQ1b1I5ekRveUQxVmZ1bEc4U3d1dzBSVUlGaE9lRjZMOS1CWklSUVpNcFdZdmZVMEd3ZkRVSGZVVXN2LVZKdFI0UUI1dFlXUEM4enlnZWNBcWpra0Q1NFlmZnZnb25nSHJ2ZVVBMXRpV29LYnFCbDFsYlEzZ2U5elJyYjhtWW1n?oc=5",
+     "date": "2026-12-19T12:00:13Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "Maryland Matters",
+     "title": "Maryland launches workaround for unemployment claims amid cyberattack outage",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1ZPdzZYd0RvUm52SXBvOUNDVGpCODlNeFVidHVySmJCNW5aQUhFdDFIeDFKdW9neFREQUFpUXlFYnZCLTJMenJkaXlTdW1TQXptbTV6elhBOFhCTnZXSWlwRWdkbG55bENPdXAyLS1na2dfS1plWThKWkJ1V2YtQnplQU1ZZkFFemJNN2tCdzQyb3gwdHo5eksyLURDemVyemhfNGl2ODAzY01GMUJxSmFhVHNkZHM?oc=5",
+     "date": "2026-12-19T00:49:42Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "\u041f\u0440\u044f\u043c\u0438\u0439",
+     "title": "Emergency power outages implemented in Dnipro and two districts of the region",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaE5hbUJsQ3VNUVo3S3g4czFyTGk4WGlFa0Qybmw1M0Z3eU5maWN0RnhOXzZXTUlqMm14TTJNUUFfWHlEOWNkN2wzLW04WEhsQTdVSksxWkx1OGxCQzNiSlgzMXhKSGJVVXJmdXpuam1vVTZtZmhNNWFadWg0ZHJtcGtKbnVYZmhXZVJWT3M3UG5WLWVGc2RXLWdRNU4?oc=5",
+     "date": "2026-12-19T11:43:26Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "UA.NEWS",
+     "title": "Emergency power outages have been implemented in Dnipro and two districts of the region",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVW10Q3l6cFRjaHc3ZVV4bTNzNmx3QVVBOWpLb3lQOS1VTGVIbmhhUkFHaWd0VWI5aEt2dGdjQnRNeUx0bFFQZFR4SkRtSHdjR3NTV2xtRUgycWt2Uk1YVDVEYk5UN2QydHVyN0h2ZERkLW4wSFJkdVliaFVRaGxDQnRJc1dpbHg4bDBQRlFDM29vckhwSF96MERIV25PWjM1dVZfMHl6NlFDRkNJ?oc=5",
+     "date": "2026-12-19T09:57:55Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "Nacionale",
+     "title": "Is Steam down right now? It's working again after a Friday evening outage during the Winter Sale",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN21aQ1BvNmFoQXdKWWZFQTZMODlfTkpWU3NsZWRDcG5tN2RtTWw2M0FMUWFSbFBWRURyVENjSTMyN0RrRnY4cFZCcHRVZFZlcG9ESE0ycHFuYkhwZGFISWZiRl9IVmwtQWJLMUV4Zll4em5yZDh1UHFVM1ZscTlESXlLUDNGT0RkcXBtU2tVeEVSZXVwemZQRUVvd1BLVWtnNFFFcWFfenFzd2E0VjZjS2RB?oc=5",
+     "date": "2026-12-19T09:52:08Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Insider Gaming",
+     "title": "Steam Goes Down Globally as Winter Sale Kicks Off",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42SjVtcW1BanM0S0k4TE1NWTU1UVBlWGhNWXhkNmN3elI4ZE9mV3lnSTloTmgwd0hWZVQwdzBrS3RoVnJPRTVJbGtKRDlxUlRNVVkydzllMnk1N1gtcU5zUW1JTm9jLTU2ZkpOWEZOUVk5WjBa?oc=5",
+     "date": "2026-12-18T22:46:25Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "The Siasat Daily",
+     "title": "Attack on Jazan power station, causing brief electricity outage",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaW9SVGswdEZiRUhHcXpBVzh3cHRIMjRLeDBtbTd0UkpTR1dMUEdnRi1JXy1hZzVhbjBBQmV1TVozLXR2Rk5oUTBiLU40SEhub0Q3SE5QaHdzMGFHaTJVMUhadlRNSjRaX0NEYUZPNE5pb3NqUEEwajdlSUdjYU9yLWlEamstTDc2WGZDSlAteUFleTdYeGk0WW530gGfAUFVX3lxTE92ZC0za2ZfaWV6a3ZpbUVnelNZZUtBRjhxN3dybmxWMFAtUk02WlhLTW9DS2VhWlBsWlItTlo4UXpFb3pHYlE2TGd1bjlNbVJ2TWV2Z2VmMmhWS2V3RU9PQ1J5VEFsakJTbmZ5WndQaU9kRU42MWZCLXNJQ2UtNS1CaGlnSllSUV9EeEU5TUxxdTJJNVpPSnFfX1ZZaC1LSQ?oc=5",
+     "date": "2026-12-19T06:44:50Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "Arab Times Kuwait News",
+     "title": "Projectile Targets Saudi Electricity Station in Jazan, Limited Power Outages Reported",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbWFQZ1NXQ1RJd2tucEhQNHhERm1IUnhqSEx5SWtleThReU50MUh4UjdjTGZNQ3diSjRMR0FsQklFYXlhT3lFM0JZcnhYc0k3STA5U0ZZOWhJMFJPREtteDl3UFZkaEwxTXpETTJnUXc4NHU3RGo2NTRWSUZKVklDR0ZmMDdWMUhHcGs1ZkQ4bERYLUVjY3hlSF8yaVJwUndKbE1ZMGZPYUZmSkNpYTI5ZXJmWkYtZk41aGdERFNwZw?oc=5",
+     "date": "2026-12-19T03:36:38Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "KESQ",
+     "title": "Outage leaves nearly 400 customers without power for hours in Thousand Palms",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG9qZmFuM01lYzV6Q3JYeURzbW9HVjF0OEs3SWM4dUFkbmJuOG85U0FCR2ZUMHZmVTU2bkVQd3dVQW16ZVNRRV94aV9HMnFGOFhwYm9ER1NqSE1kZDBFb1JwdWlKWUF1UnVFTl9fZU5SejFacFJzZjBIc1h6VjJ2azhDaTRZWHJkNXJfYWdmSmtlcHVJUnFaWXZBa1I5VUtIUXE3NXNRZUFLUndDZ3g4?oc=5",
+     "date": "2026-12-19T05:52:32Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "The Cool Down",
+     "title": "Unexplained power outage leaves thousands of California customers without electricity for hours",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDMyY1ozaWhBdGhTNzBIOUs2UjBtOHdWOWtYNExsWUJoMXlWaFpVNzUtOHFmQmE0VmoxUmRNLWtvQngzaG1PNHF4QUlmUkhoWnp1cFVCeTctUmhwdnlBcGRtVnYtM2VQR2FEYUJOek9jLWFvN3p6UnZpbWRsb0JGSDNUUUk?oc=5",
+     "date": "2026-12-18T22:06:00Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "shattered.io",
+     "title": "Open-Weight Models Solve 50 Outage Tests, Netdata Says",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0dRMk5QWTVraVcybUR4TVJWcmJYRlVtZ2VsSjdxY2daTVRHWnozZU8wWlFabUtqa004WlRSLUk3NkR5b3huYVIwSi03bGU5dzJoUm03ZlFsVjktQmJ1UU9abzR5Y0xCVGlZb1E5M2ZzdUc1dks2OGpOTVJISnd0TU1FU2lfc1BINzc2T0pxTmVSZWFpYU1oamd0YTgwYUgwdzJF?oc=5",
+     "date": "2026-12-19T04:11:08Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
     {
      "src": "The Register",
      "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
@@ -1007,16 +1456,25 @@
    ]
   },
   {
-   "pubs": 1,
-   "cat": "cyber",
+   "pubs": 2,
+   "cat": "power",
    "headlines": [
     {
-     "src": "BleepingComputer",
-     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-     "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-     "date": "2026-12-18T20:12:09Z",
-     "desc": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-     "cat": "cyber",
+     "src": "FBC News",
+     "title": "No power cuts for businesses this Christmas.",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR1AtcDFFWmI5azd4Qlo3ZWE3a3FZbjcwQmJHR2tmTXBUNDU2cVNZaVE3Y19SSm5JQWxCTW1KNTYwZW9Db0VVSWpNUlpHcm5SRkdfOVFDMGRrb25aX253LVlWLXBJdEg4dXlLUVB6TDl4a0JVVGU5WjY5cEQ1clA3dl93?oc=5",
+     "date": "2026-12-19T01:29:09Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    },
+    {
+     "src": "Illawarra Mercury",
+     "title": "Power cuts out for thousands of homes, businesses amid extreme heatwave conditions",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVhOMjUzNFV6QnBkSFA4U0x1WGdHbkMwUDhpWkxGd2Vic3lyV3VlMjNwTjIxRmUyREVFTDFNOFhwMkhkYnAwQ3JaZ2ptSGRxeURYUWdXMmNOVThyWG5iUEhxZldDSjhvampkanhvSjVsaTVDT2liTEhlaEJ1TUdKVGZlR3hWN2FNWkVmVHRJbkxLQldJTWNSNzhHNzk1Yno4ZGxGejhjWjJPOGtQREZqRFBR?oc=5",
+     "date": "2026-12-18T23:37:16Z",
+     "desc": "",
+     "cat": "power",
      "outage": true
     }
    ]
@@ -1026,41 +1484,11 @@
    "cat": "cyber",
    "headlines": [
     {
-     "src": "BBC",
-     "title": "We have never seen this many cyber-attacks. This is why they're happening",
-     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-18T16:25:48Z",
-     "desc": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "The Record",
-     "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-     "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-     "date": "2026-12-18T15:22:00Z",
-     "desc": "The Information Commission, Britain\u2019s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 \u2014 an \u201ceasily exploitable\u201d vulnerability in Oracle\u2019s WebLogic server first disclosed in\u2026",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "The Record",
-     "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-     "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-     "date": "2026-12-18T15:21:00Z",
-     "desc": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+     "src": "CT.GOV-Connecticut's Official State Website (.gov)",
+     "title": "ReEmployCT Cyberattack Recovery - CT.GOV-Connecticut's Official State Website (.gov)",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejNCeXRGQXpVU3BQVFNVd0JsZDU4Y0JRdjBZX21GTks2bTVpMmh0cGc1eHcwU2lIMF8waFEzUEVYUS1DTnFkczdqeWZhcVNEdEVDaG9ROElNbERvV0VFU0IxTWpxYV9IZWtTc0ttY0ZocE5Xb0dqTGV0ak1xdEZPeVNoakpfNWVE?oc=5",
+     "date": "2026-12-19T20:37:14Z",
+     "desc": "",
      "cat": "cyber",
      "outage": true
     }
@@ -1071,24 +1499,166 @@
    "cat": "service",
    "headlines": [
     {
-     "src": "The Register",
-     "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
-     "link": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
-     "date": "2026-12-18T11:45:00Z",
-     "desc": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
+     "src": "Hoodline",
+     "title": "Xcel Energy Braces Front Range for Monday Fire Weather, Warns of Longer Outages",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY0o4MzZ2Y3JfTEdkSlloR09iejNwSnRzTkhPeGpBR2d1TFNDVU1BZmJpemxOMjVKWEZ5MVduRHBlUHJkNGs2ajlaVHBDT3RXak41Y2N3Ry1sT3FYVnVvSGxkcDFPalhwYkdHc2ZCQTVKckYxYmxmdEUxSmk5eW1WOGYxTDBRMEExTmJXUXVKeUpVMzhnT29jMl9UeFFLNmp0VWRQd0FLT1RvUlNW?oc=5",
+     "date": "2026-12-19T20:34:06Z",
+     "desc": "",
      "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "GX94 Radio",
+     "title": "Do you know how to prepare for a digital disruption?",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOalFGY05wczVPTTVCRzV2NURRM0hGUTF3T2ROTEVaN1VvczFvV3VFSzhRX25WVXNfS2ZpRm5MSmlUU2FkR3hyS3VSR2VhMlZ2OXVGY1Z2TTJPN1lEaGpxN1BOOWk4cTAxekwtTnhYWEpham5wVlFqSDZVaTRob0Rjc212cnNSNXRKUHF0MWxpaUlQTXM?oc=5",
+     "date": "2026-12-19T20:11:36Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "TRT World",
+     "title": "Wave of fresh cyberattacks exposes sensitive data across Europe, Australia",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lZG5UdExOYVo2QjlwZ3E1ZmNSTW5PSDFPNC1MMFlGWGxxSFlhcTdmNjJRcUpBWG01d2FXZDF3QWx5MUVvVmVhQmJMYXFCdExhVGFINHB1Ql8?oc=5",
+     "date": "2026-12-19T19:53:51Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "CBC",
+     "title": "Alberta premier backs use of real data in testing system hit by cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFNZbnZWSElXQWJWckUtNGp3MUlXd3FoNEJTQWJXSnNab0ZYOGs2Z2ZINnJkSGZIdHc3NjM4SVQ1cy1HbDRraWxyNlRjc2cyU1oyMWxyQWhiZHhKTEVfeVdQdzMwZE01OTZoWEpScElhRHdLMmt1NzJRbURHQmRzMEc5aWhmeTEyUUtFSmVySzBvbkw2Mmc?oc=5",
+     "date": "2026-12-19T19:52:30Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "globaloilshock.com",
+     "title": "Power outages by state: hours without power per customer in 2025 and 2024, with and without major events",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05eUI0amNWbkVQNWJReGtrY0s2ZWktOHJMWXltWlJlVVpieTBBWkg2M2lUTGFLSk1YY3FRekItclpUZm44aVBObVRya0xfeUI5N3RjcGxMSHlnY3VIRjdGUjRsdGF2aXc2S0E?oc=5",
+     "date": "2026-12-19T19:49:25Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "Front Office Sports",
+     "title": "NFL Blames Verizon Software Issue for Headset Outage",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMUhGOGtsZGNGcWljUDJ5WUFNSGVSN1JaYkpad1pyckRfNmhRTW1zUVJkbzVOcWlWeHFaSnpPMllicnNkQ1pFa29oNXJGdjlxM3p1SE16WXFoZmNIblhhT3NtNjhOVlpuZDhsem5pTFVKTThmYzI0WlFhLUlSbHUwUkRfMWY1RlFvS0pMcEtWMl9KYTFxVXc?oc=5",
+     "date": "2026-12-19T19:44:04Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "eKathimerini.com",
+     "title": "Sklavenitis supermarket chain reports \u2018limited-scale\u2019 cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYVdUay03SlZiNzZUQ3V6Qk92cnlSVHFmWFd3b0N2U21zZC1hS0hHbUYxWDZVY3FhZDNRMWtDeFZDSlNXVnJkX2MxNE55X2JKNTRSZWJCbUVLOEpkVkVjRlAyRGV5c3YtdzYyb1EtaXp1SkJnQUJJQXZ5cF8xam1NWlRvX1FkZHctTlRGT3NNWHdKeGxpRjNucWxiOEctS0dQZjVXQy1WZU5oTTdsMkE?oc=5",
+     "date": "2026-12-19T19:42:50Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "Hoodline",
+     "title": "Southwest CEO Warns AI-Driven Software Outages Could Plague Airline for 18 More Months",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbEFUUFV1V2RYQUFQUHRxZEZLUjlhaU5DZlRBU0FIb3R4R2VEVldndlA0OEtKamsxUGdDaG94eWJURUpQRUhxQnNyOW1KdDdlbUhLWFhtVXJzR1A5a2VaRjlIQmZHRHpHUTNBNzRnMFNpcXRhRS0zMEVzS3pZUlBRdVVUekQzMzdwMXVUdVV4Vm11TEJOb0VBNEpNM2t1U1hxbXBvUUpZMUFqcmluSkJhb0t3ZFJVbjQ?oc=5",
+     "date": "2026-12-19T19:09:46Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "CP24",
+     "title": "U of T instructing staff to prepare to work offline in event of cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPczJDQWZERnpsY0l6WDllVTVPaEN5a2VTcmhaOUhMNlp3d3o4TWszNTUzWWZZNWVILUlNMUFiZWw4dnJmMkltZ0dISTF2S3RObFF2dGF5QVBZMlc5aTJFSnpqU2VkVUlfR2wxdHlQNmFDQ0stSDJBVWNJQmM0b21WcWdFUjR5ajdoRUNDZ21ZdnBqcUljanpxMEtDeXg4UWE1Q21BTDRQazh6a3JBY1M2U2ZLejlfU3dqb282Z0pVOA?oc=5",
+     "date": "2026-12-19T18:50:31Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "The Denver Post",
+     "title": "Colorado weather: Power outages possible amid strong winds, critical fire danger, Xcel warns",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGxwU3V2SVUwVlVuaWJlaGEwcjIwdFdsWTdUcmJPSVp1OEdNODlWOW85VHVPUWFvMnRCN05xOGFlTk1xclFNa1ZXZzVGbnJhYVZrNWZjOUVlWm1XN1R3SndEYXR3bnNLTDZWem16N3k2cFYwS0gtRjN5blAwODB2clVacHdBOC16MDRXV0hRd3hpZlp3amM4anVwbnZSVzlraU5TbldIWTBqb0ZVZy1rT2lkSi14QzBzeC1JXzI5dHJkUWswVC1F?oc=5",
+     "date": "2026-12-19T18:49:55Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "El Constitucional",
+     "title": "Red.es also reports a cyberattack on its systems, but assures that for now there is no leak of personal data",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQcWRCaERMNHdaem5wNGk3WWRKLThRelQya0lrWUxwajQ0dHdZM0FMZzRXZFNSZThfRDhfWk8wS0pkU1ZnRVlPQnM3Skl4SS1nb1JLRjRQZ1hDMjR0eGtwM2h2Y0JTM3JDRnpCVHRGQVo5bEJwZHhjNjlkYi1mMzVjNDhfUUZXWDJSaC1KX3doY1BnNlRNbEtVVEwxNGc3UDUtXzBPakNVa1VsUmVDaXRpZFFDNllabGkwUVdZUy1vZG9CQ080NEM5VlFsSm1GQ1M4S3pMOTJlTzQwZnZ6VERjaXU3N0UxX25JT1lLNFVzV1NsZERNaE1iZndDdUJoMnJLdDVNZW92WVdoLU0?oc=5",
+     "date": "2026-12-19T18:47:41Z",
+     "desc": "",
+     "cat": "cyber",
      "outage": true
     }
    ]
   }
  ],
- "failed_sources": [
-  "gnews:3",
-  "gnews:0",
-  "gnews:1",
-  "gnews:5",
-  "gnews:2",
-  "gnews:4",
-  "gdacs"
- ]
+ "failed_sources": []
 }
