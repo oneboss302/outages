@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-19T09:15:24Z",
+ "updated": "2026-12-19T09:45:21Z",
  "counts": {
-  "internet": 6,
+  "internet": 5,
   "services": 4,
   "hazards": 0,
   "news": 23,
-  "correlated": 2
+  "correlated": 3
  },
  "internet": [
   {
    "loc": "country/TN",
    "name": "Tunisia",
-   "score": 485286.8242684741,
+   "score": 486257.39791701105,
    "sources": [
     "Active probing",
     "Routing (BGP)"
    ],
    "start": "2026-12-08T23:20:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "TN",
@@ -27,27 +27,37 @@
   {
    "loc": "country/GE",
    "name": "Georgia",
-   "score": 337656,
+   "score": 340296,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-16T17:23:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "GE",
    "url": "https://ioda.inetintel.cc.gatech.edu/country/GE",
-   "news": []
+   "news": [
+    {
+     "src": "Instagram",
+     "title": "ATLANTA - The Georgia Department of Labor has taken its unemployment insurance system offline. The website has been down since Tuesday. The GDOL says this is a precautionary move after recent reports of cyberattacks targeting unemployment insuranc",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HekVfNTFGZ2ZyZXlEZVVtTnZFMTJVMXdGbW1YVk1NaFdDNWRINHZZTDVpaW95a0NvdlJzYmUtT1E4NzJ2SGdBd3J6dDhMdFdsYmc?oc=5",
+     "date": "2026-12-18T14:38:00Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
   },
   {
    "loc": "country/TZ",
    "name": "Tanzania",
-   "score": 74833.57041251779,
+   "score": 74970.1280227596,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T23:20:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "TZ",
@@ -57,12 +67,12 @@
   {
    "loc": "country/BR",
    "name": "Brazil",
-   "score": 12375.015976910021,
+   "score": 12407.020328574443,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T08:00:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "BR",
@@ -72,31 +82,16 @@
   {
    "loc": "country/MV",
    "name": "Maldives",
-   "score": 6243.6548223350255,
+   "score": 6289.340101522843,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-16T13:00:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "country",
    "code": "MV",
    "url": "https://ioda.inetintel.cc.gatech.edu/country/MV",
-   "news": []
-  },
-  {
-   "loc": "country/SL",
-   "name": "Sierra Leone",
-   "score": 888.8888888888888,
-   "sources": [
-    "Active probing"
-   ],
-   "start": "2026-12-19T08:20:00Z",
-   "end": "2026-12-19T08:50:00Z",
-   "ongoing": true,
-   "kind": "country",
-   "code": "SL",
-   "url": "https://ioda.inetintel.cc.gatech.edu/country/SL",
    "news": []
   },
   {
@@ -155,6 +150,21 @@
    "news": []
   },
   {
+   "loc": "country/SL",
+   "name": "Sierra Leone",
+   "score": 888.8888888888888,
+   "sources": [
+    "Active probing"
+   ],
+   "start": "2026-12-19T08:20:00Z",
+   "end": "2026-12-19T08:50:00Z",
+   "ongoing": false,
+   "kind": "country",
+   "code": "SL",
+   "url": "https://ioda.inetintel.cc.gatech.edu/country/SL",
+   "news": []
+  },
+  {
    "loc": "country/TD",
    "name": "Chad",
    "score": 239.1304347826087,
@@ -199,12 +209,12 @@
   {
    "loc": "region/1883",
    "name": "HaZafon",
-   "score": 1157100.0000000002,
+   "score": 1159433.3333333335,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-09T01:23:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1883",
@@ -213,12 +223,12 @@
   {
    "loc": "region/1885",
    "name": "Jerusalem",
-   "score": 669245.1612903225,
+   "score": 672051.6129032258,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-14T10:06:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1885",
@@ -227,12 +237,12 @@
   {
    "loc": "region/1467",
    "name": "Tbilisi",
-   "score": 593607.1428571428,
+   "score": 595964.2857142857,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-14T03:25:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1467",
@@ -241,13 +251,13 @@
   {
    "loc": "region/4089",
    "name": "Tunis",
-   "score": 503687.1891613788,
+   "score": 504694.5635397016,
    "sources": [
     "Active probing",
     "Routing (BGP)"
    ],
    "start": "2026-12-08T23:20:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "4089",
@@ -256,12 +266,12 @@
   {
    "loc": "region/3243",
    "name": "Makati",
-   "score": 404444.44444444444,
+   "score": 407361.11111111107,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-16T12:00:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "3243",
@@ -270,12 +280,12 @@
   {
    "loc": "region/1881",
    "name": "Haifa",
-   "score": 324739.13043478265,
+   "score": 327608.69565217395,
    "sources": [
     "Network telescope"
    ],
    "start": "2026-12-17T00:45:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1881",
@@ -284,12 +294,12 @@
   {
    "loc": "region/617",
    "name": "Atacama",
-   "score": 162016.80672268907,
+   "score": 162420.16806722688,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T00:30:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "617",
@@ -298,12 +308,12 @@
   {
    "loc": "region/4219",
    "name": "Dar-Es-Salaam",
-   "score": 102850.43988269794,
+   "score": 103038.12316715543,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T23:20:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "4219",
@@ -312,12 +322,12 @@
   {
    "loc": "region/618",
    "name": "Coquimbo",
-   "score": 94099.7830802603,
+   "score": 94334.05639913231,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T00:30:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "618",
@@ -326,12 +336,12 @@
   {
    "loc": "region/1846",
    "name": "Kordestan",
-   "score": 81980.19801980197,
+   "score": 82138.61386138614,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1846",
@@ -340,12 +350,12 @@
   {
    "loc": "region/495",
    "name": "Alagoas",
-   "score": 69577.73512476007,
+   "score": 69757.67754318618,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T08:00:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "495",
@@ -354,12 +364,12 @@
   {
    "loc": "region/3375",
    "name": "Giurgiu",
-   "score": 65098.97610921502,
+   "score": 65211.60409556315,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T08:20:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "3375",
@@ -368,12 +378,12 @@
   {
    "loc": "region/1850",
    "name": "Sistan and Baluchestan",
-   "score": 61485.148514851484,
+   "score": 61603.960396039605,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1850",
@@ -382,12 +392,12 @@
   {
    "loc": "region/2940",
    "name": "Osun",
-   "score": 52872.34042553191,
+   "score": 53000,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-10T18:15:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "2940",
@@ -396,12 +406,12 @@
   {
    "loc": "region/1827",
    "name": "Mazandaran",
-   "score": 46956.52173913043,
+   "score": 47047.258979206046,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1827",
@@ -410,12 +420,12 @@
   {
    "loc": "region/491",
    "name": "Paran\u00e1",
-   "score": 44299.93487766304,
+   "score": 44414.503674760446,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T08:00:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "491",
@@ -424,12 +434,12 @@
   {
    "loc": "region/2004",
    "name": "Portland",
-   "score": 42666.666666666664,
+   "score": 42888.88888888888,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-15T09:20:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "2004",
@@ -438,12 +448,12 @@
   {
    "loc": "region/1835",
    "name": "Hormozgan",
-   "score": 41798.07692307693,
+   "score": 41878.846153846156,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1835",
@@ -452,12 +462,12 @@
   {
    "loc": "region/492",
    "name": "Santa Catarina",
-   "score": 41469.77941606694,
+   "score": 41577.028845591245,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-11T08:00:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "492",
@@ -466,12 +476,12 @@
   {
    "loc": "region/2218",
    "name": "North Lebanon",
-   "score": 41308.64197530864,
+   "score": 41382.71604938271,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T18:30:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "2218",
@@ -480,12 +490,12 @@
   {
    "loc": "region/4358",
    "name": "Ivano-Frankivs'k",
-   "score": 38281.398104265405,
+   "score": 38348.9336492891,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-07T13:55:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "4358",
@@ -494,12 +504,12 @@
   {
    "loc": "region/1840",
    "name": "Zanjan",
-   "score": 37682.038834951454,
+   "score": 37754.854368932036,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1840",
@@ -508,12 +518,12 @@
   {
    "loc": "region/1838",
    "name": "Qom",
-   "score": 34757.46268656716,
+   "score": 34824.62686567164,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1838",
@@ -522,12 +532,12 @@
   {
    "loc": "region/1830",
    "name": "Yazd",
-   "score": 33427.033492822964,
+   "score": 33491.62679425837,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "1830",
@@ -536,12 +546,12 @@
   {
    "loc": "region/2128",
    "name": "Svay Rieng",
-   "score": 30752.94117647059,
+   "score": 30823.529411764706,
    "sources": [
     "Routing (BGP)"
    ],
    "start": "2026-12-10T07:30:00Z",
-   "end": "2026-12-19T09:20:00Z",
+   "end": "2026-12-19T09:50:00Z",
    "ongoing": true,
    "kind": "region",
    "code": "2128",
@@ -654,7 +664,7 @@
     "Hagatna, Guam - (GUM)",
     "Sydney, Australia - (SYD)"
    ],
-   "n_components": 51,
+   "n_components": 50,
    "news": []
   },
   {
@@ -1078,7 +1088,7 @@
     {
      "src": "BusinessToday Malaysia",
      "title": "FAA Grounds Flights At Los Angeles Airport Following Radar Outage",
-     "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPbGlEMDZPc2pYTVk2Z3dYODJLV1pxa0dvN2d5TlhkUVVmc3owR2k4LTUxRjc4T1BnWU53eFZXYXEtVFNKdmJFU0oxYzA4ZTFMUDNXZ1V6NWd5ek42VW4yYWJSeW9pWWtmcXZ1X05QMWtEMWhGN3c1YWFoanc0VUNxazlabHlqVVh5MWYyOWRsV2xnSE5QTUFyYVNZOWtjb3o4WlNOcEpxZGVxS2NNdk5Sb0l4OXdoVTJXLUVJUWtKa1BrbFVUUWNsYW9fR3hhSmZMbFdZNHFsRExQc1pxU1l5SXg4dFpOMWpkTTl4bjVtcXFpMS10UmV3eEZpQ25VeHlIVDkwVUdzaUxUazBlUzdkam5iQ0p5dzg0ejVuT3Z0SUdPeF9sVDZUT0Qxc043RHkzazIyMGlCT0phSVZSY3VQSw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdzBKSnVKVHE4YUJPNGhLUTlxbzNDTTFZRlZHeVJ0Vmh0NzN1ZE9kWHIxMVV4TzFSWDk5Y0J2RnctNlhxZ0JaSWoxYWJHZ00wS0tTaDlaMWRiSU5jZnJfeU1XWHpmZ0RBSURsRXRjRFlSUGo0Zzc5cmlBaHRnS0hBQi1fbjRFWWJkMEh1WW5wTEFOOTRmQWN5djU0TEVPMVFOSEptdEF5anM0dDE0bDdj?oc=5",
      "date": "2026-12-19T08:31:44Z",
      "desc": "",
      "cat": "service",
@@ -1107,6 +1117,66 @@
      "title": "FAA imposes ground stop at Los Angeles airport over radar outage",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
      "date": "2026-12-19T02:34:43Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 4,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "CBS News",
+     "title": "Wet weather and a network outage causes a travel headache for Miami International Airport",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUVF1SEtUdzRKamxlMnNBR2tOUDB0ODI2aTB5WW9nQ2poNGlldDNPS3haRFlsN0ZIZndTeGZfZGVPX1F4MVllcVBPNkNjUzNlS2QwNzFCVW93TkEwVl8tVmgxSEt1S1U2RTdsVWlwMlAtNUg0V3VVMllmRVVMWTFZOEhqYmh5ZWd1cHVJWTBRYmVsZ3dzaXJHMW0ta1puTVdDT2V6UW53cXlxdlZwUGdtQVc0Z2wxcjQxOExHb09iSE9rT0Np?oc=5",
+     "date": "2026-12-19T04:35:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "CBS News",
+     "title": "Miami International Airport network outage resolved, but flights still impacted at start of holiday travel",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQlNCMFp5NkRfNnNtMUExLXRYWEhaLUoyWFR3Mnc1RlFTQUl4UFA0a1RlYzI1YXZHWWNpYnk0ZnNMNW5lQ2ItTWpzam0zWXhQYmxiRGswV1VqTlJsYlZLeGd6Y3dhUXhZd3RyLWN5NHpfVFBYMXJNU1ZhSml5d2g0b2ZULVI2WFc1cXhWWVFrNHFYQ19VZjQydldSVQ?oc=5",
+     "date": "2026-12-18T18:55:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "CBS News",
+     "title": "Miami International Airport travelers navigate cancellations and delays after network outage",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObGFWd2Rhd2U3Vk8zcWwteXF0WVc1Y0RnTjQzRHZBcUhDUE5aZzZFMUdCLUVTcXM2bWN5dlhtdHVQenpnd3NBbWxUalhWNWVpM3pNX01RRUlmQ0xudW92b2pESDVxOGgzVU52em1RYjJVVVo3QVZkUFF4b1VodG1ZVEFUS25fa0JwclBMZ3FNWWRub1BtVUMyZkQzMmtrOEhmMk9UUUNFV1JKSlRxSmpMR2ZFLWozQkYxTDVkQVJ1cXdBT0pkeU05VA?oc=5",
+     "date": "2026-12-19T00:38:00Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "WSVN",
+     "title": "Miami International Airport experiences baggage check-in, claim system outage",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWEtramFtOFNPOWJ0Q09SNHhGMW1WaVdYTktRTVMxMXkzd0lYZ2NfVWVncVlYanIwUEdpTXhmQTRveUJwbUV4dDk5YU9SS3YzUktwQlZlendNMDFfWVVNZ1MtNjZsY3puZlgtMTdTdVRJLVNfRUtRbm1pVlN5UTQ1VmdMNW5xVjBTRF9oaWRLNEVkNFgzWlBkWFlfNGNmakpsUl9sMkE1dVdwbDNBLUd0ODBRNF9WY00?oc=5",
+     "date": "2026-12-18T21:53:41Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Facebook",
+     "title": "NBC 6. . Miami airport outage causes long lines, baggage delays amid holiday travel rush. A network outage at Miami International Airport (MIA) is disrupting operations, including baggage handling, leaving travelers facing longer lines and delays during the busy holiday travel season. American Airlines confirmed its baggage claim system was also affected but restored around noon. Airport officials are urging passengers to allow extra time. #Miami #AmericanAirlines #Airport #Delays #Travel",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUVZCYVhCU2YycmN6eklCRzdiU2sxaFMxNDdNOTd3RHJuMWp6UGNSQ1JLeURheXU2ckI5bUl6ak90SUp6alNHc2I2VHRiMThXX2MzaEgtclk5T1VmUTJBSU9UNkNiOEtzaVZDdmZIdEdNSElOLWxnQzJvYkhHWTk2SkM2ejlSbXZ6N096QUhrUmZYaXlIdW54Wm5sZWJwUkhWUjIwTjQ4bFF2NTVPSTdYei1ra3Jyb1NoUy1DdEF3ekNRbmlhOGRraGU5NnMxYldhY2NKY1J2VFVZbzd2dTRBOA?oc=5",
+     "date": "2026-12-18T21:38:21Z",
+     "desc": "",
+     "cat": "service",
+     "outage": true
+    },
+    {
+     "src": "Howl.link",
+     "title": "A Network Outage Knocked Out Miami Airport's Baggage System on a Huge Travel Day",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBlTlQzbTM4bDZEYmloNVRjbEV5dGk1U21HdElIXzlCWEMxUDFjZGEzYjJNcjJ4amNBNnJz?oc=5",
+     "date": "2026-12-18T18:35:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -1173,48 +1243,6 @@
      "title": "Microsoft explains what caused weekend Azure outage",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VE51R0RLWGNfenJ2TzhvNzVJUzk4N0l1WC1xLUl0bUdIWDBzZFRKdTBscWdJZGM3ZUd0Rzl3S1psQzY0VG8tVUZGX0F1bjA1UERBc0Zqa3RJTElCWlFNXzJJbVhjcDZzdC1IQU9SUHhGemxB?oc=5",
      "date": "2026-12-18T20:30:54Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 3,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "CBS News",
-     "title": "Miami International Airport travelers navigate cancellations and delays after network outage",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObGFWd2Rhd2U3Vk8zcWwteXF0WVc1Y0RnTjQzRHZBcUhDUE5aZzZFMUdCLUVTcXM2bWN5dlhtdHVQenpnd3NBbWxUalhWNWVpM3pNX01RRUlmQ0xudW92b2pESDVxOGgzVU52em1RYjJVVVo3QVZkUFF4b1VodG1ZVEFUS25fa0JwclBMZ3FNWWRub1BtVUMyZkQzMmtrOEhmMk9UUUNFV1JKSlRxSmpMR2ZFLWozQkYxTDVkQVJ1cXdBT0pkeU05VA?oc=5",
-     "date": "2026-12-19T00:38:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "WSVN",
-     "title": "Miami International Airport experiences baggage check-in, claim system outage",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWEtramFtOFNPOWJ0Q09SNHhGMW1WaVdYTktRTVMxMXkzd0lYZ2NfVWVncVlYanIwUEdpTXhmQTRveUJwbUV4dDk5YU9SS3YzUktwQlZlendNMDFfWVVNZ1MtNjZsY3puZlgtMTdTdVRJLVNfRUtRbm1pVlN5UTQ1VmdMNW5xVjBTRF9oaWRLNEVkNFgzWlBkWFlfNGNmakpsUl9sMkE1dVdwbDNBLUd0ODBRNF9WY00?oc=5",
-     "date": "2026-12-18T21:53:41Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "Facebook",
-     "title": "NBC 6. . Miami airport outage causes long lines, baggage delays amid holiday travel rush. A network outage at Miami International Airport (MIA) is disrupting operations, including baggage handling, leaving travelers facing longer lines and delays during the busy holiday travel season. American Airlines confirmed its baggage claim system was also affected but restored around noon. Airport officials are urging passengers to allow extra time. #Miami #AmericanAirlines #Airport #Delays #Travel",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUVZCYVhCU2YycmN6eklCRzdiU2sxaFMxNDdNOTd3RHJuMWp6UGNSQ1JLeURheXU2ckI5bUl6ak90SUp6alNHc2I2VHRiMThXX2MzaEgtclk5T1VmUTJBSU9UNkNiOEtzaVZDdmZIdEdNSElOLWxnQzJvYkhHWTk2SkM2ejlSbXZ6N096QUhrUmZYaXlIdW54Wm5sZWJwUkhWUjIwTjQ4bFF2NTVPSTdYei1ra3Jyb1NoUy1DdEF3ekNRbmlhOGRraGU5NnMxYldhY2NKY1J2VFVZbzd2dTRBOA?oc=5",
-     "date": "2026-12-18T21:38:21Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    },
-    {
-     "src": "CBS News",
-     "title": "Miami International Airport network outage resolved, but flights still impacted at start of holiday travel",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQlNCMFp5NkRfNnNtMUExLXRYWEhaLUoyWFR3Mnc1RlFTQUl4UFA0a1RlYzI1YXZHWWNpYnk0ZnNMNW5lQ2ItTWpzam0zWXhQYmxiRGswV1VqTlJsYlZLeGd6Y3dhUXhZd3RyLWN5NHpfVFBYMXJNU1ZhSml5d2g0b2ZULVI2WFc1cXhWWVFrNHFYQ19VZjQydldSVQ?oc=5",
-     "date": "2026-12-18T18:55:00Z",
      "desc": "",
      "cat": "service",
      "outage": true
@@ -1315,6 +1343,30 @@
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeHR5SS1NMC1oWmVhQTVUVE5XdU85ZFRFS1VHNG9LWmJYeFBPeUFCNUp4ZU81YmgzRUswRTFfS2c4R3ZnTFMwMzFHN0l5OUNrZGVMa2J5VVUtYU4za3g0VHRBSE9Md2hjT3JmeGNGM0s1Yjk5aER0VUV5X1g4Q1dTWFRMa0NFaUZCYTNBWl9FRkdKVjZyRXNKY3VTNU1hT2tpdDhUc0dUTlNOYUhQb2JJWXlVWThGaUFlVnhOX195d0s1LVJ2bWdVRTJva0xVbG15WlRv?oc=5",
      "date": "2026-12-18T10:19:10Z",
      "desc": "",
+     "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 2,
+   "cat": "cyber",
+   "headlines": [
+    {
+     "src": "VernonReporter",
+     "title": "Cyberattacks hit more states, disrupting key services",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaldGd3g2RWo1Q1VnaS0tb3N3RXBSVi05U0FSNldPNHVJZTBOMkFrTl9WdWVpR081c2dQWjBONVp4Ql9KUGpPa3NZZWp3NDRIUzZlRjVtYWRUMUp3UGl0WHI1YmNYTzVpQ1h5SnhxaG4zaXUtaU1uMG5IN3d5dU9kcFo4WjNwMjQ?oc=5",
+     "date": "2026-12-19T07:52:56Z",
+     "desc": "",
+     "cat": "cyber",
+     "outage": true
+    },
+    {
+     "src": "BleepingComputer",
+     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+     "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+     "date": "2026-12-18T20:12:09Z",
+     "desc": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
      "cat": "cyber",
      "outage": true
     }
@@ -1487,9 +1539,9 @@
      "outage": true
     },
     {
-     "src": "KGW",
+     "src": "WKYC",
      "title": "Reservation app Resy back online after major outage",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR2dLMnlhSzRIZmtsYUVUNmplblFkaWRrT2ktVFoyYmVNZmFVYnNLdWxUaGg2QTRSV3BmZjZjaDNrRUJKOGVpTW5XVHgxakg0WGdBZDVVZ212UXVkMFNWOU9GMG1mVkJZc2pWc1hkUVE5S3lnWmlvZElsQVliRTY4R0k0dGVleEdLQy0zbXN5aFNDQW1jWF9fXzdXRFVZZmFfbzZDR2JuWDFoV3lrUWdGblNISURJTEEzaVo3S1ZkNlkwdw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOUJkck1IcUx6T1NIdVBnYWJOVTQxY21Ib1RFNnV6TkR6bHBFaUVUTXYxQWM3Tk1WckdZekRBa0xnUWhDY284U0xKaF9MLXhvR05ZOEtVRl95OTF6NS02VjZCU0dUeUNoeHFHZEpkNmtGNWtyN0Z4RkhuLTRoOGgzcHJsR0ZOa2RwMDA3a2dBNUNRWXFPcXZWaHp4VGFUenhuOVBuYnpIYkNHalg5SG5hS05XMmRWdEtHeWdtV1lETndNZHc?oc=5",
      "date": "2026-12-18T22:27:00Z",
      "desc": "",
      "cat": "service",
@@ -1502,20 +1554,20 @@
    "cat": "cyber",
    "headlines": [
     {
-     "src": "VernonReporter",
-     "title": "Cyberattacks hit more states, disrupting key services",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaldGd3g2RWo1Q1VnaS0tb3N3RXBSVi05U0FSNldPNHVJZTBOMkFrTl9WdWVpR081c2dQWjBONVp4Ql9KUGpPa3NZZWp3NDRIUzZlRjVtYWRUMUp3UGl0WHI1YmNYTzVpQ1h5SnhxaG4zaXUtaU1uMG5IN3d5dU9kcFo4WjNwMjQ?oc=5",
-     "date": "2026-12-18T22:21:00Z",
+     "src": "The SOFX Report",
+     "title": "Top U.S. Banks Suspect China-Linked Hackers in AI Cyberattack Wave",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRmxuUGhYRDI3QmlUZ0VhYW9tMGNURmFTMGMtQ2xqQ0JKMDY2VHJQeENyeEYzNTZjbkc1dGFWUkdkVE1LcWlUOXVpYllINThFakRiamZZcFViOHY4dTlzV25BQmdjR0VaTDRXVG1wSndTRlJkWEZnNWZJYTdwYTZ5LW8teTMxMW1NaFBIdmpyNWY?oc=5",
+     "date": "2026-12-18T21:51:59Z",
      "desc": "",
      "cat": "cyber",
      "outage": true
     },
     {
-     "src": "BleepingComputer",
-     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-     "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-     "date": "2026-12-18T20:12:09Z",
-     "desc": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+     "src": "NewsBreak: Local News & Alerts",
+     "title": "Banks Face Wave of AI-Powered Cyberattacks Suspected to Be Linked to China and State-Sponsored Hackers",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNb3dQYVVvMFNZU0JFM1l6dWowa2t4Y2JiYTJfRy1Da09hM3B6b29aTlBaUzlWZEhzSWEtaUZXd2dYdGpZeG11eGI2NUhUeWFUM3VISUNpaWN4OFllb3FjYXpXc1NBbFROOEl1UGRBdjlDelU3U1lRZ3hXQjlHLW5RX01HUnNzcTJEZU5JdFJsWjNXZjhfelZsT1U1UGp1c1dfQzVEOEZVdTBOMmJZNFE5TWlmQjlURjRTQTQxVnhPUk1GQmpESGVzaVdnN2RrdGRMZzktTldCUXdSUnY0Mm9vaTB3eTVOWEJSSjMtYTY3WkRCRTQzOWh1WGpn?oc=5",
+     "date": "2026-12-18T19:17:45Z",
+     "desc": "",
      "cat": "cyber",
      "outage": true
     }
@@ -1598,43 +1650,19 @@
    "cat": "power",
    "headlines": [
     {
-     "src": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-     "title": "\"Planned blackout\" - Zhytomyr region will be completely cut off from electricity on December 20",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcWQtbk44YzgwaWFjNnE5TWc1SGtDMUJqMVhWaXhjVDZwZkg0cFh3LXd6RFctYW1lOWpHLWNsRlJJZU1IR0JTSEg2WHNxSTAwWkRHUE4yUjR2SkhkUTlqZTNIRGFxWEF0a2ZaTHJib1I5YnJHcUd5QzZuRkZ4NDAyUTZwLU1PVy1IMkd4V3FPUkd5MVVLODlXWFpPajJGNDltVmpOZmlYUEFmZ2M2T1R1cGJ30gGwAUFVX3lxTE5pTkZrNW9iSFpyWGZoN04yQWQwdGdxa05xTjNtZWNLYUFnZTljdm1uaERaSkZvM3Y3bHJwdVc3N0lKSjNUZnJIWWw4SVB2bGlFd3hCLVg2bXB4R1NBd3dDVWp5TVhyUXlnc0lKRXE0QmRnMDA1TEhrUC1oY2ktVzhKTzFDblhZSVpPY1lkeFNFX21VRmw4TWxlWTFTNmNyQUs0eTdtUDMxRUtGallTZ2J0?oc=5",
-     "date": "2026-12-18T16:51:38Z",
+     "src": "The Washington Post",
+     "title": "Nigeria faces widespread electricity outage after national power grid failure",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMVhDLVJrS2YwSzhYU1lhaFF6QnRhQkJjZnZvVjJaY21qa1R5aU41c3V2TDdhbWlTaDdqQ1B2TTVUaElqUUdFRElBTGNOX20zT25TSE9aZG01R09lRGZiVWU3T0tlR1lDYnFsVkt5VlpwNjBydmtHaHU1VExBSTU3TnRyLU5jclQwa0M5aGZDX2IyaloyNjZ0LVI0NnJPR19pRnZSVTVpU2xDSjl6RU1JZ0t1cjViYWhhMHAwb0UwNjZyWVlvLVlVYnhNdG1YaUdLbWhNdzRCRWpreFFv?oc=5",
+     "date": "2026-12-18T17:16:48Z",
      "desc": "",
      "cat": "power",
      "outage": true
     },
-    {
-     "src": "Operativ M\u0259lumat M\u0259rk\u0259zi",
-     "title": "Zhytomyr region to face power cuts on Dec. 20",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdUNsVkZZZVcxRk1ReW1FSHZqak44R1NTMGVBem9MWElIU3VJTV9zT29Rajd1bFNDb1ZzVm9VOE1XeF9DSms2UmVNQ1BlNzdZNVhCN004NXFqRHpwRHdmUW1yWlFaMWU0QTVzNGNRNllKV1FNdC1SM0p4M3JpV3dRWFVCenJueFE?oc=5",
-     "date": "2026-12-18T15:45:29Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 2,
-   "cat": "power",
-   "headlines": [
     {
      "src": "arabcanadanews.ca",
      "title": "Power outage in Nigeria for the second time in two days after the collapse of the national grid",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUlY0OUVpNHNLWFM4UVZZX0NweC1IcnRGYzVOOW5mSXFQU3gya2lqc0lMdUVxeTBzS21SdlBKTDdYaC1GdHoxcVh5VXdTT2NMVGQwTndMV0RBc003M1hJNkYxT1B1a3RjSkhBa05NU2hBeUpvRzlpSVZKMmg5T0l6bnc5cXNtakdSa1MwcDdJQjl3cnZ3RXV5YlpiNFZTNkZ6MkF1YzVYclpucnRmdElqLUF4OXBsdFZRdDdfZXJobnFkaEZ3RHdfS3dEM1k?oc=5",
      "date": "2026-12-18T16:06:42Z",
-     "desc": "",
-     "cat": "power",
-     "outage": true
-    },
-    {
-     "src": "ETV Bharat",
-     "title": "Nigeria Faces Widespread Electricity Outage After National Power Grid Failure",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLWR0YlUtT24tS1hrbW9VenA4dEo2NDdudmwwajRCV3BBWTk1V3FVWU5ZVWhkb3FUOTJSWlJYX2Q2bmNkbjZtamtCNzFIRTlRMEVkWWczaXBKa1kyLXBMRXU5MGY2YjBEWVFyemhVU0NMeEw4emRoazE4czR2aE1aYmhUOVBRMDhLVnFDa01Od2RDcXlBVDhHbDVVckp0Y0NRRTBialhZVFk2R191RGc3N1FlUkIyNVhNZXRCLTlmUE1sNG5UazAxcGtxRjJ6UDZM0gHWAUFVX3lxTFBtNW9WMVNjeG9fbHNvLVFjV2l4bXotVXlWQWx0Y0hrSFowTUtHcVJhOVpsbzBrVE83a2lrUjdxdW03SHFTZlAwcnlDTVRHeHk1cEpzMU80MDJLdm42ZE1oNmpIQmE4dk1FSG5GZ1pNbEdrZ1FoZE13OGxOYUQtTmhXaFNWYjlmTmVBSldYc0Y3ZXlRbTh2YU40aHR4a0FnTjlUUGw1b3g2S0MxbE8zdmR5anVTR2lYMWVsRXRnX2huWm96MXQtV2ZxT216LUp3ZDdhTm9YZ3c?oc=5",
-     "date": "2026-12-18T09:28:56Z",
      "desc": "",
      "cat": "power",
      "outage": true
@@ -1676,6 +1704,21 @@
   },
   {
    "pubs": 1,
+   "cat": "power",
+   "headlines": [
+    {
+     "src": "The Arkansas Democrat-Gazette",
+     "title": "Nigeria struggling with power outage - The Arkansas Democrat-Gazette",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSmtQSG9TeG5kXzlZdEw1OVpUUEk1clhDVFc2RU1DdW92cEZLMnhmbmtJU2VxQWM1YzVRTGZEd1JUYXVzYXY2MGVKTENBZnV2QUZIMnNuclNxUDhiaU80YU9nS1hNck95UnlDMTBaUHItd0Nud3loYmlKa1R4VE9OMGZCZDNjOWE0VlNzVzh3?oc=5",
+     "date": "2026-12-19T09:18:00Z",
+     "desc": "",
+     "cat": "power",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
    "cat": "cyber",
    "headlines": [
     {
@@ -1685,6 +1728,21 @@
      "date": "2026-12-19T08:06:52Z",
      "desc": "",
      "cat": "cyber",
+     "outage": true
+    }
+   ]
+  },
+  {
+   "pubs": 1,
+   "cat": "service",
+   "headlines": [
+    {
+     "src": "Mena FN",
+     "title": "Microsoft 365 Encounters New Access Problems Following Recent Outages",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkx0SERSN3YxYnFLQXNab2NCUnNDTjRELXYtdktSbWp0UVlTaTdUNGFTQmQ2LTlDcERlUUdxQWdtUXhPZ0V6cjByby1QeDFsUDJfb0JIbU85UWZic1lGcmhfSzBkenFpLWdNTTlIY2s2Nk4ySmV6RHNkRzd3WFpYQnZyUmlzSmtyVU5OUjhPY09zUkFicENfeVluUWplU0hV?oc=5",
+     "date": "2026-12-19T07:48:43Z",
+     "desc": "",
+     "cat": "service",
      "outage": true
     }
    ]
@@ -1748,39 +1806,7 @@
      "outage": true
     }
    ]
-  },
-  {
-   "pubs": 1,
-   "cat": "cyber",
-   "headlines": [
-    {
-     "src": "SBS",
-     "title": "Aldi confirms supplier system incident following Kmart cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZWhJRHpwOWFTRXh3UXl6ZG55cm1FdUlXcVI2U1FKRF9ldGlDVmlVX3pTUW84NmNwZXNoSHotVVM5ckJVT2MwVUVmelpxN1ZrSFotMDhnRGduUjRRY1RkT3JvSFpjTUhGUlZxaEliYU1aQzIzTGZmVExhREFjME0zWk40YnRHT0VxR0lPa0NkOFVwczRjWVdna0V6Y3VlcHBYZFFPYXRWN2JPdWVkNDVCaC1n?oc=5",
-     "date": "2026-12-19T06:17:44Z",
-     "desc": "",
-     "cat": "cyber",
-     "outage": true
-    }
-   ]
-  },
-  {
-   "pubs": 1,
-   "cat": "service",
-   "headlines": [
-    {
-     "src": "The Cool Down",
-     "title": "Battery backup keeps home powered through 3-hour outage without starting a generator",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWUl2MHhhSUJZUWhObWtrbTAweHBXVmZVczNLa0VXRXo4T19LV05wLTViQnUxTF8wb2pmMi03Sy10WjZaY0trNFhxejdSbHBiSk84dWhMRWw0aTdvZDBCTEFUYWdFMVNKNWtWZEVSWDk5MWlVUzhLaXBVdURrWEJjQ21jaw?oc=5",
-     "date": "2026-12-19T05:34:00Z",
-     "desc": "",
-     "cat": "service",
-     "outage": true
-    }
-   ]
   }
  ],
- "failed_sources": [
-  "gdacs"
- ]
+ "failed_sources": []
 }
